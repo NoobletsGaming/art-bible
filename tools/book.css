@@ -1,0 +1,72 @@
+*{box-sizing:border-box}
+:root{--ink:#313d31;--berry:#9c3e36;--line:#d5c7a7;--paper:#fcf6e7;--sage:#59684b}
+body{margin:0;color:var(--ink);background:#343f32;font:16px/1.48 "Avenir Next",Arial,sans-serif}
+h1,h2,h3,p{margin:0}a,button{font:inherit;color:inherit;text-decoration:none;cursor:pointer}
+button{border:none;background:transparent;padding:0}
+a:hover{text-decoration:underline}button:hover{filter:brightness(1.13)}
+:focus-visible{outline:3px solid #eda83e;outline-offset:4px}
+main{max-width:1400px;margin:auto;padding-bottom:74px}
+.sheet{background:radial-gradient(ellipse at top left,#fffdf4,transparent 64%),var(--paper);padding:2.1% 4% 3%;margin-bottom:16px;position:relative}
+.cover,.closing{aspect-ratio:1.48;display:flex;flex-direction:column;align-items:flex-start;justify-content:center;background:linear-gradient(90deg,#162719e6,#14261c99 32%,transparent 68%),url('../artwork/originals/FirstSteps.png') center/cover;color:#fff7df;padding-left:6%}
+.bookname{text-align:center;margin-top:-6%;text-shadow:0 2px 12px #2c250e70}
+.sprig{width:65px;display:block;margin:auto;color:#ffdb92}
+.caps,.band,.credit,.links small,.links span{font:700 11px/1.4 "Avenir Next",Arial,sans-serif;text-transform:uppercase;letter-spacing:.16em}
+h1,h2,h3,.lead,.links a,.subtitle{font-family:Baskerville,Georgia,serif;font-weight:400}
+h1{font-size:clamp(60px,8.6vw,126px);line-height:.88;letter-spacing:-.056em;margin:30px 0}
+h1 em,h2 em{font-weight:400;color:#ffdc9a}
+.subtitle{font-style:italic;font-size:clamp(19px,2.1vw,32px)}
+.open,.edition{position:absolute;bottom:6%;left:6%}.open{border:1px solid #fff7df8c;border-radius:32px;padding:10px 21px;background:#243827a3}.edition{left:auto;right:5%;text-shadow:0 1px 4px #462e12;background:#253526bf;padding:8px 14px;border-radius:18px}
+.band,.credit,footer,.links a,nav{display:flex;align-items:center;justify-content:space-between;gap:12px}
+.band,footer{border-bottom:1px solid var(--line);padding-bottom:13px;color:var(--sage)}
+.band .sprig{width:45px;color:var(--sage);position:absolute;left:calc(50% - 22px)}
+h2{font-size:clamp(44px,5.5vw,84px);line-height:1.04;letter-spacing:-.043em;margin:2.5% 0}
+.columns,.split{display:grid;grid-template-columns:1.55fr 1fr;gap:4%}
+.split{grid-template-columns:.9fr 1.25fr;gap:9%;align-items:center;padding:5% 0}
+.split h2 em{color:var(--berry)}
+.split p,.closing p{margin:20px 0}
+.links a{font-size:22px;padding:11px 0;border-bottom:1px solid var(--line);line-height:1.18}
+.links a:first-child{border-top:1px solid var(--line)}
+.links span,.caps{color:var(--berry)}.links small{margin-left:auto;letter-spacing:.06em;color:var(--sage);text-align:right}
+.cover .caps,.closing .caps{color:#ffe3b3}
+.art,.crop,.detail{position:relative;overflow:hidden;border-radius:52% 52% 5px 5px / 8% 8% 5px 5px}
+.art img{width:100%;display:block}
+.portrait{width:65%;margin:auto}
+.pin,.entry b,.crop b{display:grid;place-items:center;width:29px;height:29px;border-radius:50%;font:italic bold 17px Georgia,serif;background:#fffbeb;color:var(--berry);box-shadow:0 0 0 2px #fff8df,0 2px 8px #33190391;border:1px solid var(--berry)}
+.pin{position:absolute;transform:translate(-50%,-50%)}.pin:hover{transform:translate(-50%,-50%) scale(1.25)}
+.crops{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin:10px 0 13px}
+.crop{aspect-ratio:1.86;background-repeat:no-repeat;border-radius:4px}
+.crop b{position:absolute;bottom:8px;left:8px;width:21px;height:21px;font-size:13px}
+.credit{font-size:10px;letter-spacing:.09em;color:var(--sage)}
+.lead{font-size:clamp(20px,1.89vw,28px);line-height:1.23}
+.entry{display:grid;grid-template-columns:30px 1fr;gap:13px;margin-top:19px}
+.entry b{background:transparent;box-shadow:none;width:27px;height:27px}
+h3{font-size:23px;line-height:1.18;font-weight:600;color:var(--berry);margin-bottom:5px}
+.entry p{font-size:15px}
+footer{border:0;border-top:1px solid var(--line);padding:17px 0 0;margin-top:3%;font-size:15px}
+footer>div:first-child{max-width:66%}
+.hand{font:22px/1.28 "Bradley Hand","Segoe Print",Georgia,serif;color:#7b5134;transform:rotate(-3deg);text-align:center}
+.closing{background:linear-gradient(90deg,#28221ceb 0%,#281d18b8 38%,transparent 85%),url('../artwork/originals/Inside the Grotto.png') center/cover}
+.closing>div{width:45%}.closing h2{margin:26px 0}.closing .sprig{margin:24px 0}
+nav{position:fixed;bottom:14px;left:50%;transform:translateX(-50%);z-index:4;background:#233a31;color:#fff9e8;border-radius:40px;box-shadow:0 5px 15px #15171042;padding:5px 14px;white-space:nowrap;font-size:14px}
+nav>*{padding:9px}nav button{font-size:21px;line-height:1}nav span{color:#ffda97;font-variant-numeric:tabular-nums}
+dialog{width:min(740px,96%);border:0;border-radius:14px;padding:22px;color:inherit;background:var(--paper)}
+dialog::backdrop{background:#101d16c9}
+.detail{height:min(50vh,410px);background-repeat:no-repeat;border-radius:5px;margin:10px 0 22px}
+.close{display:block;margin-left:auto}
+.palette{display:flex;margin-top:14px;text-align:center;font:11px monospace}
+.palette span{flex:1}.palette i{display:block;height:23px;margin-bottom:5px}
+@media screen and (max-width:960px){
+.columns,.split{display:block}.notes,.links{margin-top:24px}.sheet{padding:24px}.cover,.closing{min-height:520px}.closing>div{width:65%}.band .sprig{display:none}.hand{font-size:18px}.plate{max-width:720px;margin:auto}}
+@media screen and (max-width:600px){
+.sheet{padding:22px 16px}.cover{align-items:center;justify-content:flex-start;padding-top:40px;background:linear-gradient(#142517e0,transparent 68%),url('../artwork/originals/FirstSteps.png') 52% center/cover;min-height:600px}.bookname{margin:0}.edition{font-size:9px}.closing>div{width:100%}.closing{background:linear-gradient(#211d18cf,#241b17cd),url('../artwork/originals/Inside the Grotto.png') center/cover}.links small,.credit span{display:none}.band{font-size:9px}.band span:last-child{text-align:right}footer{display:block}footer>div:first-child{max-width:none}.hand{margin:24px 0 8px}.crop{aspect-ratio:1.25}nav{gap:2px;padding:4px 7px;font-size:12px}nav>*{padding:9px 6px}.palette{font-size:9px}.pin{width:22px;height:22px;font-size:13px}h2{font-size:39px;margin:20px 0}}
+@page{size:1280px 900px;margin:0}
+@media print{
+*{print-color-adjust:exact;-webkit-print-color-adjust:exact}
+body{background:white}main{padding:0;margin:0}.sheet{width:1280px;height:900px;break-after:page;margin:0;padding:36px 55px}.sheet:last-child{break-after:auto}
+.cover,.closing{padding-left:75px}.web,.open,nav,dialog{display:none!important}
+h2{font-size:69px;margin:30px 0}.lead{font-size:24px}.entry p{font-size:16px}
+footer{position:absolute;left:55px;right:55px;bottom:36px;min-height:84px}
+.split{padding:36px 0}.links a{padding:12px 0}.portrait{width:61%}
+}
+@media screen and (max-width:960px){.cover,.closing{aspect-ratio:auto;width:100%}}
+@media print{.columns{grid-template-columns:1.46fr 1fr;gap:3.6%}.entry{margin-top:15px}.lead{font-size:23px}.entry p{line-height:1.4}h2{margin:23px 0}.portrait{width:60%}}
