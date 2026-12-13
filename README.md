@@ -8,6 +8,10 @@ Start with [our North Star](NORTH_STAR.md). Chibi’s world became frighteningly
 
 Read the [Story Bible](story.html) or its [editable chapters and guidance for future conversations](story/README.md). The [original themes and area narratives](story/04-words-to-keep.md) are preserved together. The ending is open. Continued access to the forest is a creative commitment.
 
+## The Making of Chibi
+
+Open [the illustrated character bible](chibi.html) or [the quick character card](artwork/studies/007-chibi/README.md). [The editable book](artwork/studies/007-chibi/book.md) covers studies 01–07 and the proposed production checks. Each heading pairs a section label and title separated by a vertical bar. Follow with a local Markdown image, notes and a final blockquote. Run `node tools/chibi.mjs` for the offline edition or `npm run books` for all three PDFs. On screen, select an image for the original sheet.
+
 ## The Art of a Little World
 
 Open [the illustrated handbook](index.html) in a browser or read [the latest Art Bible PDF](https://github.com/NoobletsGaming/art-bible/releases/latest/download/Strawberry-Hollow.pdf) or [Story Bible PDF](https://github.com/NoobletsGaming/art-bible/releases/latest/download/Story-Bible.pdf). No network, server or other project is needed. Use Contents or the arrow keys. Each numbered mark and detail crop opens a closer look. Escape returns to the page.
@@ -32,6 +36,6 @@ Run `node tools/build.mjs` to rebuild index.html. Edit the cover, contents and c
 
 ## Publishing editions
 
-On macOS with Chrome and Node 24 or newer, run `npm ci --ignore-scripts` then `npm run books`. Review both PDFs and commit the source and offline HTML. The PDFs stay outside Git. The Story Bible opens its first narrative chapter with [Chibi’s compact seated reference](artwork/studies/004-unpacked-bedroom/compact.png).
+On macOS with Chrome and Node 24 or newer, run `npm ci --ignore-scripts` then `npm run books`. Review all three PDFs and commit the source and offline HTML. The PDFs stay outside Git. The Story Bible opens its first narrative chapter with [Chibi’s compact seated reference](artwork/studies/004-unpacked-bedroom/compact.png).
 
-Push a new version tag such as `v0.2.1` on the reviewed commit. The **Publish the books** workflow rebuilds and checks the edition, then attaches both PDFs to a [GitHub Release](https://github.com/NoobletsGaming/art-bible/releases). Use that release’s source archive for the matching offline handbooks. The download shortcuts in this README point to the latest edition.
+Push a new version tag such as `v0.2.1` on the reviewed commit. The **Publish the books** workflow rebuilds and checks the edition, then attaches all three PDFs to a [GitHub Release](https://github.com/NoobletsGaming/art-bible/releases). Use that release’s source archive for the matching offline handbooks. The download shortcuts in this README point to the latest edition.

@@ -6,6 +6,8 @@ Before generating or reviewing artwork, inspect the approved and rejected exampl
 
 Read [the North Star](NORTH_STAR.md) and [story guidance](story/README.md) first. For visual work, read [the visual language](VISUAL_LANGUAGE.md) and inspect the relevant images alongside their chapters. Use [Words to keep](story/04-words-to-keep.md) for the creator’s exact phrases.
 
+For Chibi, consult [the character card](artwork/studies/007-chibi/README.md) and [The Making of Chibi](artwork/studies/007-chibi/book.md). Apply decisions by feature. In particular, the rain plate guides acting only. The hood has no sprout opening.
+
 ## Preserve the distinction
 
 - **Established direction** comes from the creator’s decisions. Chibi receives kindness before she helps. The fairies have lives of their own. Continuing to tend the forest remains possible. Preserve those commitments across story, art and interactions.
@@ -26,4 +28,4 @@ For the opening, most moving boxes are still packed. Keep Chibi’s compact seat
 
 Use [Mint Street](https://github.com/NoobletsGaming/art-bible/issues/3) for luminous rounded clouds and intentionally plain, repetitive city buildings. The [early Atlas](https://github.com/NoobletsGaming/art-bible/issues/4) establishes geography only. Preserve the house beside the field, lake, pier and path into woodland when exploring a later repaint. Other worlds remain possibilities.
 
-For publication, follow the README. Version tags build both PDFs as release assets. Keep generated PDFs out of Git.
+For publication, follow the README. Version tags build all three PDFs as release assets. Keep generated PDFs out of Git.

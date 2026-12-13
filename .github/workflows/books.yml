@@ -17,8 +17,8 @@ jobs:
           node-version: 24
       - run: npm ci --ignore-scripts
       - run: npm run books
-      - name: Attach both books to the version
+      - name: Attach all three books to the version
         env:
           GH_TOKEN: ${{ github.token }}
         run: |
-          gh release create "$GITHUB_REF_NAME" Strawberry-Hollow.pdf Story-Bible.pdf --verify-tag --title "Strawberry Hollow · $GITHUB_REF_NAME" --notes "The illustrated Art Bible and the Story Bible. The source archive includes both offline handbooks and their artwork."
+          gh release create "$GITHUB_REF_NAME" Strawberry-Hollow.pdf Story-Bible.pdf The-Making-of-Chibi.pdf --verify-tag --title "Strawberry Hollow · $GITHUB_REF_NAME" --notes "The Art Bible, the Story Bible and The Making of Chibi. The source archive includes all three offline books and their artwork."

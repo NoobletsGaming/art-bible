@@ -28,5 +28,7 @@ process.chdir(__dirname+'/..')
  if(!await p.evaluate(()=>document.querySelectorAll('section').length>=5 && [...document.images].every(i=>i.naturalWidth)))throw Error('Incomplete Story Bible')
  if(errors.length)throw Error(errors.join(', '))
  await p.pdf({path:'Story-Bible.pdf',width:'230mm',height:'340mm',margin:{top:'14mm',bottom:'14mm',left:'17mm',right:'17mm'},printBackground:true,outline:true,tagged:true})
+ await require('./chibi-print.cjs')(p,pathToFileURL(process.cwd()+'/chibi.html').href)
+ if(errors.length)throw Error(errors.join(', '))
  }finally{await browser.close()}
 })()

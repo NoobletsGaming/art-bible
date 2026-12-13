@@ -1,5 +1,7 @@
 # Strawberry Hollow visual language
 
+See [Chibi’s character card](artwork/studies/007-chibi/README.md) for her proportions, emotional vocabulary, wardrobe and materials.
+
 Use [Clover B](artwork/studies/001-woodland-clover/2026-12-13/B.png) for leaf volume and [Park G](artwork/studies/006-park/G.md) for petal shape, planting density and scene composition.
 
 See [Finding the Sweet Spot](SWEET_SPOT.md) for illustrated comparisons and practical review checks.
