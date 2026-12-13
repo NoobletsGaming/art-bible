@@ -13,3 +13,13 @@ Read [the North Star](NORTH_STAR.md) and [story guidance](story/README.md) first
 Keep originals unchanged. Store studies, references used, prompts and review decisions together under artwork/studies. Keep proposed work out of approved chapters until reviewed. Do not publish drafts or personal material without permission.
 
 Edit the Markdown sources. Follow [the build notes](README.md) to regenerate affected editions. Check links, images, phone layouts and printed pages. Keep references local and portable. Review the staged paths and leave unrelated work alone.
+
+## Carry work across conversations
+
+Check open and closed [Art Bible issues](https://github.com/NoobletsGaming/art-bible/issues) and local study folders before starting a study. Track new studies and deferred work on issues. Link the question, references, decision and next step. Keep unreviewed images local. Record visual approval separately from story or implementation approval.
+
+For the opening, most moving boxes are still packed. Keep Chibi’s compact seated proportions, the refreshing morning light and the determination of Study 005. [Study 006](https://github.com/NoobletsGaming/art-bible/issues/1) explores a butterfly at the park beside her house. Avoid deciding why she shrinks. [Chibi’s Blender rebuild](https://github.com/NoobletsGaming/art-bible/issues/2) belongs in a future modelling conversation.
+
+Use [Mint Street](https://github.com/NoobletsGaming/art-bible/issues/3) for luminous rounded clouds and intentionally plain, repetitive city buildings. The [early Atlas](https://github.com/NoobletsGaming/art-bible/issues/4) establishes geography only. Preserve the house beside the field, lake, pier and path into woodland when exploring a later repaint. Other worlds remain possibilities.
+
+For publication, follow the README. Version tags build both PDFs as release assets. Keep generated PDFs out of Git.
