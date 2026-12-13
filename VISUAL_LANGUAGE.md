@@ -29,6 +29,12 @@ The [postmaster’s satchel](artwork/studies/003-snail-post/README.md) establish
 
 > Give familiar woodland things generous, rounded shapes and a sense of weight. Think extra-thick clover leaves, pillowy moss spilling over smooth stones, plump mushrooms and roots that curl into little rooms. Use soft pastel colours, rich leafy greens and warm light shining through thin edges. Keep the big shapes simple enough to recognise across a clearing. Up close, reward curiosity with fine moss fibres, leaf veins, the grain of a twig and a glint of dew. See it all from Chibi’s height.
 
+## Chibi before the magic
+
+[The unpacked bedroom](artwork/studies/004-unpacked-bedroom/compact.png) is our current seated reference. Keep the generous head, compact legs and rounded feet tucked close to her seat. The relaxed weight of her chin on her sleeves helps us feel the wait. Let her be recognisably herself before she shrinks.
+
+**Believable weight. Exaggerated proportions. Honest emotions.** Show where weight lands through contact, compression and balance. Before committing to measurements, compare standing, sitting, stepping up and reaching in the same design. The seated painting settles a preference, not bone lengths or a rig.
+
 ## Soft forms, selective detail
 
 **Shared shape language, individual material identity.** Keep faces smooth and readable. Simplify paws into soft mittens and feet into rounded beans. Concentrate detail where it describes touch or explains a gesture. The forest can carry the richest textures.

@@ -6,7 +6,7 @@ Read the [Story Bible](story.html) or its [editable chapters and guidance for fu
 
 ## The Art of a Little World
 
-Open [the illustrated handbook](index.html) in a browser or read [the landscape PDF](Strawberry-Hollow.pdf). No network, server or other project is needed. Use Contents or the arrow keys. Each numbered mark and detail crop opens a closer look. Escape returns to the page.
+Open [the illustrated handbook](index.html) in a browser or read [the latest Art Bible PDF](https://github.com/NoobletsGaming/art-bible/releases/latest/download/Strawberry-Hollow.pdf) or [Story Bible PDF](https://github.com/NoobletsGaming/art-bible/releases/latest/download/Story-Bible.pdf). No network, server or other project is needed. Use Contents or the arrow keys. Each numbered mark and detail crop opens a closer look. Escape returns to the page.
 
 ### The first edition
 
@@ -26,6 +26,8 @@ F1–F4 are the opening foundations. Copy a numbered Markdown chapter to add a s
 
 Run `node tools/build.mjs` to rebuild index.html. Edit the cover, contents and closing text in that script. The colour strip in study 03 samples the painted Environment Style image, including its lighting. It is a reference for relationships, not a set of shader inputs.
 
-For the PDF, use Chrome Print with backgrounds enabled, no margins or headers, and CSS paper size. Alternatively run `node tools/print.cjs` with Playwright available to Node and Google Chrome installed. The script checks all detail buttons, screen widths and print spacing before replacing the PDF. This edition used Node 26, Chrome on macOS and the system Baskerville, Avenir Next and Bradley Hand fonts. Check page breaks after changing fonts. Share the PDF by itself or keep this whole folder together for the interactive edition.
+## Publishing editions
 
-Rebuild the offline Story Bible with `node tools/story.cjs` using Node 26 with the `marked` package available. It reads NORTH_STAR.md and the numbered story chapters. Reading either edition requires no dependencies.
+On macOS with Chrome and Node 24 or newer, run `npm ci --ignore-scripts` then `npm run books`. Review both PDFs and commit the source and offline HTML. The PDFs stay outside Git. The Story Bible opens its first narrative chapter with [Chibi’s compact seated reference](artwork/studies/004-unpacked-bedroom/compact.png).
+
+Push a new version tag such as `v0.2.1` on the reviewed commit. The **Publish the books** workflow rebuilds and checks the edition, then attaches both PDFs to a [GitHub Release](https://github.com/NoobletsGaming/art-bible/releases). Use that release’s source archive for the matching offline handbooks. The download shortcuts in this README point to the latest edition.

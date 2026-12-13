@@ -1,0 +1,24 @@
+name: Publish the books
+on:
+  push:
+    tags: ['v*.*.*']
+permissions:
+  contents: write
+jobs:
+  books:
+    runs-on: macos-15
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 24
+      - run: npm ci --ignore-scripts
+      - run: npm run books
+      - name: Attach both books to the version
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          gh release create "$GITHUB_REF_NAME" Strawberry-Hollow.pdf Story-Bible.pdf --verify-tag --title "Strawberry Hollow · $GITHUB_REF_NAME" --notes "The illustrated Art Bible and the Story Bible. The source archive includes both offline handbooks and their artwork."
