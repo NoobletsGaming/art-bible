@@ -1,5 +1,9 @@
 # Strawberry Hollow visual language
 
+Use [Clover B](artwork/studies/001-woodland-clover/2026-12-13/B.png) for leaf volume and [Park G](artwork/studies/006-park/G.md) for petal shape, planting density and scene composition.
+
+See [Finding the Sweet Spot](SWEET_SPOT.md) for illustrated comparisons and practical review checks.
+
 **Soft, sculpted storybook realism.** Imagine being small enough to shelter beneath a clover leaf. From across the creek, you can see its plump, heart-shaped folds. Beneath it, the afternoon sun shines through a branching network of veins. A bead of water hangs from the lip. You wonder who else comes here when it rains.
 
 That little shift from *I know what that is* to *I wonder what lives there* is the feeling we want to keep.

@@ -1,5 +1,9 @@
 # Strawberry Hollow · Story, emotion and art
 
+Use [Clover B](artwork/studies/001-woodland-clover/2026-12-13/B.png) for leaf volume and [Park G](artwork/studies/006-park/G.md) for petal shape, planting density and scene composition.
+
+See [Finding the Sweet Spot](SWEET_SPOT.md) for illustrated comparisons and practical review checks.
+
 Start with [our North Star](NORTH_STAR.md). Chibi’s world became frighteningly big before she ever shrank. The first fairy gives her something she has been missing, someone’s time. Chibi already matters before she helps.
 
 Read the [Story Bible](story.html) or its [editable chapters and guidance for future conversations](story/README.md). The [original themes and area narratives](story/04-words-to-keep.md) are preserved together. The ending is open. Continued access to the forest is a creative commitment.

@@ -1,7 +1,7 @@
 import fs from 'node:fs'
 import {fileURLToPath} from 'node:url'
 process.chdir(fileURLToPath(new URL('../',import.meta.url)))
-const studies={'The first letter':'artwork/studies/003-snail-post/first-letter.png','Woodland clover B':'artwork/studies/001-woodland-clover/2026-12-13/B.png','Brushing the bee':'artwork/studies/002-woodland-friends/care.png'}
+const studies={'Park G':'artwork/studies/006-park/G.png','Clover comparison':'artwork/studies/001-woodland-clover/2026-12-13/clover-ABC.png','The first letter':'artwork/studies/003-snail-post/first-letter.png','Woodland clover B':'artwork/studies/001-woodland-clover/2026-12-13/B.png','Brushing the bee':'artwork/studies/002-woodland-friends/care.png'}
 const path=name=>studies[name]??'artwork/originals/'+name+'.png',read=p=>fs.readFileSync(p,'utf8'),esc=s=>s.replaceAll('&','&amp;').replaceAll('<','&lt;').replaceAll('"','&quot;')
 const pages=fs.readdirSync('chapters').filter(s=>s.endsWith('.md')).sort((a,b)=>Number(b.startsWith('F'))-Number(a.startsWith('F')) || a.localeCompare(b)).map(file=>{
  const [head,intro,...rest]=read('chapters/'+file).trim().split(/\n\n+/), [title,meta]=head.split('\n'),[part,pic,note]=meta.split(' | '),test=rest.pop()
@@ -19,8 +19,8 @@ function spread(p){
  const src=path(p.pic),self=['Selfie','Woodland clover B'].includes(p.pic), scale=self?2.35:3.2,centre=(v,z)=>Math.min(100,Math.max(0,(v*z-50)/(z-1)))
  return `<section class="sheet study" id="s${p.id}">${band('Strawberry Hollow &nbsp; / &nbsp; Art direction',p.id+' &nbsp; · &nbsp; '+p.part)}
  <h2>${p.title}</h2><div class="columns"><div class="plate"><div class="art ${self?'portrait':''}"><img src="${src}" alt="${p.pic} concept" loading="eager">${p.details.map((d,i)=>`<button class="pin" style="left:${d.x}%;top:${d.y}%" aria-label="Enlarge ${d.caption}">${i+1}</button>`).join('')}</div>
- <div class="crops">${p.details.map((d,i)=>`<button aria-label="Study ${d.caption}" class="crop" style="background-image:url('${src}');background-position:${centre(d.x,scale)}% ${centre(d.y,scale*1.86/(self?1:1.777))}%;background-size:${self?'235%':'320%'} auto"><b>${i+1}</b></button>`).join('')}</div>
- <div class="credit"><a href="${src}" target="_blank">${studies[p.pic]?'Approved direction':'Original concept'} &nbsp; / &nbsp; ${p.pic==='FirstSteps'?'First Steps':p.pic}</a><span class="web">Open original ↗</span></div>
+ <div class="crops">${p.details.map((d,i)=>`<button aria-label="Study ${d.caption}" class="crop" style="background-image:url('${src}');background-position:${centre(d.x,scale)}% ${centre(d.y,scale*1.86/(self?1:p.pic==='Clover comparison'?3.03:1.777))}%;background-size:${self?'235%':'320%'} auto"><b>${i+1}</b></button>`).join('')}</div>
+ <div class="credit"><a href="${src}" target="_blank">${p.pic==='Clover comparison'?'B approved':studies[p.pic]?'Approved direction':'Original concept'} &nbsp; / &nbsp; ${p.pic==='FirstSteps'?'First Steps':p.pic}</a><span class="web">Open original ↗</span></div>
 ${p.id==='03'?'<div class="palette" aria-label="Colours sampled from the painting"><span><i style="background:#69630B"></i>#69630B</span><span><i style="background:#A4A85E"></i>#A4A85E</span><span><i style="background:#8FD8C9"></i>#8FD8C9</span><span><i style="background:#FDC95D"></i>#FDC95D</span><span><i style="background:#FDCB9E"></i>#FDCB9E</span><span><i style="background:#BA4032"></i>#BA4032</span></div>':''}
  </div><div class="notes"><p class="lead">${p.intro}</p>${p.details.map((d,i)=>`<div class="entry"><b>${i+1}</b><div><h3>${d.caption}</h3><p>${d.text}</p></div></div>`).join('')}</div></div>
  <footer><div><span class="caps">In the field</span><p>${p.test}</p></div><div class="hand">${p.note}</div></footer></section>`
