@@ -6,9 +6,36 @@ That little shift from *I know what that is* to *I wonder what lives there* is t
 
 Strawberry Hollow is about rebuilding a forest, making friends with animals and helping an ecosystem flourish. Let the player feel the **childlike wonder of discovering a tiny world and the joy of caring for it**. Give them a reason to look closer, a place to linger and something worth coming back to see.
 
+## Our North Star
+
+[Chibi’s world became frighteningly big before she ever shrank.](NORTH_STAR.md) She is eight, lonely after a move and trying to look brave. Show the same root twice, first under her shoe and later towering above her. A fairy makes time for her before she has done a single useful thing. Give that welcome the same care as the grandest view of the Tree.
+
+The [Story Bible](story/README.md) distinguishes the emotional direction from possible scenes. The forest has been losing connection too. Let the player see small signs that its inhabitants are finding their way back to one another.
+
+- [The Tree of Life](chapters/F1.md) is the heart of the world. Let signs of activity spread out through the forest as neighbours come home.
+- [The Keepers of Little Miracles](chapters/F2.md) place dew on webs, wake flowers and weave butterfly wings. Fairies have their own days to get on with. Leave room to take part, watch or wander off.
+- [The Lives Between Adventures](chapters/F3.md) reveal relationships in a glance, a little answering sound or a familiar stitch on someone else’s bag.
+- [The Forest Remembers](chapters/F4.md) asks what a player might recognise later. A ladybug’s hand-painted spots and family resemblance illustrate the idea. The exact activities and inheritance rules remain open.
+
+The forest should flourish through your presence without making you feel guilty for your absence.
+
+## A maker leaves a trace
+
+Ask where the material came from, who shaped it and who uses it now. Put craftsmanship at the joins. Keep broad surfaces quiet so we notice the expression, gesture and meaningful object first.
+
+The [postmaster’s satchel](artwork/studies/003-snail-post/README.md) establishes a folded grass strap, small bindings and a crossed stitch. Imagine fairy weaving, mouse nesting fibres or beeswax seals. These are possibilities to explore. A maker’s signature can travel through gifts, repairs and skills shared between species.
+
 ## How to describe the look
 
 > Give familiar woodland things generous, rounded shapes and a sense of weight. Think extra-thick clover leaves, pillowy moss spilling over smooth stones, plump mushrooms and roots that curl into little rooms. Use soft pastel colours, rich leafy greens and warm light shining through thin edges. Keep the big shapes simple enough to recognise across a clearing. Up close, reward curiosity with fine moss fibres, leaf veins, the grain of a twig and a glint of dew. See it all from Chibi’s height.
+
+## Soft forms, selective detail
+
+**Shared shape language, individual material identity.** Keep faces smooth and readable. Simplify paws into soft mittens and feet into rounded beans. Concentrate detail where it describes touch or explains a gesture. The forest can carry the richest textures.
+
+- [Clover B](artwork/studies/001-woodland-clover/2026-12-13/B.png) sets the foliage standard. Preserve the rounded taper, fine veins and narrow gaps between hearts.
+- [Treatment B](artwork/studies/002-woodland-friends/materials.png) sets the creature standard. Give the dormouse a velvet fringe, the bumblebee short down and the ladybug a satin shell.
+- [A little help from a friend](artwork/studies/002-woodland-friends/care.png) shows them beside Chibi. Let curiosity, companionship and gentle acts of care show through posture and eye lines.
 
 ## Three distances, three discoveries
 

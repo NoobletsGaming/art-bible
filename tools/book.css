@@ -70,3 +70,6 @@ footer{position:absolute;left:55px;right:55px;bottom:36px;min-height:84px}
 }
 @media screen and (max-width:960px){.cover,.closing{aspect-ratio:auto;width:100%}}
 @media print{.columns{grid-template-columns:1.46fr 1fr;gap:3.6%}.entry{margin-top:15px}.lead{font-size:23px}.entry p{line-height:1.4}h2{margin:23px 0}.portrait{width:60%}}
+
+.links a:nth-child(-n+4){color:var(--berry)}
+@media print{.toc .split{padding:18px 0;gap:6%}.links a{padding:5px 0;font-size:20px}.toc h2{font-size:61px}.toc .hand{font-size:20px}.toc .split p{margin:14px 0}}

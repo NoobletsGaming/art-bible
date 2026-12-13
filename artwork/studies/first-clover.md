@@ -1,6 +1,6 @@
 # Study 01 · Could I shelter under it?
 
-**Proposed experiment.** No generations or selections yet.
+**Owner selected [B](001-woodland-clover/2026-12-13/B.png) on 13 December 2026.** [Compare the three studies](001-woodland-clover/2026-12-13/README.md).
 
 [Original clover](../originals/Clover%20Bank%20Study%2001.png) · [Scale in the valley](../originals/FirstSteps.png) · [The weight of a leaf](../../index.html#s02)
 
