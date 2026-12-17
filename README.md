@@ -45,3 +45,7 @@ Push a new version tag such as `v0.2.1` on the reviewed commit. The **Publish th
 [Volume I, narrative direction](act-1.html) pairs the wordless opening with performance notes and the eventual homecoming reveal. [Editable chapters and decision record](act-1/volume-1/README.md) distinguish the chosen story from possible staging.
 
 For the separate review edition, use the Node and Chrome setup above and run `npm run volume-one`. Keep Act-1.pdf beside act-1.html for its download link. The PDF stays outside Git. This review edition is separate from the three published books.
+
+## Act 1 · Scene direction
+
+[Volume II, the fifteen wordless scenes](act-1-volume-ii.html) is the local direction manuscript. [Review the route and editable chapters](act-1/volume-2/README.md). Run `npm run volume-two` with the Node and Chrome setup above to check and print this volume independently. Keep Act-1-Volume-II.pdf beside the HTML to use its download link. The PDF stays outside Git and the published editions are unchanged.
