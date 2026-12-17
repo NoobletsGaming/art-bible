@@ -1,0 +1,14 @@
+# Study 016 B · Illustrated Atlas
+
+[Review #31](https://github.com/NoobletsGaming/art-bible/issues/31) · [Atlas #4](https://github.com/NoobletsGaming/art-bible/issues/4) · Draft for visual review alongside [A](../render.png).
+
+![Strawberry Hollow](render.png)
+
+Source reference is Strawberry Hollow's ui/menu/art/atlas/world.png at 840 px wide. Keep the shared waterfront, compact homes, city skyline and deep forest. Check the driveway connection, pitch fence, creek crossing and 2–4 m gaps on the measured plan before revising 017.
+
+## Prompt
+
+Study 016 B. Repaint the supplied original Atlas as a wide panoramic 2.1:1 oblique aerial storybook world for Strawberry Hollow. Preserve the magical soft luminous spring air, intimate miniature scale, spatial composition and generous wilderness. One continuous full bleed landscape, no UI, lettering, pins or borders. Ground fills the frame to the upper edge. Priority is the beautifully integrated compact residential cluster nestled between expansive lake on left and ONE shared football field centre right. The city grew towards an ancient endless forest.
+Left quarter: broad deep turquoise lake extending off left and bottom left edges, curved natural shoreline, clear shallows, single public timber pier reaching left with little tied rowboat, waterside footpath, benches and landscaped shared grassy shore buffer. A winding creek flows down from woods on far right through mossy stones across lower foreground to lake beneath one small footbridge. Layered dense woodland spills out right and lower edges.
+Centre left and upper centre: a coveted leafy European-influenced professional suburb. 14-18 compact elegant two-storey detached cottages, only 2-4 metres between walls, staggered tight clusters with tiny established gardens, flowering fruit trees, hedges and low fences. Soft ivory, pale apricot and sage render, blue slate and terracotta tiled roofs. Curved narrow residential street enters among houses from upper middle, branches and terminates between cottages in a small squared hammerhead dead end, no loop, no roundabout. A couple of parked cars. Bring rear row of homes right up behind north edge of field. Chibi's home is the last house in the front cluster, ivory with blue-grey gable and sage door, cream small car, neighbours immediately to its left, its right upstairs window directly overlooking field.
+Low timber fenced grassy soccer field, two small white goals, faint white pitch markings, quiet and empty. A continuous pedestrian path leads from pier past house along near rail of field directly into a mysterious opening in forest to right. No road across that path. Beyond the rooftops north a substantial hazy skyline of simple taller pastel city blocks. Soft sculpted storybook game art, sunlit rounded crowns, soft spring shadows, painterly atmospheric distance, tiny clusters of daisies and pink blossoms, enchanting details, legible routes at a glance.
