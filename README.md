@@ -39,3 +39,9 @@ Run `node tools/build.mjs` to rebuild index.html. Edit the cover, contents and c
 On macOS with Chrome and Node 24 or newer, run `npm ci --ignore-scripts` then `npm run books`. Review all three PDFs and commit the source and offline HTML. The PDFs stay outside Git. The Story Bible opens its first narrative chapter with [Chibi’s compact seated reference](artwork/studies/004-unpacked-bedroom/compact.png).
 
 Push a new version tag such as `v0.2.1` on the reviewed commit. The **Publish the books** workflow rebuilds and checks the edition, then attaches all three PDFs to a [GitHub Release](https://github.com/NoobletsGaming/art-bible/releases). Use that release’s source archive for the matching offline handbooks. The download shortcuts in this README point to the latest edition.
+
+## Act 1 · Change can be scary...
+
+[Volume I, narrative direction](act-1.html) pairs the wordless opening with performance notes and the eventual homecoming reveal. [Editable chapters and decision record](act-1/volume-1/README.md) distinguish the chosen story from possible staging.
+
+For the separate review edition, use the Node and Chrome setup above and run `npm run volume-one`. Keep Act-1.pdf beside act-1.html for its download link. The PDF stays outside Git. This review edition is separate from the three published books.
