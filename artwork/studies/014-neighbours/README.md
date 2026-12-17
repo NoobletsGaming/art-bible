@@ -1,6 +1,12 @@
 # Study 014 · Street neighbours
 
-[Issue #29](https://github.com/NoobletsGaming/art-bible/issues/29) · Owner approved [revision B](revision-b/render.png) for all three characters.
+[Issue #29](https://github.com/NoobletsGaming/art-bible/issues/29) · Revision C approved for the street neighbours and leash grip.
+
+## C · Holding the loop
+
+![Walker gripping the loop above the stitching](revision-c/render.png)
+
+[Prompt](revision-c/prompt.md). The owner spotted that B held the join. In C her fingers wrap around the handle and the two straps meet towards the dog.
 
 ## B · A passer-by on moving day
 
