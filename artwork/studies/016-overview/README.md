@@ -1,9 +1,13 @@
 # Study 016 · Strawberry Hollow
 
-[Atlas E](revision-e/prompt.md) is the approved visual direction for [the opening environment studies](https://github.com/NoobletsGaming/art-bible/issues/31).
+[Atlas J](revision-j/prompt.md) is the approved visual reference for [Act I](https://github.com/NoobletsGaming/art-bible/issues/31).
 
-![The lakeside approach](revision-e/render.png)
+![The lakeside neighbourhood and woodland edge](revision-j/render.png)
 
-Keep the oblique view from the original Atlas. The road curves from the northwest city beside the lake before entering the private lane. Align the cottages with the lane. The public waterfront path connects the pier and bridge. Across the empty pitch the pink tree marks the woodland edge. The park loop stays intact as Chibi follows the butterfly off the path.
+From the northwest city, the road bends beside the lake into the gated lane. Chibi’s home stands at the field end. A small gate closes the dirt passage beside the house. The walk to the pink tree stays open.
 
-[Layout C](site-study/revision-c/plan.svg) preserves the intended routes. Reconcile the new approach with the measured plan before production. Check the turning space, pedestrian gate and bedroom view of the tree in Study 017.
+Keep the city sharp. Mint Street’s plain pastel blocks and repeated windows give it a familiar rhythm. Across the empty pitch, one pink tree gives Chibi a reason to walk to the woodland edge.
+
+The public path circles the rectangular field. The butterfly takes Chibi off that circuit through a gap in the undergrowth. The waterfront path connects the pier and bridge.
+
+This approval covers the illustration. Check vehicle clearance, the side gate and the bedroom sightline against the measured layout before production. Test navigation pins separately under [issue 4](https://github.com/NoobletsGaming/art-bible/issues/4).
