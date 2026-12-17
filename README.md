@@ -49,3 +49,7 @@ For the separate review edition, use the Node and Chrome setup above and run `np
 ## Act 1 · Scene direction
 
 [Volume II, the fifteen wordless scenes](act-1-volume-ii.html) is the local direction manuscript. [Review the route and editable chapters](act-1/volume-2/README.md). Run `npm run volume-two` with the Node and Chrome setup above to check and print this volume independently. Keep Act-1-Volume-II.pdf beside the HTML to use its download link. The PDF stays outside Git and the published editions are unchanged.
+
+## Act 1 · From car to clearing
+
+[Volume III](act-1-volume-iii.html) maps the route, rooms, sightlines and change of scale. [Open the editable plans and review sequence](act-1/volume-3/README.md). Build this review edition independently with `npm run volume-three`. Place Act-1-Volume-III.pdf alongside the HTML for the download link. The generated PDF stays outside Git.
