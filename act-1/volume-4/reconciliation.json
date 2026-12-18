@@ -784,14 +784,14 @@
       "name": "Front door and latch",
       "owner": "environment",
       "status": "missing",
-      "source": "art:artwork/production/home.frontdoor/render.png|art:artwork/production/home.frontdoor/prompt.md|art:act-1/volume-3/house-ground.svg|art:artwork/studies/017-arrival/revision-b/render.png|art:act-1/volume-2/07.md|game:levels/intro_home/home_shell.gd",
+      "source": "art:artwork/production/home.frontdoor/revision-b/render.png|art:artwork/production/home.frontdoor/revision-b/prompt.md|art:artwork/production/world.cottage/revision-b/render.png|art:artwork/production/home.frontdoor/render.png|art:artwork/production/home.frontdoor/prompt.md|art:act-1/volume-3/house-ground.svg|art:artwork/studies/017-arrival/revision-b/render.png|art:act-1/volume-2/07.md|game:levels/intro_home/home_shell.gd",
       "scenes": "02,03,04,05,06,07,09",
       "variants": "Open / shut / double catch",
-      "spec": "Green painted timber, 2.2 m high. Inward swing with latch pivot.",
+      "spec": "Sage timber, 2.2 m crown, radial fan over six panes, ivory trim. Swing inward on the right jamb as viewed from the porch.",
       "check": "Chibi can reach latch and pass without intersecting the leaf.",
       "concept": "approved",
       "isolation": "ready",
-      "evidence": "Review paused while the raised porch is considered on #33. Keep the arched door as a candidate and check glazing and threshold fit."
+      "evidence": "Door B awaits owner review on #33. The approved porch house guides the glazing and brass hardware. The interior reach test remains open."
     },
     "home.roomdoors": {
       "id": "home.roomdoors",
@@ -2021,9 +2021,9 @@
       "variants": "Arrival and empty departure",
       "spec": "10 × 8 m enclosed shell, east gable, yellow siding and full-width raised porch. South door x 3 m. East casement y 2 m.",
       "check": "Match front curtain and east window. Preserve both views.",
-      "concept": "reference",
+      "concept": "approved",
       "isolation": "ready",
-      "evidence": "Revision B awaits review on #33. The earlier shell is historical. Test the porch, photo marks and window clearances before modelling."
+      "evidence": "Owner approved the porch house exterior on #33. Keep the first shell as history. Confirm the proposed grades and camera marks during blockout."
     },
     "world.neighbours": {
       "id": "world.neighbours",

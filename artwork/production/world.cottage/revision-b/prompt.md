@@ -1,10 +1,10 @@
 # world.cottage · Revision B · The porch house
 
-[Owner reference](owner-reference.png) · [Review render](render.png) · [Earlier shell](../render.png) · [Batch A #33](https://github.com/NoobletsGaming/art-bible/issues/33)
+[Owner reference](owner-reference.png) · [Approved exterior](render.png) · [Earlier shell](../render.png) · [Batch A #33](https://github.com/NoobletsGaming/art-bible/issues/33)
 
 **Direction chosen.** Strawberry Hollow has the warmth of a West Virginia neighbourhood remembered from the 1980s. The year remains open. Carry this through the houses, furnishings and technology. Give neighbouring homes varied siding colours and porch silhouettes within their existing lots. Keep the distant city in simple pastel blocks. Favour familiar objects with tactile controls, including a disconnected television with a curved glass screen. Review phones, cars and appliances individually. No device ban or change to the story is implied.
 
-**Review status.** One proposed exterior for scenes 01–07 and 09. The isolated door is held for comparison. Preserve the earlier cottage and 017 B as history. This study neither approves the revised elevations nor changes the playable route.
+**Review status.** Owner approved this exterior for scenes 01–07 and 09 on #33. Use the [revised entrance](../../home.frontdoor/revision-b/render.png) for door review. Preserve the earlier cottage and 017 B as history. This study neither approves the revised elevations nor changes the playable route.
 
 ## Fit and framing proposal
 
