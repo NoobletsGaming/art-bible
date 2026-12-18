@@ -2,7 +2,7 @@
 
 [Closed and open](render.png) · [Approved porch house](../world.cottage/revision-b/render.png) · [Window B](../../studies/017-arrival/interior-review/window-b/render.png) · [Survey](../../../act-1/volume-3/house.md) · [Batch A #33](https://github.com/NoobletsGaming/art-bible/issues/33)
 
-Environment · Scenes 03, 05, 06, 07 and 09 · Isolated reference for owner review · Model missing
+Environment · Scenes 03, 05, 06, 07 and 09 · Isolated reference approved by owner on #33 · Model missing
 
 ## Fit and materials
 

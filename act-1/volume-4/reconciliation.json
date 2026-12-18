@@ -12,7 +12,6 @@
     "cast.beetle",
     "cast.dog.leash",
     "home.stairs",
-    "home.curtains",
     "home.sofa",
     "home.coffeetable",
     "home.television",
@@ -860,21 +859,21 @@
       "check": "From inside, net sits left of pink tree and woodland.",
       "concept": "approved",
       "isolation": "ready",
-      "evidence": "Closed and open sheet awaits review on #33. At 72° the goal centre ray clears an ideal leaf by 9 cm. Verify the frame and cloth in context."
+      "evidence": "Closed and open sheet approved on #33. At 72° the goal centre ray clears an ideal leaf by 9 cm. Verify the frame and cloth in context."
     },
     "home.curtains": {
       "id": "home.curtains",
       "name": "Bedroom curtains",
       "owner": "environment",
       "status": "missing",
-      "source": "art:artwork/studies/020-bedroom/revision-e/render.png|art:artwork/studies/017-arrival/interior-review/window-b/render.png",
+      "source": "art:artwork/production/home.curtains/render.png|art:artwork/production/home.curtains/prompt.md|art:artwork/production/home.eastwindow/render.png|art:artwork/production/world.cottage/revision-b/render.png|art:artwork/studies/020-bedroom/revision-e/render.png|art:artwork/studies/017-arrival/interior-review/window-b/render.png",
       "scenes": "02,03,05,06,07,09",
       "variants": "Rest / flutter",
-      "spec": "Light woven cloth on a rod. Soft shadow and breeze motion.",
+      "spec": "Ivory voile on a fixed oak pole. Fit the drop to each sill. Limit the sweep during the field view and butterfly encounter.",
       "check": "Curtain clears the sill and preserves the view to the flowers.",
       "concept": "reference",
-      "isolation": "needed",
-      "evidence": "020 E shows a light cloth edge. Intro shell has no matching fabric asset. Specify the rod and the flutter pose for both windows."
+      "isolation": "ready",
+      "evidence": "Rest and lift sheet awaits review on #33. Reuse the assembly at both windows. Test the south silhouette and the east view separately."
     },
     "home.sofa": {
       "id": "home.sofa",
