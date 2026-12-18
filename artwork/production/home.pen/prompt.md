@@ -1,6 +1,6 @@
 # Mum’s pen · home.pen
 
-props · Scenes 04 · Draft for #36 · Model status missing
+props · Scenes 04 · Approved on #36 · Model status missing
 
 [Render](render.png) from [group sheet](../../../artwork/production/sheets/d/D2.png), pixel bounds [1421, 0, 1536, 475].
 Objects are scaled independently. Dimensions are proposals for modelling.

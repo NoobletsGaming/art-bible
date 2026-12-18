@@ -1,13 +1,13 @@
 # Family photograph · home.photo
 
-props · Scenes 02,07 · Draft for #36 · Model status missing
+props · Scenes 02,07 · Approved on #36 · Model status missing
 
 [Render](render.png) from [group sheet](../../../artwork/production/sheets/d/D3.png), pixel bounds [0, 0, 1086, 1448].
 Objects are scaled independently. Dimensions are proposals for modelling.
 
 ## Isolated asset
 
-3:2 matched views. Test the revised porch camera and family marks in the world.cottage revision B brief before locking the lens. Two 1086 × 724 compositions split at y 724. No physical frame. Follow the approved porch revision B brief. Trial subject (0, −3.5 m), camera (0, −8.5 m), height 1.1 m, horizontal FOV 80°, pitch 15° up. Save one camera. Compare the branch, path, curtain and door in overlay. Use the lineup for heights and the approved handset from D2 if accepted. Preserve the family smile, then Chibi alone looking up in her gear. Respect continued walking input. Verify actual registration and parent scale in blockout.
+3:2 matched views. Test the revised porch camera and family marks in the world.cottage revision B brief before locking the lens. Two 1086 × 724 compositions split at y 724. No physical frame. Follow the approved porch revision B brief. Trial subject (0, −3.5 m), camera (0, −8.5 m), height 1.1 m, horizontal FOV 80°, pitch 15° up. Save one camera. Compare the branch, path, curtain and door in overlay. Use the lineup for heights and the approved handset from D2. Preserve the family smile, then Chibi alone looking up in her gear. Respect continued walking input. Verify actual registration and parent scale in blockout.
 
 States — Family shutter / solitary echo
 

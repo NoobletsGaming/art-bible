@@ -1,6 +1,6 @@
 # Neighbourhood brochure · home.brochure
 
-props · Scenes 04,05,06,07,08,09,10,11,12,13,14,15 · Draft for #36 · Model status missing
+props · Scenes 04,05,06,07,08,09,10,11,12,13,14,15 · Approved on #36 · Model status missing
 
 [Render](render.png) from [group sheet](../../../artwork/production/sheets/d/D2.png), pixel bounds [0, 0, 1421, 475].
 Objects are scaled independently. Dimensions are proposals for modelling.

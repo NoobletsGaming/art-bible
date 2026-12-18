@@ -1,6 +1,6 @@
 # Coffee cups · home.coffeecups
 
-props · Scenes 04,05,06,09 · Draft for #36 · Model status missing
+props · Scenes 04,05,06,09 · Approved on #36 · Model status missing
 
 [Render](render.png) from [group sheet](../../../artwork/production/sheets/d/D1.png), pixel bounds [743, 524, 1459, 1024].
 Objects are scaled independently. Dimensions are proposals for modelling.

@@ -1091,9 +1091,9 @@
       "variants": "Closed / open / folded",
       "spec": "Paper food cartons, wrappers and napkins at three places. Foldable corner.",
       "check": "Chibi can fold wrapper while central map stays visible.",
-      "concept": "reference",
+      "concept": "approved",
       "isolation": "ready",
-      "evidence": "D1.png draft for review on #36. 021 C supplies the food placement. The picnic cushion is a temporary prop and does not match cartons. Include wrappers and napkins with the meal set."
+      "evidence": "D1.png approved on #36. 021 C supplies the food placement. The picnic cushion is a temporary prop and does not match cartons. Include wrappers and napkins with the meal set."
     },
     "home.milk": {
       "id": "home.milk",
@@ -1107,7 +1107,7 @@
       "check": "Straw and mouth meet during the shared slurp.",
       "concept": "approved",
       "isolation": "ready",
-      "evidence": "D1.png draft for review on #36. 021 C establishes the pink strawberry carton. No matching carton identified in building items. Isolate the straw and two-hand grip."
+      "evidence": "D1.png approved on #36. 021 C establishes the pink strawberry carton. No matching carton identified in building items. Isolate the straw and two-hand grip."
     },
     "home.coffeecups": {
       "id": "home.coffeecups",
@@ -1119,9 +1119,9 @@
       "variants": "Held / on table",
       "spec": "Takeaway cups with lids. Inspect mug candidate for scale only.",
       "check": "Hands clear the lids and keep cups off the map.",
-      "concept": "reference",
+      "concept": "approved",
       "isolation": "ready",
-      "evidence": "D1.png draft for review on #36. The enamel_mug scene uses the temporary pleasant_picnic mug. Replace with lidded takeaway cups from 021 C and check the grip."
+      "evidence": "D1.png approved on #36. The enamel_mug scene uses the temporary pleasant_picnic mug. Replace with lidded takeaway cups from 021 C and check the grip."
     },
     "home.brochure": {
       "id": "home.brochure",
@@ -1135,7 +1135,7 @@
       "check": "Mum draws at table. Folded map stays readable at door and in tiny hands.",
       "concept": "approved",
       "isolation": "ready",
-      "evidence": "D2.png draft for review on #36. 021 C fixes the centred trifold. The measured site-brochure.svg supplies the layout. Isolate both sides, two folds and the house and clock ink."
+      "evidence": "D2.png approved on #36. 021 C fixes the centred trifold. The measured site-brochure.svg supplies the layout. Isolate both sides, two folds and the house and clock ink."
     },
     "home.pen": {
       "id": "home.pen",
@@ -1147,9 +1147,9 @@
       "variants": "Table / drawing / away",
       "spec": "Small dark pen beside central brochure. Grip point at barrel.",
       "check": "Clock and house appear under the pen tip before folding.",
-      "concept": "reference",
+      "concept": "approved",
       "isolation": "covered",
-      "evidence": "D2.png draft for review on #36. 021 C places the pen beside the map. Include its barrel, tip and hand grip with home.brochure’s writing reference."
+      "evidence": "D2.png approved on #36. 021 C places the pen beside the map. Include its barrel, tip and hand grip with home.brochure’s writing reference."
     },
     "home.photo": {
       "id": "home.photo",
@@ -1161,9 +1161,9 @@
       "variants": "Family shutter / solitary echo",
       "spec": "3:2 matched views. Test the revised porch camera and family marks in the world.cottage revision B brief before locking the lens.",
       "check": "Matched frames keep the curtain and branch in the same positions.",
-      "concept": "reference",
+      "concept": "approved",
       "isolation": "ready",
-      "evidence": "D3.png draft for review on #36. The keepsake supplies a blank frame only. Compare the family and empty-drive views side by side using the same lens. No physical frame is required."
+      "evidence": "D3.png approved on #36. The keepsake supplies a blank frame only. Compare the family and empty-drive views side by side using the same lens. No physical frame is required."
     },
     "home.handkeys": {
       "id": "home.handkeys",
@@ -1175,9 +1175,9 @@
       "variants": "Held / jingled / away",
       "spec": "Small metal keyring in parent hand. Retain warm hurried goodbye.",
       "check": "Jingle coincides with departure and keys leave with parents.",
-      "concept": "reference",
+      "concept": "approved",
       "isolation": "ready",
-      "evidence": "D2.png draft for review on #36. The departure text calls for jingling keys. No matching keyring identified in building items. Separate the small metal keys for hand motion."
+      "evidence": "D2.png approved on #36. The departure text calls for jingling keys. No matching keyring identified in building items. Separate the small metal keys for hand motion."
     },
     "home.handbinder": {
       "id": "home.handbinder",
@@ -1189,9 +1189,9 @@
       "variants": "Carried / set down",
       "spec": "Slim binder and phone with hand grip. Keep professional silhouette.",
       "check": "Props remain accounted for when Mum draws and leaves.",
-      "concept": "reference",
+      "concept": "approved",
       "isolation": "ready",
-      "evidence": "D2.png draft for review on #36. Retain the binder. Revisit the phone silhouette against the timeless 1980s influence before isolation. Keep the writing hand free."
+      "evidence": "D2.png approved on #36. Retain the binder. Use the compact keypad phone from D2. Keep the writing hand free."
     },
     "home.handmover": {
       "id": "home.handmover",

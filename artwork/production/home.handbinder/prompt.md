@@ -1,13 +1,13 @@
 # Mum’s work binder and phone · home.handbinder
 
-props · Scenes 02,04 · Draft for #36 · Model status missing
+props · Scenes 02,04 · Approved on #36 · Model status missing
 
 [Render](render.png) from [group sheet](../../../artwork/production/sheets/d/D2.png), pixel bounds [947, 530, 1536, 1024].
 Objects are scaled independently. Dimensions are proposals for modelling.
 
 ## Isolated asset
 
-Slim binder and phone with hand grip. Keep professional silhouette. Slim caramel stitched folio and separate charcoal keypad mobile. Try a 230 mm folio and 110 mm handset. Keypad silhouette proposed for the nostalgic setting. Keep the display dark. Match outfit H and keep both objects in the non-writing hand or set them aside at lunch.
+Slim binder and phone with hand grip. Keep professional silhouette. Slim caramel stitched folio and separate charcoal keypad mobile. Try a 230 mm folio and 110 mm handset. Keypad silhouette approved for the nostalgic setting. Keep the display dark. Match outfit H and keep both objects in the non-writing hand or set them aside at lunch.
 
 States — Carried / set down
 
