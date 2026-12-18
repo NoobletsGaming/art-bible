@@ -1,6 +1,6 @@
 # Flowering landmark tree · world.tree
 
-environment · Scenes 03,05,06,07,08,09 · Revision B for review on #38 · Model status missing
+environment · Scenes 03,05,06,07,08,09 · Revision B approved on #38 · Model status missing
 
 [Render](render.png) from [group sheet](../../../artwork/production/sheets/f/F4-b.png), pixel bounds [0, 0, 1536, 1024].
 Objects are scaled independently. Dimensions are proposals for modelling.
