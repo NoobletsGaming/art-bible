@@ -1,13 +1,13 @@
 # Terrier lead · cast.dog.leash
 
-Character art · Scenes 02 · Draft for #39 · Model status missing
+Character art · Scenes 02 · Approved on #39 · Model status missing
 
 [Render](render.png) from [group sheet](../../../artwork/production/sheets/g/G4.png), pixel bounds [0, 0, 1536, 1024].
 Objects are scaled independently. Dimensions are proposals for modelling.
 
 ## Isolated asset
 
-Red lead with closed hand loop above stitched join and swivel clip. Use the full red strap, closed sewn handle and swivel clip at top. Grip and tree contact are separate details. Run one continuous strap from the left hand around the bark to the proposed back ring on the terrier harness in 014 C. Feed slack around the contact point as the dog circles. Keep the grip above the seam through recovery. Check the line clears legs, trunk and tail.
+Red lead with closed hand loop above stitched join and swivel clip. Use the full red strap, closed sewn handle and swivel clip at top. Grip and tree contact are separate details. Run one continuous strap from the left hand around the bark to the back ring on the terrier harness in 014 C. Feed slack around the contact point as the dog circles. Keep the grip above the seam through recovery. Check the line clears legs, trunk and tail.
 
 States — Slack. Wrapped round tree. Taut
 

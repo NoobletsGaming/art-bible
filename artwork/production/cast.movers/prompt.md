@@ -1,6 +1,6 @@
 # Moving crew · cast.movers
 
-Character art · Scenes 02 · Draft for #39 · Model status missing
+Character art · Scenes 02 · Approved on #39 · Model status missing
 
 [Render](render.png) from [group sheet](../../../artwork/production/sheets/g/G2.png), pixel bounds [0, 0, 1536, 1024].
 Objects are scaled independently. Dimensions are proposals for modelling.

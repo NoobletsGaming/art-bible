@@ -1,13 +1,13 @@
 # Terrier · cast.dog
 
-Character art · Scenes 02 · Draft for #39 · Model status missing
+Character art · Scenes 02 · Approved on #39 · Model status missing
 
 [Render](render.png) from [group sheet](../../../artwork/production/sheets/g/G3.png), pixel bounds [0, 1020, 1024, 1536].
 Objects are scaled independently. Dimensions are proposals for modelling.
 
 ## Isolated asset
 
-Small terrier with red lead and proposed harness. Use 014 C for size beside the walker. Preserve cream muzzle and tail tip, tan patches and asymmetric ears across walk, sit and upward lick. G3 proposes the red harness back ring from 014 C as the attachment. Check the ring against fur, tail and spine poses.
+Small terrier with red lead and red harness. Use 014 C for size beside the walker. Preserve cream muzzle and tail tip, tan patches and asymmetric ears across walk, sit and upward lick. Clip the lead to the red harness back ring as in 014 C. Check the ring against fur, tail and spine poses.
 
 States — Walking. Circling tree. Licking face
 

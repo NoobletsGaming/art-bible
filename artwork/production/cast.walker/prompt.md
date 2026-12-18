@@ -1,6 +1,6 @@
 # Dog walker · cast.walker
 
-Character art · Scenes 02 · Draft for #39 · Model status missing
+Character art · Scenes 02 · Approved on #39 · Model status missing
 
 [Render](render.png) from [group sheet](../../../artwork/production/sheets/g/G3.png), pixel bounds [0, 0, 1024, 1000].
 Objects are scaled independently. Dimensions are proposals for modelling.
