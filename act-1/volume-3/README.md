@@ -2,7 +2,7 @@
 
 [Open the offline reader](../../act-1-volume-iii.html) · [Review issue](https://github.com/NoobletsGaming/art-bible/issues/21) · [Volume II](../volume-2/README.md)
 
-This working edition proposes dimensions for the approved story. It does not approve art, commission assets or set the production scale. The original prototype in artwork/references/opening/atlas-prototype.png in the study checkout and [Atlas issue #4](https://github.com/NoobletsGaming/art-bible/issues/4) guide geography only. The book itself has no dependency on untracked files.
+This working edition proposes dimensions for the approved story. It does not approve art, commission assets or set the production scale. [Atlas J](../../artwork/studies/016-overview/revision-j/render.png) and [Atlas issue #4](https://github.com/NoobletsGaming/art-bible/issues/4) guide geography only. The book itself has no dependency on untracked files.
 
 1. [Neighbourhood, car, brochure and detour](district.md) · [site anchors](site.json)
 2. [Furnished house, sections and match shots](house.md)
@@ -19,4 +19,4 @@ Run `npm run volume-three` from the book root. The builder regenerates site-*.sv
 
 ## Approval sequence
 
-I and II approved → III geography review → new concept studies → IV shared catalogue → asset isolation → V handoffs → [skills audit and updates](https://github.com/NoobletsGaming/art-bible/issues/24) → owner readiness decision → implementation. Recheck affected skills when measurements, approved rules, tooling or workflows change. Keep individual asset work in one dedicated chat per asset with no generation subagents.
+I–III approved → consolidated concept and book review → owner decision → IV shared catalogue → asset isolation → V handoffs → [skills audit and updates](https://github.com/NoobletsGaming/art-bible/issues/24) → owner readiness decision → implementation. Recheck affected skills when measurements, approved rules, tooling or workflows change. Keep individual asset work in one dedicated chat per asset with no generation subagents.

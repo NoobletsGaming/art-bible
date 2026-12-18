@@ -9,6 +9,17 @@ const files = fs.readdirSync(dir).filter(f => /^\d{2}\.md$/.test(f)).sort()
 if (files.length !== 24 || files.some((f,i) => Number(f.slice(0,2)) !== i+1)) throw Error('Expected chapters 01 through 24')
 const escape = s => s.replaceAll('&', '&amp;').replaceAll('<', '&lt;').replaceAll('>', '&gt;').replaceAll('"', '&quot;')
 const studies = {
+  '01': ['artwork/studies/016-overview/revision-j/render.png','Atlas J · The road turns beside the pier.'],
+  '02': ['artwork/studies/012-family/child-height/render.png','012 B · Her hand finds Mum while the adults look away.'],
+  '03': ['artwork/studies/017-arrival/interior-review/window-b/render.png','017 · From the east window, the net and the flowering tree.'],
+  '04': ['artwork/studies/021-lunch/revision-c/render.png','021 C · A pen beside the open map.'],
+  '07': ['artwork/studies/017-arrival/revision-b/render.png','017 B · Arrival reference. Clear the car and boxes on departure.'],
+  '08': ['artwork/studies/018-park/revision-c/render.png','018 C · Study the empty pitch just before the encounter.'],
+  '10': ['artwork/studies/022-crossing/render.png','022 · The first climb.'],
+  '11': ['artwork/studies/023-bank/render.png','023 · Ribbon and light reference. The movement follows the slope plan.'],
+  '15': ['artwork/studies/024-clearing/revision-b/render.png','024 B · A smile across the moss.'],
+  '17': ['artwork/studies/012-family/lineup/render.png','012 A · Compare their heights on level ground.'],
+  '18': ['artwork/studies/015-creatures/butterfly-b/render.png','015 B · One butterfly seen at two scales.'],
   '05': ['artwork/studies/004-unpacked-bedroom/compact.png', 'Study 004 · The compact seated pose and morning light.'],
   '06': ['artwork/studies/005-shoes/second-shoe.png', 'Study 005 · A pose study. In the story, the goggles go on last.'],
   '09': ['artwork/studies/006-park/G.png', 'Study 006 · Park G. Leave clear sky around the butterfly.'],

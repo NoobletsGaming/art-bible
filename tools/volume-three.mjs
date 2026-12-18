@@ -21,7 +21,7 @@ ${p.src?`<a class="plate" aria-label="Open ${p.title} at full size" href="${dir+
 const toc=Object.entries(sections).map(([name,label])=>`<div><h3>${label}</h3>${pages.map((p,i)=>p.name===name?`<a href="#${p.key}"><b>${z(i+3)}</b> ${p.title}</a>`:'').join('')}</div>`).join('')
 const out='act-1-volume-iii.html'
 fs.writeFileSync(out,`<!doctype html><html lang="en-GB"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>From car to clearing · Strawberry Hollow</title><style>${read('tools/volume-two.css')}${read('tools/volume-three.css')}</style>
-<main><section id="cover" class="cover"><img src="artwork/studies/006-park/G.png" alt="The flowering tree at the park in Study 006 G">
+<main><section id="cover" class="cover"><img src="artwork/studies/016-overview/revision-j/render.png" alt="Atlas J · Strawberry Hollow">
 <div class="covertext"><small>Strawberry Hollow　 /　 Act 1</small><h1>From car<br>to clearing</h1><p>Volume III　 ·　 Geography and layout</p><nav><a href="#contents">Read the plans</a><a download href="Act-1-Volume-III.pdf">Download PDF</a></nav></div></section>
 <section id="contents">${header('Working plans　 /　 Review edition')}<h2>Contents</h2><p>Read north upwards in plan. Open any diagram for a closer look. Dimensions are proposed for visual review.</p><div class="index">${toc}</div><footer><a href="#cover">Cover</a><span>02</span></footer></section>
 ${sectionsHtml}</main><script>

@@ -4,11 +4,11 @@ Use these as provisional lens centres for concept thumbnails. Coordinates are (e
 
 | Scene | First camera test | Protect in the frame |
 |---|---|---|
-| 01 | Back seat at h 1.05, 65°, north side on the approach | Reflect Chibi in the window. Keep the pier, field and tree line in successive gaps between trunks. |
+| 01 | Back seat at h 1.05, 65°, right window on approach | Reflect Chibi in the window. Keep the pier, gates and final cottage in successive gaps between trunks. |
 | 02 | (0, −7, 1.1), north, 80° on 3∶2 | Family feet, south curtain, top of gable. Keep moving boxes outside the shutter view. |
-| 03 | (0, 0.4, 1.05), north-west, 70° | Look past the shoes to the first flight. Cut upstairs to (4.6, 2, 4.25), east, 40°. |
+| 03 | (3, 0.4, 1.05), north-west, 70° | Look past the shoes to the north stair. Cut upstairs to (4.2, 2, 4.25), 3° south of east, 56°. |
 | 04 | (2.8, 3.6, 1.05), north, 60° | A clear approach to the end of the table. Place Chibi nearest the hall, Mum and Dad beyond. Show the doodle in a separate insert. |
-| 05 | (4.6, 0.45, 3.65), north-west, 72° | Box beside the bed, empty floor on the right. Use a second angle towards the casement for the curtain. |
+| 05 | (4.6, 0.45, 3.65), north-west, 72° | Box by west partition, bed askew, empty floor on the right. Use a second angle towards the casement for the curtain. |
 | 06 | Repeat 05 and lower towards the trainer | Keep the goggles in the paper until the scarf and shoes are on. Preserve the empty patch even on the fast route. |
 
 ---
@@ -19,7 +19,7 @@ Use these as provisional lens centres for concept thumbnails. Coordinates are (e
 |---|---|---|
 | 07 | Same mark as 02, widen horizontally for play | Keep the house fixed. Show the missing car before the turn. Let the path pull the eye east. |
 | 08 | (38, −6, 1.05), north-east, 68° | Frame the ball through the rails, then raise the gaze to the net. No other people on the field. |
-| 09 | (63, −7, 1.1), north-east, 55° | Keep a sliver of sky between fingertip and wing. For the optional window encounter, look east from just inside the room. |
+| 09 | (63, −7, 1.1), 55° north of east, 70° | Keep a sliver of sky between fingertip and wing. For the optional window encounter, look east from just inside the room. |
 | 10 | (113, 0, 1.15), north-east, 65° | Both stopping places, a palm on bark and the perched butterfly. Keep the landing visible over the crest. |
 | 11 | Track at y 77.5, looking north, 70° | Follow local ground down the slope. Move from the palm to the sole without reversing screen direction. |
 
@@ -33,8 +33,8 @@ Switch to **local centimetres** from the landing. Keep lens heights relative to 
 
 | Scene | First camera test | Protect in the frame |
 |---|---|---|
-| 12 | (0, 0, 4.5), west, 55° | The knot sits roughly 24° above level. Lift from the drop to the bark, let the pink tail cross open sky, then find the printed clock. |
-| 13 | (55, 20, 4.5), west, 60°, then reverse | Leave a tunnel through grass from the first clover to the root. From (115, 45) look ahead for the orange against a darker leaf. |
+| 12 | (0, 0, 3.75), west, 55° | The knot sits roughly 24° above level. Lift from the drop to the bark, let the pink tail cross open sky, then find the inked clock. |
+| 13 | (55, 20, 3.75), west, 60°, then reverse | Leave a tunnel through grass from the first clover to the root. From (115, 45) look ahead for the orange against a darker leaf. |
 | 14 | (226, 40, 3.2), north, 72° | The frame spans about 22 cm at the seats. Show Pip at work separately before the two-shot. Keep the hiding leaf clear of the beetle. |
 | 15 | Same mark, widen towards 80° | Hold the central gap and room for the closing words. The last frame belongs to the girls. The development card follows the fade. |
 

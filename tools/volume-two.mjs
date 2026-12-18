@@ -25,7 +25,7 @@ const pages = [intro,...scenes.flat(),...notes]
 const url = key => '#'+key
 const link = (key,label) => '<a href="'+url(key)+'">'+label+'</a>'
 const cover = `<section id="cover" class="cover">
-<img src="artwork/studies/004-unpacked-bedroom/compact.png" alt="Chibi looking out from beside her open moving box">
+<img src="artwork/studies/020-bedroom/revision-e/render.png" alt="Chibi looking out from beside her open moving box">
 <div class="covertext"><small>Strawberry Hollow　 /　 Act 1</small>
 <h1>Change can<br>be scary...</h1><p>Volume II　 ·　 Directing the wordless scenes</p>
 <nav>${link('contents','Open the book')}<a download href="Act-1-Volume-II.pdf">Download PDF</a></nav></div></section>`

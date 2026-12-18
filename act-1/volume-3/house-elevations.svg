@@ -7,7 +7,7 @@
 <rect x="42" y="134" width="360" height="216" fill="#fffaf0" stroke="#285444" stroke-width="2"/>
 <line x1="42" y1="242" x2="402" y2="242" stroke="#285444" stroke-width="2" />
 <path d="M 29.4,134 L 222,80.0 L 414.59999999999997,134" fill="none" stroke="#285444" stroke-width="4" stroke-linejoin="round" stroke-linecap="round" />
-<rect x="204.0" y="270.8" width="36.0" height="79.2" fill="#ead9b5" stroke="#285444" stroke-width="2"/>
+<rect x="312.0" y="270.8" width="36.0" height="79.2" fill="#ead9b5" stroke="#285444" stroke-width="2"/>
 <rect x="304.8" y="162.79999999999998" width="50.39999999999998" height="54.0" fill="#e5eddf" stroke="#285444" stroke-width="2"/>
 <rect x="78" y="267.2" width="72" height="46.8" fill="#e5eddf" stroke="#285444" stroke-width="2"/>
 <line x1="330" y1="216.79999999999998" x2="330" y2="162.79999999999998" stroke="#285444" stroke-width="2" />
@@ -23,7 +23,7 @@
 <line x1="472.0" y1="350" x2="796.0" y2="350" stroke="#285444" stroke-width="3" />
 <text x="222" y="382" fill="#285444" font-size="19" text-anchor="middle" font-weight="bold">South · 10 m</text>
 <text x="634" y="382" fill="#285444" font-size="19" text-anchor="middle" font-weight="bold">East · 8 m</text>
-<text x="35" y="425" fill="#25352e" font-size="17" text-anchor="start" font-weight="normal">Door centred x 0. South bedroom window centred x 3.</text>
+<text x="35" y="425" fill="#25352e" font-size="17" text-anchor="start" font-weight="normal">Door centred x 3. South bedroom window centred x 3.</text>
 <text x="35" y="450" fill="#25352e" font-size="17" text-anchor="start" font-weight="normal">East casement centred y 2. Both sills h 3.7.</text>
 <text x="35" y="475" fill="#25352e" font-size="17" text-anchor="start" font-weight="normal">Floor h 3.0 · eaves h 6.0 · ridge h 7.5</text>
 </g>

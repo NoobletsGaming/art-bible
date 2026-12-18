@@ -28,11 +28,11 @@ Keep the action low enough for both seated girls to follow. Pip’s gaze leads C
 
 ---
 
-## Three heights beside Pip
+## Earlier height trials
 
 ![Equal-scale comparison of five, six and eight centimetre Chibi against five centimetre Pip](small-scale.svg)
 
-Compare Chibi at five, six and eight centimetres against Pip at five. Keep the ground line, leaf, web and twig at the same dimensions in every panel. The five-centimetre pair shares an eye line when standing. At six, Chibi’s extra centimetre gives Pip a small upward glance. At eight, check that the difference still leaves their seated expressions easy to share. Six is the working choice for this plan.
+**Current direction.** Chibi stands 5 cm tall. Pip is a little smaller, with her precise height still open. The plate records earlier comparisons with a fixed 5 cm Pip. For the current pairing preserve the common ground plane, shorten Pip and test her upward glance.
 
 Repeat the comparison with the same crouch and the same space between the seats. The taller figure needs room to fold her legs without covering the beetle. The root and ribbon belong to the approach view and must retain their measurements across all three trials. Match the butterfly and log to the preceding scenes. Check hand, foot and head contacts with a proportioned model before accepting any reach.
 
@@ -52,7 +52,7 @@ The sliding hand closes on the marked bark at the knot while the loose ribbon br
 
 ![Camera sections under the leaf and back towards the bank](small-camera.svg)
 
-Place the ground camera close to Chibi’s eye height, provisionally four and a half centimetres above the local surface at the six-centimetre scale. A low view beneath the clover should reveal the branching veins and the drop at its rim. Leave a gap between lens and leaf so a slight turn does not clip the underside. Let the leaf’s thickness remain visible against the light.
+Place the ground camera close to Chibi’s eye height, provisionally 3.75 cm above the moss for a 5 cm child. A low view beneath the clover should reveal the branching veins and the drop at its rim. Leave a gap between lens and leaf so a slight turn does not clip the underside. Let the leaf’s thickness remain visible against the light.
 
 For the reverse view, move behind Chibi and tilt towards the ribbon. Hold the bark mark in the same part of the root as in the fall. At the clearing, lower the view with her as she sits. Frame Pip’s retreat, the beetle and both faces in successive views. Check the full camera sweep with the grass in place, including a turn back towards the landing.
 

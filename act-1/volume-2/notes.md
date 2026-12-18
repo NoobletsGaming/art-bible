@@ -12,7 +12,7 @@
 
 ## B · The shortest way through
 
-**Look the wrong way.** Stay turned towards the seat while the car passes the field. Let the window upstairs introduce the goal. At the house ask three times as soon as Mum is available. The photograph happens once even if her conversation ends on the last tug. One last mover can stay to take it.
+**Look the wrong way.** Stay turned towards the seat while the car passes the pier. Let the window upstairs introduce the goal. At the house ask three times as soon as Mum is available. The photograph happens once even if her conversation ends on the last tug. One last mover can stay to take it.
 
 **Leave the house quickly.** Open the box, follow the lunch call and go straight back up when the door closes. Pass the remote and keep moving beside the box. Pick the scarf first. Sitting to put on the trainers gives the camera its second chance to show the empty floor. The goggles come last. Collect the brochure on the way out.
 
@@ -52,7 +52,7 @@
 
 **Window and field.** Volume III needs one connected map showing the car approach, garden photograph, entrance, stairs, bedroom, empty goal and route to the trees. Check what is visible at a child’s eye height from both sides of the window. Keep a space for the butterfly against the sky.
 
-**Hands and scale.** Pair the slope before and after the fall. Try Chibi at five, six and eight centimetres beside the same root, with Pip at five. Six is the current working height. Keep the girls close enough in scale to read both faces. Preserve the ordinary ribbon.
+**Hands and scale.** Pair the slope before and after the fall. Use five centimetres for Chibi and a slightly smaller Pip. Six and eight are comparison poses only. Keep the girls close enough in scale to read both faces. Preserve the ordinary ribbon.
 
 **Costume.** Use the familiar striped trainers throughout. Study 007 records peach and two lavender stripes. Check the colour beside the earlier shoe study before modelling. The goggles stay on her forehead after dressing. Grass and soil travel with her.
 

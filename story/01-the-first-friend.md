@@ -4,31 +4,25 @@
 
 ## Before the forest
 
-Chibi is eight and her parents have moved the family to a new city. Both work. In the current telling they rarely make time for her. She is bored, lonely and curious enough to go exploring. Spring and a break from school could explain the long empty days. The season is undecided.
+It is half past ten on a spring morning. Eight-year-old Chibi watches trees flick past the car window. A gap opens onto a lake and a wooden pier. Mum and Dad are looking for their new house.
 
-Hold the camera at her height. We can see a parent’s hand close a laptop, then open it again when a call comes in. What matters to Chibi is that the walk she was hoping for will have to wait. Leave room for her to love her parents and feel let down by them.
+Upstairs, Chibi can see the empty goal and a pink tree at the far corner of the field. She turns to show somebody. The doorway is empty.
 
-Her shoes, goggles and scarf go with her. One possible opening has her finding them in a moving box. Give her time to straighten the goggles. For a moment she knows exactly who she is.
+At lunch her parents make plans over a little folded map. Each time Chibi tries to join in, her gestures grow smaller. Mum draws a house and a clock showing four. She kisses Chibi’s forehead before they go.
+
+Chibi sits beside the box she packed herself. She puts on her trainers and scarf, then adds the goggles every proper adventurer needs. At the pink tree an orange butterfly almost settles on her finger.
 
 ## The change
 
-At first she steps over a root without thinking. After she shrinks, the same root fills the view. Keep a marking on the bark so the player recognises it. A familiar place can become strange in an instant.
-
-The change of scale is central. Stepping on a fairy rune is one possible cause. We have yet to decide what happens, why it happens or whether anyone understands it.
-
-She is afraid. She puts on a brave face and goes deeper, sometimes because she is curious and sometimes because she has lost her bearings. Wanting to go home and dreading another afternoon alone can both be true. Let her turn back and look.
+The path follows the fence. The butterfly slips through a gap in the grass. Chibi follows it into the woods. On a sliding bank she catches a root. Her foot comes down on a mark that lights beneath her sole. When she looks up, the scrap of pink ribbon that brushed her hand is impossibly far overhead. Why the mark answered her step remains open.
 
 ## A fairy makes time
 
-**Illustrative scene.** Chibi sits with her scarf pulled up to her nose. A fairy lands a little way away. Chibi stiffens. The fairy sets down her lantern and takes a seat too.
+A spider nudges one drop of dew along its web. Pip tilts her head and places the next to match. At the sound of Chibi’s breath catching, she sees the first tear. She puts down her dipper. For a moment only her wings show behind a leaf.
 
-For a while they watch the same beetle struggle over a twig.
+Chibi stiffens as Pip approaches. Pip steps back and sits down to watch a blue beetle tackling a twig. Chibi watches Pip first. Then she follows her gaze.
 
-When it finally tumbles down the other side, they both laugh. Chibi lowers her scarf.
-
-The fairy turns the lantern so it lights the path between them. She waits.
-
-The first fairy offers comfort and guidance. The lantern, beetle and exact gestures are possibilities. Preserve the experience of someone noticing Chibi’s hesitation and adjusting to her pace. The player can stay still and receive the whole kindness. No errand comes due.
+The beetle tumbles onto its back. Pip snorts. Chibi laughs too, one cheek still wet. They turn and share a shy smile. The beetle rights itself. The player can stay still for the whole welcome.
 
 ## A quiet echo
 
