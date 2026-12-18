@@ -1,20 +1,23 @@
 # Development card · ui.development.card
 
-UI art · Scenes card · Draft for #42 · Model status missing
+Revision B for review on #42 · UI art · after Scene 15 · runtime pending
 
-[Render](render.png) from [group sheet](../../../artwork/production/sheets/j/J1.png), pixel bounds [0, 0, 1672, 941].
-Objects are scaled independently. Dimensions are proposals for modelling.
+[Review image](render.png) · [Demo with inert support action](preview.html?mock) · [Configured preview](preview.html) · [Settings](card.js) · [First study](../sheets/j/J1.png)
 
-## Isolated asset
+## Presentation
 
-“Our story is still growing.” in cream paper with a two-leaf strawberry. Use the title berry in game ui/menu/art/shared/title_berry.png as motif inspiration. Keep exactly two leaves here. Set “Our story is still growing.” above the proposed smaller “Strawberry Hollow is in development.” Rebuild as live, localisable text over cream paper with separate berry art. Keep the card independent of the act and any Atlas action. Allow the smile and music to settle and fade fully to black before entry. Ignore held inputs until release and a fresh action. Verify landscape safe areas, text scaling and dismissal on desktop and touch.
+Let the last smile and music settle. Fade to black before the Atlas clouds fill the screen. Keep this separate from the story scene. Centre the stitched two-leaf strawberry above “Our story is still growing.” Set the suggested line “Strawberry Hollow is in development.” underneath. Use plum Lora with a clear hierarchy. Keep Return to Atlas first and available without support.
 
-States — Enter. Read. Dismiss
+## Editable parts
 
-Verify in play — Card follows full fade and reads at phone size.
+Edit card.js to change the local background and icon paths, heading, supporting line, return label and list of Patreon labels and URLs. Use verified project pages only. Empty links stay hidden. The demo shows sample buttons without navigation. The normal preview opens configured HTTPS Patreon destinations only on a deliberate click. Return to Atlas simulates a game action here.
 
-## Group generation prompt
+Use live localisable text and controls in production. Wait for held inputs to release. Do not open links automatically. Check focus, wrapping, touch targets and returning from an external page. Preserve the ending pose and allow the card to move to a future chapter.
 
-Design the finished 16:9 landscape full-screen end card of a gentle hand-painted storybook game. Full bleed light warm cream paper with very subtle fine paper fibres. No border, no scene, no mockup. Calm, spacious, centred, legible on a phone. At the upper centre a single small hand-painted ripe strawberry in warm coral red with buttery yellow seed strokes and EXACTLY TWO soft green leaves sprouting at the top, loosely inspired by the supplied berry. Under the strawberry, one generous single line in a beautiful sturdy rounded storybook old-style serif, deep forest green. Exact headline including period: "Our story is still growing." Below with clear comfortable spacing, a smaller but highly legible medium-weight forest green humanist sans serif line exactly: "Strawberry Hollow is in development." No quotation marks in artwork. Only these two lines. Keep all typography centred horizontally. No buttons, no sparkles, no other decoration. Quiet, warm and hopeful.
+## Artwork and capture
 
-References — [act-1/volume-1/23.md](../../../act-1/volume-1/23.md), [act-1/volume-2/15.md](../../../act-1/volume-2/15.md)
+The background is a still of ui/menu/atlas/atlas_cloud_transition.gdshader adapted to WebGL with full cover and drift_time 2.0. Use the shared transition in engine. The preview uses the game’s Lora font and a soft central wash. Capture preview.html?mock at 1600 × 900. The original berry reference is ui/menu/art/atlas/loading/strawberry_marker.png.
+
+## Icon generation prompt
+
+Adapt this strawberry icon into an isolated, warm hand-embroidered patch on transparent background. Keep the same rounded heart-shaped red berry, plump red yarn stitches, cream stitched seeds, tiny green stem, slightly playful tilt. The green top must have EXACTLY TWO distinct fresh green embroidered leaves, one pointed left up and one right up in a gentle V like a sprout. No additional leaves. Delicate pale ivory stitched thread trim around silhouette. Square canvas, centered, fill most of canvas without clipping. No shadow, text, background, or other items.

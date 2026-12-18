@@ -1446,14 +1446,14 @@
       "name": "Development card",
       "owner": "UI art",
       "status": "missing",
-      "source": "art:artwork/production/ui.development.card/render.png|art:artwork/production/ui.development.card/prompt.md|art:act-1/volume-2/15.md|art:act-1/volume-1/23.md|game:ui/menu/art/shared/title_berry.png",
+      "source": "art:artwork/production/ui.development.card/render.png|art:artwork/production/ui.development.card/prompt.md|art:act-1/volume-2/15.md|art:act-1/volume-1/23.md|game:ui/menu/art/atlas/loading/strawberry_marker.png|game:ui/menu/atlas/atlas_cloud_transition.gdshader",
       "scenes": "card",
       "variants": "Enter. Read. Dismiss",
-      "spec": "“Our story is still growing.” in cream paper with a two-leaf strawberry.",
+      "spec": "Atlas clouds, replaceable icon and live text. Optional Patreon links.",
       "check": "Card follows full fade and reads at phone size.",
       "concept": "reference",
       "isolation": "ready",
-      "evidence": "J1.png draft for review on #42. Title berry is a possible motif. Check its silhouette against the two-leaf card design."
+      "evidence": "J1 B for review on #42. Keep Atlas return independent. Hide links without verified URLs."
     },
     "ui.development.subline": {
       "id": "ui.development.subline",
