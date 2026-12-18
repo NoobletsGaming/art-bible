@@ -1,6 +1,6 @@
 # Abandoned football · world.ball
 
-environment · Scenes 03,08 · Draft for #38 · Model status missing
+environment · Scenes 03,08 · Approved on #38 · Model status missing
 
 [Render](render.png) from [group sheet](../../../artwork/production/sheets/f/F3.png), pixel bounds [432, 438, 1092, 1024].
 Objects are scaled independently. Dimensions are proposals for modelling.

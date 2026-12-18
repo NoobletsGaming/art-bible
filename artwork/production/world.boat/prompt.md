@@ -1,6 +1,6 @@
 # Moored little boat · world.boat
 
-environment · Scenes 01 · Draft for #38 · Model status missing
+environment · Scenes 01 · Approved on #38 · Model status missing
 
 [Render](render.png) from [group sheet](../../../artwork/production/sheets/f/F1.png), pixel bounds [855, 0, 1536, 480].
 Objects are scaled independently. Dimensions are proposals for modelling.

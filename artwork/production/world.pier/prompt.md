@@ -1,6 +1,6 @@
 # Lake pier · world.pier
 
-environment · Scenes 01,08 · Draft for #38 · Model status missing
+environment · Scenes 01,08 · Approved on #38 · Model status missing
 
 [Render](render.png) from [group sheet](../../../artwork/production/sheets/f/F1.png), pixel bounds [0, 0, 850, 480].
 Objects are scaled independently. Dimensions are proposals for modelling.

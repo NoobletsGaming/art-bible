@@ -1,6 +1,6 @@
 # Football pitch · world.field
 
-environment · Scenes 03,05,06,07,08,09 · Draft for #38 · Model status missing
+environment · Scenes 03,05,06,07,08,09 · Approved on #38 · Model status missing
 
 [Render](render.png) from [group sheet](../../../artwork/production/sheets/f/F2.png), pixel bounds [35, 0, 1219, 650].
 Objects are scaled independently. Dimensions are proposals for modelling.

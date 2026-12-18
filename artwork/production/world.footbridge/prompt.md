@@ -1,6 +1,6 @@
 # Creek footbridge · world.footbridge
 
-environment · Scenes 01,08 · Draft for #38 · Model status missing
+environment · Scenes 01,08 · Approved on #38 · Model status missing
 
 [Render](render.png) from [group sheet](../../../artwork/production/sheets/f/F1.png), pixel bounds [90, 485, 1450, 1024].
 Objects are scaled independently. Dimensions are proposals for modelling.

@@ -2155,9 +2155,9 @@
       "variants": "Static shoreline platform",
       "spec": "Timber planks extend west into lake near y −6. Keep clear of road.",
       "check": "Pier meets shore and boat rests beside it.",
-      "concept": "reference",
+      "concept": "approved",
       "isolation": "ready",
-      "evidence": "F1.png draft for review on #38. Atlas J and site-drive.svg locate a timber pier west of home. No matching shore platform identified in the bridge library. Isolate planks and piles."
+      "evidence": "F1.png approved on #38. Atlas J and site-drive.svg locate a timber pier west of home. No matching shore platform identified in the bridge library. Isolate planks and piles."
     },
     "world.boat": {
       "id": "world.boat",
@@ -2169,9 +2169,9 @@
       "variants": "Gentle rocking at mooring",
       "spec": "Small boat beside pier, simple painted hull and rope. No travel route.",
       "check": "Boat is visible in brief gap from right rear window.",
-      "concept": "reference",
+      "concept": "approved",
       "isolation": "ready",
-      "evidence": "F1.png draft for review on #38. Atlas J shows a small moored boat. No matching boat identified in the environment props. Isolate the hull and rope attachment."
+      "evidence": "F1.png approved on #38. Atlas J shows a small moored boat. No matching boat identified in the environment props. Isolate the hull and rope attachment."
     },
     "world.footbridge": {
       "id": "world.footbridge",
@@ -2183,9 +2183,9 @@
       "variants": "Static crossing",
       "spec": "Pedestrian bridge crosses creek west of home near x −32. Align deck across flow.",
       "check": "Both ends meet land and water passes beneath.",
-      "concept": "reference",
+      "concept": "approved",
       "isolation": "ready",
-      "evidence": "F1.png draft for review on #38. ValleyBridges.blend contains a rope-seat swing and birch balance log, with no footbridge. The autumn leaf bridge is miniature. Model the creek crossing."
+      "evidence": "F1.png approved on #38. ValleyBridges.blend contains a rope-seat swing and birch balance log, with no footbridge. The autumn leaf bridge is miniature. Model the creek crossing."
     },
     "world.field": {
       "id": "world.field",
@@ -2197,9 +2197,9 @@
       "variants": "Empty in all afternoon views",
       "spec": "52 × 30 m rectangle at (16, 2). Preserve full shape, painted lines and grass.",
       "check": "No people or road intrude. Field reads rectangular from window.",
-      "concept": "reference",
+      "concept": "approved",
       "isolation": "ready",
-      "evidence": "F2.png draft for review on #38. The measured pitch fixes the 52 × 30 m footprint. Isolate the grass and markings in the field ground, with world.goals and world.rail separate."
+      "evidence": "F2.png approved on #38. The measured pitch fixes the 52 × 30 m footprint. Isolate the grass and markings in the field ground, with world.goals and world.rail separate."
     },
     "world.goals": {
       "id": "world.goals",
@@ -2213,7 +2213,7 @@
       "check": "Net appears left of tree from window and narrow side-on in 018.",
       "concept": "approved",
       "isolation": "ready",
-      "evidence": "F2.png draft for review on #38. 018 C and Window B establish the west-facing east goal. No matching net in the environment props. Isolate posts, frame and mesh."
+      "evidence": "F2.png approved on #38. 018 C and Window B establish the west-facing east goal. No matching net in the environment props. Isolate posts, frame and mesh."
     },
     "world.ball": {
       "id": "world.ball",
@@ -2225,9 +2225,9 @@
       "variants": "Still beyond reach",
       "spec": "Small worn football centred at (42, −0.5). No pickup required.",
       "check": "Visible between rail slats in 08. Absent from 018 framing.",
-      "concept": "reference",
+      "concept": "approved",
       "isolation": "ready",
-      "evidence": "F3.png draft for review on #38. The walking scene places an abandoned ball beyond the rail. No matching football identified. Preserve the visible gap from the path."
+      "evidence": "F3.png approved on #38. The walking scene places an abandoned ball beyond the rail. No matching football identified. Preserve the visible gap from the path."
     },
     "world.rail": {
       "id": "world.rail",
@@ -2239,9 +2239,9 @@
       "variants": "Continuous enclosure",
       "spec": "Low 0.85 m rail at south y −3. Continue around pitch. Keep gaps at ball sightline.",
       "check": "No route onto pitch. Ball visible from walking camera.",
-      "concept": "reference",
+      "concept": "approved",
       "isolation": "ready",
-      "evidence": "F3.png draft for review on #38. The intro shell uses temporary handoff_starter fence bays and posts. Replace with the low pitch rail, preserving ball sightline gaps."
+      "evidence": "F3.png approved on #38. The intro shell uses temporary handoff_starter fence bays and posts. Replace with the low pitch rail, preserving ball sightline gaps."
     },
     "world.circuit": {
       "id": "world.circuit",
@@ -2269,7 +2269,7 @@
       "check": "Pink canopy dominates window view. Trunk appears on turning.",
       "concept": "approved",
       "isolation": "ready",
-      "evidence": "F4.png draft for review on #38. Window B and 018 C establish the pink canopy and turn to the trunk. Woodland life oak is a different species. Isolate the flowering landmark."
+      "evidence": "F4 revision B for review on #38. Smaller, more numerous blossoms retain the spreading silhouette. Window B and 018 C establish the pink canopy and turn to the trunk. Woodland life oak is a different species. Isolate the flowering landmark."
     },
     "world.street_trees": {
       "id": "world.street_trees",
