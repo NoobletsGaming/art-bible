@@ -1,13 +1,7 @@
 {
   "version": 1,
   "isolationQueue": [
-    "ui.development.card",
-    "world.log",
-    "world.bank",
-    "world.ribbon",
-    "world.sigil",
-    "world.dipper",
-    "world.twig"
+    "ui.development.card"
   ],
   "inspectFirst": [
     "cast.pip",
@@ -1300,7 +1294,7 @@
       "name": "Carved sigil light",
       "owner": "Effects",
       "status": "missing",
-      "source": "art:artwork/studies/023-bank/render.png|art:act-1/volume-2/11.md",
+      "source": "art:artwork/production/world.sigil/render.png|art:artwork/production/world.sigil/prompt.md|art:artwork/studies/023-bank/render.png|art:act-1/volume-2/11.md",
       "scenes": "11",
       "variants": "Dormant. Sole contact. Flash. Fade to unlit",
       "spec": "Golden white line with pink edges, short flash on sole contact. No lingering particles or ribbon glow.",
@@ -2434,28 +2428,28 @@
       "name": "Fallen crossing log",
       "owner": "environment",
       "status": "revise",
-      "source": "art:artwork/studies/022-crossing/render.png|source:resources/environment/props/first_steps_birch_log/FirstSteps-BalanceLog.blend|game:assets/environment/woodland/forest/birch_branch.glb",
+      "source": "art:artwork/production/world.log/render.png|art:artwork/production/world.log/prompt.md|art:artwork/studies/022-crossing/render.png|source:resources/environment/props/first_steps_birch_log/FirstSteps-BalanceLog.blend|game:assets/environment/woodland/forest/birch_branch.glb",
       "scenes": "10",
       "variants": "Approach, climb, reverse landing",
       "spec": "Log rises 55 cm above trail. Bark grip and 2 m stopping space each side.",
       "check": "Chibi can plant a palm and cross both directions.",
       "concept": "reference",
-      "isolation": "needed",
-      "evidence": "FirstSteps-BalanceLog.blend contains a birch trunk and broken branches. Check the 55 cm rise and add clearance for the hand and knee contacts."
+      "isolation": "ready",
+      "evidence": "I1.png draft for review on #41. FirstSteps-BalanceLog.blend contains a birch trunk and broken branches. Check the 55 cm rise and add clearance for the hand and knee contacts."
     },
     "world.bank": {
       "id": "world.bank",
       "name": "Slipping earth bank",
       "owner": "terrain",
       "status": "missing",
-      "source": "art:artwork/studies/023-bank/render.png|art:act-1/volume-3/trail-blocking.svg",
+      "source": "art:artwork/production/world.bank/render.png|art:artwork/production/world.bank/prompt.md|art:artwork/studies/023-bank/render.png|art:act-1/volume-3/trail-blocking.svg",
       "scenes": "11,12,13",
       "variants": "Dry approach, slide, reverse",
       "spec": "6 m horizontal run, 2 m drop. Soften soil without moving contact marks.",
       "check": "Back slide reaches root before sole reaches sigil.",
       "concept": "reference",
-      "isolation": "needed",
-      "evidence": "023 and trail-blocking.svg specify the 6 m run and 2 m drop. No matching bank with fixed contact marks identified. Shape the slope to the measured route."
+      "isolation": "ready",
+      "evidence": "I1.png draft for review on #41. 023 and trail-blocking.svg specify the 6 m run and 2 m drop. No matching bank with fixed contact marks identified. Shape the slope to the measured route."
     },
     "world.root": {
       "id": "world.root",
@@ -2476,28 +2470,28 @@
       "name": "Pink ribbon on root",
       "owner": "environment",
       "status": "missing",
-      "source": "art:artwork/studies/023-bank/render.png|art:act-1/volume-3/small-root.svg",
+      "source": "art:artwork/production/world.ribbon/render.png|art:artwork/production/world.ribbon/prompt.md|art:artwork/studies/023-bank/render.png|art:act-1/volume-3/small-root.svg",
       "scenes": "11,12,13,14,15",
       "variants": "Fluttering tail, fixed knot",
       "spec": "Ordinary frayed pink fabric caught on bark. Attach at knot h 58 cm, tip h 52 cm.",
       "check": "Ribbon stays on same root after catch and shrink.",
       "concept": "reference",
-      "isolation": "needed",
-      "evidence": "023 and small-root.svg identify the ordinary pink fabric. No matching ribbon identified in the props library. Isolate a fixed knot and loose tail."
+      "isolation": "ready",
+      "evidence": "I2.png draft for review on #41. 023 and small-root.svg identify the ordinary pink fabric. No matching ribbon identified in the props library. Isolate a fixed knot and loose tail."
     },
     "world.sigil": {
       "id": "world.sigil",
       "name": "Carved sigil geometry",
       "owner": "environment",
       "status": "missing",
-      "source": "art:act-1/volume-3/trail-blocking.svg|art:act-1/volume-3/small-root.svg",
+      "source": "art:artwork/production/world.sigil/render.png|art:artwork/production/world.sigil/prompt.md|art:act-1/volume-3/trail-blocking.svg|art:act-1/volume-3/small-root.svg",
       "scenes": "11,12",
       "variants": "Hidden under moss, exposed at sole",
       "spec": "Shallow carved lines on slope at x −60 cm, h 20 cm in landing coordinates.",
       "check": "Sole meets carving after hand catches. Geometry persists dark.",
       "concept": "reference",
-      "isolation": "needed",
-      "evidence": "No carved geometry matched. Show the same shallow grooves before contact, at the flash and after the light fades. Include fx.sigil.light."
+      "isolation": "ready",
+      "evidence": "I2.png draft for review on #41. No carved geometry matched. Show the same shallow grooves before contact, at the flash and after the light fades. Include fx.sigil.light."
     },
     "world.root_ledges": {
       "id": "world.root_ledges",
@@ -2546,28 +2540,28 @@
       "name": "Pip’s dew dipper",
       "owner": "environment",
       "status": "revise",
-      "source": "art:artwork/studies/024-clearing/revision-b/render.png|art:act-1/volume-3/small-clearing.svg|game:assets/environment/grove_props/dew_shell.glb|source:resources/environment/props/grove/GroveProps-Handmade.blend",
+      "source": "art:artwork/production/world.dipper/render.png|art:artwork/production/world.dipper/prompt.md|art:artwork/studies/024-clearing/revision-b/render.png|art:act-1/volume-3/small-clearing.svg|game:assets/environment/grove_props/dew_shell.glb|source:resources/environment/props/grove/GroveProps-Handmade.blend",
       "scenes": "14,15",
       "variants": "In use, set beside web",
       "spec": "Small natural scoop proportioned to 4 cm Pip. Separate mesh and resting pose.",
       "check": "Dipper rests by web when Pip steps back.",
       "concept": "reference",
-      "isolation": "needed",
-      "evidence": "dew_shell.glb contains a wood cup and wet spot. Adapt it into Pip’s small hand-held scoop with a handle and a resting pose by the web."
+      "isolation": "ready",
+      "evidence": "I3.png draft for review on #41. dew_shell.glb contains a wood cup and wet spot. Adapt it into Pip’s small hand-held scoop with a handle and a resting pose by the web."
     },
     "world.twig": {
       "id": "world.twig",
       "name": "Beetle crossing twig",
       "owner": "environment",
       "status": "missing",
-      "source": "art:artwork/studies/024-clearing/revision-b/render.png|art:act-1/volume-3/small-clearing.svg",
+      "source": "art:artwork/production/world.twig/render.png|art:artwork/production/world.twig/prompt.md|art:artwork/studies/024-clearing/revision-b/render.png|art:act-1/volume-3/small-clearing.svg",
       "scenes": "14,15",
       "variants": "Fixed foreground crossing",
       "spec": "Twig 4 mm high, between seats towards south camera. Simple bark surface.",
       "check": "Beetle can tip and leave without crossing either hand or foot.",
       "concept": "reference",
-      "isolation": "needed",
-      "evidence": "024 B and the clearing plan place a 4 mm twig between the girls. The grove socks_twig_line is a clothesline. Isolate a bare crossing twig."
+      "isolation": "ready",
+      "evidence": "I3.png draft for review on #41. 024 B and the clearing plan place a 4 mm twig between the girls. The grove socks_twig_line is a clothesline. Isolate a bare crossing twig."
     },
     "world.leaf_drops": {
       "id": "world.leaf_drops",

@@ -1,0 +1,89 @@
+{
+  "issue": 41,
+  "catalogue": "world",
+  "sheets": [
+    {
+      "file": "I1.png",
+      "prompt": "An isolated modelling sheet for the supplied original woodland game. Match its luminous tactile stylised 3D storybook rendering, gently softened forms, warm spring daylight, fine botanical detail. Seamless warm ivory studio ground, soft contact shadow. Landscape 3:2, two horizontal rows, wide blank horizontal centre gutter. No labels, characters, animals, lettering, borders, arrows or extra props. Keep every object fully visible. TOP HALF ONLY: a single long low fallen trunk like image one, horizontal, warm ridged bark, worn rounded smooth palm grip across centre, small moss tufts on ends only. No protrusions in centre. Entire log from broken end to broken end. BOTTOM HALF ONLY: isolated low relief side-view terrain model of the slipping earth bank from image two. A smooth unbroken incline descending left to right, slope 1 down to 3 across, six metres horizontal run to two metre drop. Loose warm soil with moss fringes and tiny ferns, a clear central strip of disturbed dirt for sliding, a low arched natural grab root offset on the far side near the bottom, ending in a short flat earth landing on right. Show a cutaway earth edge. No ribbon, magic or glow on this terrain study.",
+      "refs": [
+        "artwork/studies/022-crossing/render.png",
+        "artwork/studies/023-bank/render.png"
+      ],
+      "assets": {
+        "world.log": [
+          [
+            0,
+            0,
+            1536,
+            398
+          ],
+          "Adapt the first steps birch master. Centre the worn grip across the 1.8 m trail, with clear approaches on both sides. Keep the 0.55 m crest free of snagging branches and reserve moss for the ends. Test crossing and returning."
+        ],
+        "world.bank": [
+          [
+            0,
+            405,
+            1536,
+            1024
+          ],
+          "Follow trail-blocking.svg over this material sketch. Fall east one metre per three horizontal. Keep the root separate and preserve the slip, back slide, hand catch, pivot, sole contact and tumble in order. Recheck from the 5 cm landing view."
+        ]
+      }
+    },
+    {
+      "file": "I2.png",
+      "prompt": "An isolated modelling sheet for the supplied original woodland game. Match its luminous tactile stylised 3D storybook rendering, gently softened forms, warm spring daylight, fine botanical detail. Seamless warm ivory studio ground, soft contact shadow. Landscape 3:2, two horizontal rows, wide blank horizontal centre gutter. No labels, characters, animals, lettering, borders, arrows or extra props. Keep every object fully visible. TOP HALF ONLY: a close-up of one short arched bark root with ordinary faded dusty pink woven fabric wrapped around it as in the reference. One snug simple knot, one short frayed tail and a slightly longer loose tail curling in the breeze. No decorative bow or glow. BOTTOM HALF: three separate equal-sized identical overhead samples of the same little patch of dark compact woodland earth fringed with moss, each with one identical shallow carved fairy sigil like the reference: a delicate symmetrical three petal knot made from three intersecting pointed oval leaf loops around a central triangular gap. LEFT sample: dormant dark grooves partly covered by moss. MIDDLE: the same grooves flash with thin golden-white light and faint blush pink rim, legible luminous lines. RIGHT: same exposed grooves dark again with moss brushed aside. Exactly same symbol all three. No floating particles, no base stones, no feet or shoes.",
+      "refs": [
+        "artwork/studies/023-bank/render.png"
+      ],
+      "assets": {
+        "world.ribbon": [
+          [
+            110,
+            0,
+            1420,
+            445
+          ],
+          "Anchor faded cloth to the root at the bark grip. Only the frayed end flutters against the knuckles. Keep the same knot visible in reverse above 5 cm Chibi. No light or particles. The root remains a separate reuse decision."
+        ],
+        "world.sigil": [
+          [
+            0,
+            492,
+            1536,
+            1024
+          ],
+          "Use one three-lobed groove mask embedded flush with the slope. The illustrated earth samples show states of one site. Conceal the pattern under moss until the foot brushes it aside. After the pivot, sole contact alone triggers fx.sigil.light in golden white edged with pink. Fade before the tumble ends. Keep the same dark grooves, with no particles or explanation."
+        ]
+      }
+    },
+    {
+      "file": "I3.png",
+      "prompt": "An isolated modelling sheet for the supplied original woodland game. Match its luminous tactile stylised 3D storybook rendering, gently softened forms, warm spring daylight, fine botanical detail. Seamless warm ivory studio ground, soft contact shadow. Landscape 3:2, two horizontal rows, wide blank horizontal centre gutter. No labels, characters, animals, lettering, borders, arrows or extra props. Keep every object fully visible. TOP ROW ONLY: isolate the tiny handmade dew ladle resting beside the yellow fairy at lower right of reference one. Show two views of the same miniature spoon, on left a slightly top-down view with a single glistening convex droplet of dew held in the shallow amber seed shell bowl, on right the same object empty resting in profile. Both have a fine slightly curved short twig handle bound to the little shell with fine plant fibre and one small fresh green leaf near handle end. Sized for a 4 cm tall fairy's hand. No metal. BOTTOM ROW ONLY: one whole simple tiny slender slightly crooked brown woodland twig lying horizontally, 4 mm high relative to the 9 mm beetle in reference two, bark lightly ridged, small snapped ends, a little moss at one end. Bare and smooth across middle for beetle to get front feet over. No beetle, no branching obstacles. Separate objects, ample margin.",
+      "refs": [
+        "artwork/studies/024-clearing/revision-b/render.png",
+        "artwork/production/cast.beetle/render.png"
+      ],
+      "assets": {
+        "world.dipper": [
+          [
+            0,
+            0,
+            1536,
+            545
+          ],
+          "Try a 16 mm length for 40 mm Pip. Adapt the existing dew shell. Bind a slender twig handle to a shallow cup. Keep the leaf and removable droplet clear of the grip. Set it by the web before Pip hides and keep it there through the smile."
+        ],
+        "world.twig": [
+          [
+            73,
+            637,
+            1463,
+            980
+          ],
+          "Set the bare centre 4 mm above ground. Omit the tiny decorative flowers from the model. Run east to west between the seats at x 220 and 232 cm, just south of y 55 cm. Check the 9 mm beetle hooks its front feet, tips, paddles six legs and leaves in the south camera view."
+        ]
+      }
+    }
+  ]
+}
