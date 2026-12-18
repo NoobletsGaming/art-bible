@@ -791,7 +791,7 @@
       "check": "Chibi can reach latch and pass without intersecting the leaf.",
       "concept": "approved",
       "isolation": "ready",
-      "evidence": "Isolated exterior awaits review on #33. Use the right jamb for inward swing when viewed from outside. The procedural shell lacks this arched door."
+      "evidence": "Review paused while the raised porch is considered on #33. Keep the arched door as a candidate and check glazing and threshold fit."
     },
     "home.roomdoors": {
       "id": "home.roomdoors",
@@ -847,7 +847,7 @@
       "check": "The same window anchors the family and solitary photograph views.",
       "concept": "approved",
       "isolation": "covered",
-      "evidence": "017 B fixes the south curtain and eaves. Include this framed opening in world.cottage, with home.curtains as a separate cloth reference."
+      "evidence": "Use the south curtain for the matched views. Check the open leaves above the new porch roof in world.cottage revision B."
     },
     "home.eastwindow": {
       "id": "home.eastwindow",
@@ -917,7 +917,7 @@
       "check": "No picture appears after button presses. Plug reads from side.",
       "concept": "reference",
       "isolation": "needed",
-      "evidence": "019 C fixes the wall position. Show the unplugged cable, socket and subtle reflection for fx.house.quiet on the same sheet."
+      "evidence": "Try a curved glass CRT and tactile controls with the visible unplugged cable. Keep the reflection quiet. No fixed year."
     },
     "home.remote": {
       "id": "home.remote",
@@ -1179,7 +1179,7 @@
       "source": "art:artwork/studies/017-arrival/revision-b/render.png|game:features/building/items/framed_keepsake/framed_keepsake.tscn|art:act-1/volume-3/site-photo.svg",
       "scenes": "02,07",
       "variants": "Family shutter / solitary echo",
-      "spec": "3:2 image from (0, −7, 1.1). Same lens, path and window on return.",
+      "spec": "3:2 matched views. Test the revised porch camera and family marks in the world.cottage revision B brief before locking the lens.",
       "check": "Matched frames keep the curtain and branch in the same positions.",
       "concept": "reference",
       "isolation": "needed",
@@ -1211,7 +1211,7 @@
       "check": "Props remain accounted for when Mum draws and leaves.",
       "concept": "reference",
       "isolation": "needed",
-      "evidence": "010 H supplies Mum’s binder and phone. Isolate the two grips, keeping both clear of the writing hand at lunch."
+      "evidence": "Retain the binder. Revisit the phone silhouette against the timeless 1980s influence before isolation. Keep the writing hand free."
     },
     "home.handmover": {
       "id": "home.handmover",
@@ -2016,14 +2016,14 @@
       "name": "Family house shell",
       "owner": "environment",
       "status": "missing",
-      "source": "art:artwork/production/world.cottage/render.png|art:artwork/production/world.cottage/prompt.md|art:artwork/studies/017-arrival/revision-b/render.png|art:act-1/volume-3/house-elevations.svg|source:resources/environment/props/valley_cottage/ValleyAcornCottage.blend|game:levels/intro_home/home_shell.gd",
+      "source": "art:artwork/production/world.cottage/revision-b/render.png|art:artwork/production/world.cottage/revision-b/prompt.md|art:artwork/production/world.cottage/render.png|art:artwork/production/world.cottage/prompt.md|art:artwork/studies/017-arrival/revision-b/render.png|art:act-1/volume-3/house-elevations.svg|source:resources/environment/props/valley_cottage/ValleyAcornCottage.blend|game:levels/intro_home/home_shell.gd",
       "scenes": "01,02,03,04,05,06,07,09",
       "variants": "Arrival and empty departure",
-      "spec": "10 × 8 m shell, east–west ridge, south eaves. South door x 3 and east casement.",
+      "spec": "10 × 8 m enclosed shell, east gable, yellow siding and full-width raised porch. South door x 3 m. East casement y 2 m.",
       "check": "Match front curtain and east window. Preserve both views.",
-      "concept": "approved",
+      "concept": "reference",
       "isolation": "ready",
-      "evidence": "Owner approved the isolated cottage on #33. Use Volume III for the x 3 m entry and roof pitch. The placeholder and fantasy cottage do not match."
+      "evidence": "Revision B awaits review on #33. The earlier shell is historical. Test the porch, photo marks and window clearances before modelling."
     },
     "world.neighbours": {
       "id": "world.neighbours",
@@ -2037,7 +2037,7 @@
       "check": "Home reads as part of a row from car and field.",
       "concept": "reference",
       "isolation": "covered",
-      "evidence": "Atlas J establishes repeated compact houses. Derive the row from world.cottage with roof and paint variations, preserving 2–4 m gaps."
+      "evidence": "Keep Atlas J spacing. Vary clapboard colours, porch shapes and shutters across the timeless West Virginia neighbourhood."
     },
     "world.city": {
       "id": "world.city",
@@ -2149,7 +2149,7 @@
       "check": "South curtain and branch read in both matching frames.",
       "concept": "reference",
       "isolation": "covered",
-      "evidence": "017 B gives the porch and low planting. Include the porch with world.cottage and reuse world.hedges for the boundary."
+      "evidence": "Test the full porch in world.cottage revision B. Keep the swing and fern to the left and preserve a clear approach to the steps."
     },
     "world.lake": {
       "id": "world.lake",
