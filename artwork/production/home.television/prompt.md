@@ -1,6 +1,6 @@
 # Television and unplugged lead · home.television
 
-environment · Scenes 03,05,06,09 · Draft for #34 · Model status missing
+environment · Scenes 03,05,06,09 · Approved on #34 · Model status missing
 
 [Render](render.png) from [group sheet](../../../artwork/production/sheets/b/B2.png), pixel bounds [0, 142, 771, 950].
 Objects are scaled independently. Dimensions are proposals for modelling.

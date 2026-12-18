@@ -1,6 +1,6 @@
 # Television remote · home.remote
 
-environment · Scenes 05,06,09 · Draft for #34 · Model status missing
+environment · Scenes 05,06,09 · Approved on #34 · Model status missing
 
 [Render](render.png) from [group sheet](../../../artwork/production/sheets/b/B2.png), pixel bounds [825, 489, 1465, 1022].
 Objects are scaled independently. Dimensions are proposals for modelling.

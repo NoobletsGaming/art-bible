@@ -892,9 +892,9 @@
       "variants": "Static",
       "spec": "Low timber table between sofa and TV. Rounded edges.",
       "check": "Leave the passage from entry to stair clear.",
-      "concept": "reference",
+      "concept": "approved",
       "isolation": "ready",
-      "evidence": "B2.png draft for review on #34. 019 C shows a low table in front of the sofa. No matching table in building items. Keep its rounded edges clear of the stair route."
+      "evidence": "B2.png approved on #34. 019 C shows a low table in front of the sofa. No matching table in building items. Keep its rounded edges clear of the stair route."
     },
     "home.television": {
       "id": "home.television",
@@ -906,9 +906,9 @@
       "variants": "Dark screen / remote attempts",
       "spec": "Dark reflective screen against west wall. Short unplugged cable beside socket.",
       "check": "No picture appears after button presses. Plug reads from side.",
-      "concept": "reference",
+      "concept": "approved",
       "isolation": "ready",
-      "evidence": "B2.png draft for review on #34. Try a curved glass CRT and tactile controls with the visible unplugged cable. Keep the reflection quiet. No fixed year."
+      "evidence": "B2.png approved on #34. Try a curved glass CRT and tactile controls with the visible unplugged cable. Keep the reflection quiet. No fixed year."
     },
     "home.remote": {
       "id": "home.remote",
@@ -920,9 +920,9 @@
       "variants": "Sofa / held / returned",
       "spec": "Small matte plastic handset with tactile buttons. Hand socket.",
       "check": "Three optional attempts return it to the sofa.",
-      "concept": "reference",
+      "concept": "approved",
       "isolation": "ready",
-      "evidence": "B2.png draft for review on #34. The scene specifies a handset but gives no dedicated view. Model a small matte body and grip point aligned to the television."
+      "evidence": "B2.png approved on #34. The scene specifies a handset but gives no dedicated view. Model a small matte body and grip point aligned to the television."
     },
     "home.kitchen": {
       "id": "home.kitchen",
@@ -934,9 +934,9 @@
       "variants": "Static / quiet house",
       "spec": "Worktops along north and east walls, warm timber and painted fronts.",
       "check": "Dining route remains clear and surfaces match 019 C.",
-      "concept": "reference",
+      "concept": "approved",
       "isolation": "ready",
-      "evidence": "B3.png draft for review on #34. 019 C establishes the north and east worktops. No matching kitchen set in building items. Isolate fitted modules around the dining route."
+      "evidence": "B3.png approved on #34. 019 C establishes the north and east worktops. No matching kitchen set in building items. Isolate fitted modules around the dining route."
     },
     "home.fridge": {
       "id": "home.fridge",
@@ -948,9 +948,9 @@
       "variants": "Closed / humming",
       "spec": "Freestanding fridge with quiet loop anchor in kitchen.",
       "check": "Hum becomes audible after goodbye without an open-door action.",
-      "concept": "reference",
+      "concept": "approved",
       "isolation": "covered",
-      "evidence": "B3.png draft for review on #34. 019 C and the kitchen layout place the appliance. Include the closed fridge in home.kitchen with a separate hum attachment."
+      "evidence": "B3.png approved on #34. 019 C and the kitchen layout place the appliance. Include the closed fridge in home.kitchen with a separate hum attachment."
     },
     "home.diningtable": {
       "id": "home.diningtable",
@@ -964,7 +964,7 @@
       "check": "Mum reaches the brochure without crossing Chibi.",
       "concept": "approved",
       "isolation": "ready",
-      "evidence": "B3.png draft for review on #34. 021 C sets the central brochure and hand reach. No dining table in building items. Isolate the table at adult scale with room for three meals."
+      "evidence": "B3.png approved on #34. 021 C sets the central brochure and hand reach. No dining table in building items. Isolate the table at adult scale with room for three meals."
     },
     "home.diningchairs": {
       "id": "home.diningchairs",
@@ -976,9 +976,9 @@
       "variants": "Tucked / occupied",
       "spec": "Four timber chairs with adult seats. Chibi sits nearest hall.",
       "check": "Keep the fourth chair out of the walking route.",
-      "concept": "reference",
+      "concept": "approved",
       "isolation": "covered",
-      "evidence": "B3.png draft for review on #34. 019 C and 021 C show seats around the table. Include the four chairs with home.diningtable and test the clear hall approach."
+      "evidence": "B3.png approved on #34. 019 C and 021 C show seats around the table. Include the four chairs with home.diningtable and test the clear hall approach."
     },
     "home.parentbed": {
       "id": "home.parentbed",

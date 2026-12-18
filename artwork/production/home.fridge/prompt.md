@@ -1,6 +1,6 @@
 # Fridge · home.fridge
 
-environment · Scenes 03,04,05,06,09 · Draft for #34 · Model status missing
+environment · Scenes 03,04,05,06,09 · Approved on #34 · Model status missing
 
 [Render](render.png) from [group sheet](../../../artwork/production/sheets/b/B3.png), pixel bounds [890, 0, 1400, 509].
 Objects are scaled independently. Dimensions are proposals for modelling.
