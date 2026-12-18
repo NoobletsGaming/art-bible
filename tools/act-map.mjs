@@ -76,15 +76,21 @@ label(0,4,'Home · 10 × 8 m','middle');label(0,1.5,'South window at x 3','middl
 label(5,-1,'Mum · 3 m recall','start',gold);label(7,-4.5,'To field →','start',red)
 label(1,-7.5,'Camera','start',blue);label(10,-9.05,'Moving truck','middle')
 label(-14,-10.5,'Street edge');key(9,3,3);save('garden')
-begin(340,306,3.45);district();field()
-for(const x of [-11,75])line([[x,75],[x,-58]],gold,2,'6 5')
-label(-49,65,'Golf','middle');label(34,65,'Tennis','middle')
-label(0,16,'Home','middle');label(-78,3,'Pier','middle');label(-80,34,'Lake','middle')
-label(43,23,'Park','middle');label(116,40,'Woods','middle')
-label(60,-41,'Creek','middle')
-dot([-49,-35],green,34);dot([-49,-35],cream,32)
-line([[-49,-27],[-49,-35],[-42,-39]],green,3)
-label(-49,-53,'Mum’s ink','middle');label(110,-43,'A4 · three panels','middle')
+// Landscape A4 brochure, with two folds and a separate closed view.
+g='<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 520" font-family="Arial,sans-serif" fill="#285444"><rect width="900" height="520" fill="#fffaf0"/>'
+g+='<text x="25" y="34" font-size="24" font-weight="bold">Lunch · the A4 brochure</text>'
+g+='<rect x="35" y="65" width="570" height="403" rx="3" fill="#f4ebd8" stroke="#285444" stroke-width="2"/>'
+for(const x of [225,415])g+='<path d="M'+x+' 65V468" stroke="#a36b23" stroke-width="2" stroke-dasharray="6 5"/>'
+g+='<g font-size="18"><text x="50" y="93">Lake &amp; homes</text><text x="240" y="93">Field &amp; woods</text><text x="430" y="93">Clubs</text></g>'
+g+='<path d="M50 112H125V225H50Z" fill="#a9d5df"/><path d="M82 248L155 190L202 188" stroke="#246385" stroke-width="5" fill="none"/>'
+for(let i=0;i<3;i++)g+='<rect x="'+(132+i*24)+'" y="151" width="19" height="24" fill="#e5be89"/>'
+g+='<rect x="250" y="125" width="136" height="83" fill="#dce8cc" stroke="#285444"/><path d="M260 217H386L401 245" stroke="#a36b23" stroke-width="3" fill="none"/>'
+g+='<g fill="#dce8cc"><circle cx="272" cy="280" r="22"/><circle cx="313" cy="295" r="24"/><circle cx="363" cy="275" r="27"/></g>'
+g+='<rect x="439" y="122" width="141" height="66" fill="#dce8cc"/><text x="449" y="161" font-size="17">Golf</text><rect x="439" y="202" width="141" height="66" fill="#c5ddd8"/><text x="449" y="241" font-size="17">Tennis</text>'
+g+='<g stroke="#246385" stroke-width="3" fill="none" stroke-linecap="round"><path d="M265 395L285 375L306 395V425H265Z M280 425V406H292V425"/><circle cx="352" cy="400" r="25"/><path d="M352 381V400L365 407"/></g>'
+g+='<text x="240" y="451" font-size="15">Mum’s house &amp; 4 o’clock</text>'
+g+='<rect x="650" y="65" width="190" height="403" rx="5" fill="#e8d8c5" stroke="#285444" stroke-width="2"/><text x="671" y="141" font-size="18">Folded</text><text x="671" y="165" font-size="15">99 × 210 mm</text><path d="M674 200H811 M674 208H811" stroke="#a36b23"/>'
+g+='<text x="35" y="496" font-size="16">297 × 210 mm open · two folds · leave the centre panel margin clear for ink</text>'
 save('brochure')
 const crossing=win[2]+(wing[2]-win[2])*(southRail[1]-win[1])/(wing[1]-win[1])
 if(crossing<southRail[3]||length(walk.slice(0,3))!==67||length([walk.at(-1),trail[0]])!==0) throw Error('Broken route')
@@ -135,21 +141,22 @@ label(101,22,'Trail · walk back','middle')
 label(84,11,'Gap','middle');label(65,-1,'Wing','middle');label(115,6,'Log','middle')
 label(-9,-22,'Red  /  playable path, width exaggerated      Ochre  /  interior access      Grey  /  scenery')
 save('access')
-begin(104,420,49)
-line([[0,0],[0,7.5],[.4,7.5]],green,4)
+begin(222,420,49)
+line([[0,0],[0,6],[-4,7.5]],green,4)
 line([[0,0],[7.5,0]],green,2)
 line([[2,0],[2,1.25]],red,7)
 line([[0,3.7],[0,5.2]],blue,10)
-line([[7,1.1],[0,7.5]],gold,3)
+line([[7,1.1],[-4,7.5]],gold,3)
+line([[7,1.1],[0,6]],gold,3)
 line([[7,1.1],[2,0]],gold,3)
 line([[7,1.1],[0,2.976]],green,2,'5 4')
 dot([7,1.1],red,7)
-label(.3,7.6,'Ridge h 7.5');label(.3,4.35,'Window');label(2,-.6,'Family','middle')
+label(-1.9,8,'Ridge h 7.5');label(.3,4.35,'Window');label(2,-.6,'Family','middle')
 label(7,-.6,'Camera','middle');label(8,6.8,'3∶2 still · north-facing')
-label(8,5.8,'Top required  +42.4°');label(8,5,'Feet required  −12.4°')
+label(8,5.8,'Eaves required  +35.0°');label(8,5,'Feet required  −12.4°')
 label(8,4.2,'Aim  +15°');label(8,3.4,'Vertical span  58.4°')
-label(8,2.1,'Keep the same composition')
-label(8,1.55,'on the return from the door.')
+label(8,2.1,'Match this frame')
+label(8,1.55,'on the return.')
 label(0,-1.55,'Side section  /  south is right  /  camera 7 m from façade at h 1.1')
 save('photo')
 
@@ -166,6 +173,9 @@ near(Math.atan2(goal[1]-win[1],goal[0]-eye[0])*180/Math.PI,13.23,.05)
 near(Math.atan2(wing[1]-win[1],wing[0]-eye[0])*180/Math.PI,-6.57,.05)
 const heightAngle=(distance,h)=>Math.atan2(h-photo[2],distance)*180/Math.PI
 const halfVertical=Math.atan(Math.tan(40*Math.PI/180)/1.5)*180/Math.PI
-if(heightAngle(family[1]-photo[1],0)<15-halfVertical || heightAngle(-photo[1],7.5)>15+halfVertical)
-  throw Error('Photograph crop loses feet or ridge')
+if(heightAngle(family[1]-photo[1],0)<15-halfVertical || Math.max(heightAngle(-photo[1],6),heightAngle(4-photo[1],7.5))>15+halfVertical)
+  throw Error('Photograph crop loses feet or roof')
+const shot=[63,-7], bearing=p=>Math.atan2(p[1]-shot[1],p[0]-shot[0])*180/Math.PI
+for(const p of [goal,wing]) if(Math.abs(bearing(p)-55)>35) throw Error('018 subject outside frame')
+for(const p of [ball,tree]) if(Math.abs(bearing(p)-55)<=35) throw Error('018 reveal needs revised blocking')
 near(length([[0,0],[55,20],[115,45],[185,45],[220,55]]),230,1)

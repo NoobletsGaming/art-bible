@@ -22,7 +22,7 @@
 
 ![Upper floor with bedroom furniture, window openings and the landing route](house-upper.svg)
 
-**03, 05–06 · Upper floor.** Leave the larger south-west bedroom, shared two-desk study and bathroom closed. Chibi’s door stands ajar. Set the yellow bed loosely along the north wall of her room, head west, foot pulled forward about half a metre. The hand-drawn strawberry box rests by the west partition. Leave space to kneel and later sit in the sun.
+**03, 05–06 · Upper floor.** Close the doors to the larger south-west bedroom, shared two-desk study and bathroom. Show the open stair well along the north wall, with a guard at its exposed edge and a clear landing at the east end. Chibi’s door stands ajar. Set the yellow bed loosely along the north wall of her room, head west, foot pulled forward about half a metre. The hand-drawn strawberry box rests by the west partition. Leave space to kneel and later sit in the sun.
 
 **Two openings.** The south window, centred at x 3, belongs in the family photograph. The east casement, centred at y 2, gives Chibi the view of the field. Keep a clear standing place just inside it. The door opens from the hall at the landing. Leave the centre of the room free for her turn towards the empty doorway and for the low seated pose in the sun.
 
@@ -40,9 +40,9 @@
 
 ## The shape from the street
 
-![South gable and east roof elevation with the two bedroom windows](house-elevations.svg)
+![South roof slope and east gable elevation with the two bedroom windows](house-elevations.svg)
 
-**02 and 07 · Exterior.** The south elevation is 10 m wide. The door is centred on x 3 and rises to h 2.2. The west ground-floor window sits below the left roof slope. Above the east half of the façade, the bedroom’s south window spans x 2.3 to 3.7. Both bedroom sills sit at h 3.7 and the heads at h 5.2. The eaves are at h 6 and the ridge at h 7.5.
+**02 and 07 · Exterior.** The south elevation is 10 m wide. The door is centred on x 3 and rises to h 2.2. The west ground-floor window sits below the left roof slope. Above the east half of the façade, the bedroom’s south window spans x 2.3 to 3.7. Both bedroom sills sit at h 3.7 and the heads at h 5.2. The eaves are at h 6 and the ridge at h 7.5. Run the ridge east–west, with the gable facing east as in 017 B.
 
 **From the east.** The casement spans y 1.4 to 2.6. Give it a visible central meeting rail and a curtain that lifts lightly in the breeze. Keep the flower stem outside the opening. From the street, the south curtain and the doorway identify home together. From the field, the east casement is the familiar point above the rail.
 

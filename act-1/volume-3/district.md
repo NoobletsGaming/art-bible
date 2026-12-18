@@ -24,7 +24,7 @@
 
 **04, 06, 12 · Prop brief.** Draw the pier as a wooden comb, the goal as a white frame and the woodland as overlapping crowns. Keep Mum’s tennis courts and Dad’s golf green large enough to recognise beneath their fingers. Their positions are graphic placeholders outside the walking route. Leave the park unnamed until the owner chooses. Strawberry Hollow names the neighbourhood.
 
-**Plan the folds.** Centre a landscape A4 brochure on the lunch table, pen beside it. Fold twice into three panels, roughly 99 × 210 mm closed. Mum reaches across to sketch four o’clock in the clear margin. Chibi finds the folded paper by the door later. Retain the creases and ink through the fall. Keep the walk to Pip off the print.
+**Plan the folds.** Centre a landscape A4 brochure on the lunch table, pen beside it. Fold twice into three panels, roughly 99 × 210 mm closed. Mum reaches across to draw the house and a clock showing four in the clear margin. Chibi finds the folded paper by the door later. Retain the creases and ink through the fall. Keep the walk to Pip off the print.
 
 ---
 
@@ -54,7 +54,7 @@
 
 **Through the east window.** Test the eye at (4.2, 2, 4.25), 80 cm inside the east wall. Aim 3° south of east with a 56° horizontal field. The west-facing net sits left at +13.2°, the butterfly at −6.6° and the pink tree at −8.6°. Leave the woodland visible beyond the flowers. The wing ray clears the 85 cm rail by 1.33 m at x 47.63.
 
-**Back from the path.** At the same point turn west and find the casement just above the rail. At a child’s eye height of 1.1 m the reverse ray still clears it. A close butterfly and the house lie in very different directions. Give home its own glance. Keep the bright gap, field, sky and flowering bough of Park G in the encounter frame. Do not move the house into that shot.
+**Back from the path.** At the same point turn west and find the casement just above the rail. At a child’s eye height of 1.1 m the reverse ray still clears it. A close butterfly and the house lie in very different directions. Give home its own glance. Keep the bright gap, field, sky and flowering bough in the encounter frame. The ball belongs in scene 08; the trunk comes into view as Chibi turns to follow the butterfly. Do not move the house into that shot.
 
 ---
 
@@ -82,6 +82,6 @@
 
 ![Vertical framing for the matching family and solitary photographs](site-photo.svg)
 
-**Lens check.** The child’s shoes and the top of the gable span nearly 55° vertically. An 80° horizontal lens cropped directly to 16∶9 gives only about 50.5° vertically. A 3∶2 family photograph at that horizontal angle gives 58.4°. Keep the same vertical field for the afternoon gameplay echo and let widescreen reveal a little more on each side. No need to cut off the roof or move the family.
+**Lens check.** The child’s shoes and the front eaves span about 47.4° vertically. The ridge sits 4 m behind the façade and subtends about 30.2° from the camera. An 80° horizontal lens cropped directly to 16∶9 gives only about 50.5° vertically. A 3∶2 family photograph at that horizontal angle gives 58.4°. Keep the same vertical field for the afternoon gameplay echo and let widescreen reveal a little more on each side. No need to cut off the roof or move the family.
 
 **Rehearsal.** Put the picture mark at (0, −2), three metres west of the door axis, before Chibi turns east. Keep the empty drive readable on the walk out. A photograph made by the last mover and one taken with a timer can use the same tripod mark. Leave that choice open.

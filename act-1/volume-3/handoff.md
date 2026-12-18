@@ -4,7 +4,7 @@
 
 **017 B · The arrival pair.** Draw the south front from the photograph mark, then remove people, vehicles and clutter except Chibi. Reuse the same lens and trim. The curtain has to read twice. Try ivory render, a softly tiled blue-grey roof, restrained timber at the porch and a painted door. Let the surrounding houses share eaves and garden boundaries with slight shifts of colour. The family sees a considerable step up.
 
-**018 C · Park G framing.** Start just south of the path at (63, −7, 1.1), looking north-east towards the wing. Keep the field behind the child, flowering branch above and unbroken woodland beyond the net. Clear sky immediately around the orange silhouette matters more than fitting every landmark in. Compare the same view at phone size. Check clear spring light, then a muted sky test for readability.
+**018 C · Park G framing.** Start just south of the path at (63, −7, 1.1), aiming 55° north of east with a 70° horizontal field. Keep the field behind the child, flowering branch above and unbroken woodland beyond the net. See the ball in 08 and reveal the trunk on the turn. Clear sky immediately around the orange silhouette matters more than fitting every landmark in. Compare the same view at phone size. Check clear spring light, then a muted sky test for readability.
 
 ---
 
@@ -12,7 +12,7 @@
 
 **019 C · Follow the socks.** Draw a roof-off axonometric from the south-west and a child-height reverse from the landing. Register both floors on the stair. The door reveals the foot of the stair and a tempting glimpse into the west room. Keep shoe rack, low hooks and the table at the margins. Draw the closed rooms as boundaries. Remove a wall only for the diagram.
 
-**021 C · Lunch into quiet.** Draw across the table at seated height. Three hands can reach the park. Allow room for Dad’s mock handshake, Mum’s backhand and Chibi folding the wrapper. Stage a separate hall view of the goodbye if a partition interrupts the sightline. For the empty-house reverse, show paper bags, coffee cups, strawberry milk, quiet fridge, remote and the dark television reflecting a child. Identify which props move between frames.
+**021 C · Lunch into quiet.** Draw across the table at seated height. Place the trifold at the centre of the table. Mum draws a house and a four o’clock clock beside it, then leaves it by the door. Allow room for Dad’s mock handshake, Mum’s backhand and Chibi folding the wrapper. Stage a separate hall view of the goodbye if a partition interrupts the sightline. For the empty-house reverse, show paper bags, coffee cups, strawberry milk, quiet fridge, remote and the dark television reflecting a child. Identify which props move between frames.
 
 **020 E · The square of sun.** Reconcile 004 and 005 with the corner room. Honey floor, yellow bedding, mint hoodie and a mostly empty floor. Draw the open box before and after dressing, with the goggles in the paper until both choices are complete. Follow with the optional outside visitor. Check that the sill, curtain and branch stay in the same positions from both sides of the wall.
 
@@ -24,7 +24,7 @@
 
 **023 · Six contacts.** Show the slip, back slide, grip, pivot, sole and tumble from the south. Bring a full-sized hand study to the ribbon fork. Keep the carving under the moss until contact. Draw the same fork from below with neither light nor butterfly. The change of scale should read in silhouette. The ribbon has no glow.
 
-**024 B · A place to sit.** Check Chibi at 5 cm and a slightly shorter Pip against the same clover, web and fallen twig. Stage the spider’s correction, wings poking out, the retreat, the girls following the same effort and the last smile. Use Study 008 for acting and 009 for Pip’s first wings. Pair the final frame with the bedroom floor. The beetle can leave without crossing a hand or a foot. Hold the gap between the girls.
+**024 B · A place to sit.** Check Chibi at 5 cm and Pip at 4 cm against the same clover, web and fallen twig. Stage the spider’s correction, wings poking out, the retreat, the girls following the same effort and the last smile. Use Study 008 for acting and 009 for Pip’s first wings. Pair the final frame with the bedroom floor. The beetle can leave without crossing a hand or a foot. Hold the gap between the girls.
 
 ---
 
@@ -34,7 +34,7 @@ Use the following **trial dimensions** for comparison, measured in the same worl
 
 | Reference | Physical size | Relative to 5 cm Chibi |
 |---|---|---|
-| Pip standing | Slightly shorter | Under 1 × |
+| Pip standing | 4 cm | 0.8 × |
 | Orange wings spread | 6 cm | 1.2 × |
 | Clover underside | 11 cm above moss | 2.2 × |
 | Overlapping leaf shelter | 24 cm across | 4.8 × |

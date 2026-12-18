@@ -52,7 +52,7 @@
 
 **Window and field.** Volume III needs one connected map showing the car approach, garden photograph, entrance, stairs, bedroom, empty goal and route to the trees. Check what is visible at a child’s eye height from both sides of the window. Keep a space for the butterfly against the sky.
 
-**Hands and scale.** Pair the slope before and after the fall. Use five centimetres for Chibi and a slightly smaller Pip. Six and eight are comparison poses only. Keep the girls close enough in scale to read both faces. Preserve the ordinary ribbon.
+**Hands and scale.** Pair the slope before and after the fall. Use five centimetres for Chibi and four centimetres for Pip. Six and eight are comparison poses only. Keep the girls close enough in scale to read both faces. Preserve the ordinary ribbon.
 
 **Costume.** Use the familiar striped trainers throughout. Study 007 records peach and two lavender stripes. Check the colour beside the earlier shoe study before modelling. The goggles stay on her forehead after dressing. Grass and soil travel with her.
 

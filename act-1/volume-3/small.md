@@ -28,13 +28,13 @@ Keep the action low enough for both seated girls to follow. Pip’s gaze leads C
 
 ---
 
-## Earlier height trials
+## Chibi and Pip at scale
 
-![Equal-scale comparison of five, six and eight centimetre Chibi against five centimetre Pip](small-scale.svg)
+![Chibi at 5 cm and Pip at 4 cm on a common ground plane](small-scale.svg)
 
-**Current direction.** Chibi stands 5 cm tall. Pip is a little smaller, with her precise height still open. The plate records earlier comparisons with a fixed 5 cm Pip. For the current pairing preserve the common ground plane, shorten Pip and test her upward glance.
+**Approved heights.** Chibi stands 5 cm tall and Pip stands 4 cm tall. Pip is 0.8 times Chibi’s height. Use the same ground plane for both figures. Test their seated poses at the 12 cm centre spacing and keep the beetle visible between them.
 
-Repeat the comparison with the same crouch and the same space between the seats. The taller figure needs room to fold her legs without covering the beetle. The root and ribbon belong to the approach view and must retain their measurements across all three trials. Match the butterfly and log to the preceding scenes. Check hand, foot and head contacts with a proportioned model before accepting any reach.
+Match the root, ribbon, butterfly and log to the preceding scenes. Check hand, foot and head contacts with proportioned models before accepting any reach.
 
 ---
 

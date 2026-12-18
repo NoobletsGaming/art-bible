@@ -8,7 +8,7 @@ It is half past ten on a spring morning. Eight-year-old Chibi watches trees flic
 
 Upstairs, Chibi can see the empty goal and a pink tree at the far corner of the field. She turns to show somebody. The doorway is empty.
 
-At lunch her parents make plans over a little folded map. Each time Chibi tries to join in, her gestures grow smaller. Mum draws a house and a clock showing four. She kisses Chibi’s forehead before they go.
+At lunch her parents make plans over a little folded map. Each time Chibi tries to join in, her gestures grow smaller. Mum draws a house and a clock showing four at the table, then leaves the folded map inside the door. She kisses Chibi’s forehead before they go.
 
 Chibi sits beside the box she packed herself. She puts on her trainers and scarf, then adds the goggles every proper adventurer needs. At the pink tree an orange butterfly almost settles on her finger.
 

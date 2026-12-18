@@ -54,4 +54,4 @@
 <circle cx="534" cy="348" r="7" fill="#b4415a"/>
 <path d="M534 348L630 353M618 344L630 353L616 361" fill="none" stroke="#b4415a" stroke-width="4"/>
 <text x="464" y="494" font-family="Helvetica,Arial" font-size="17" font-weight="bold" text-anchor="middle" fill="#23473e">Front curtain</text>
-</g></svg>
+<g stroke="#23473e" fill="none"><path d="M222 248V310" stroke-width="4"/><path d="M76 68H322" stroke="#a5754c" stroke-width="4" stroke-dasharray="5 3"/></g></g><g font-family="Arial" font-size="14" fill="#23473e"><text x="16" y="48">Dashed edge</text><text x="16" y="67">Stair guard</text><text x="16" y="271">Solid door</text><text x="16" y="290">Parents’ room</text><path d="M107 282L382 282" stroke="#23473e" stroke-width="1" fill="none"/></g></svg>
