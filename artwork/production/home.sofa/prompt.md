@@ -1,6 +1,6 @@
 # Lounge sofa · home.sofa
 
-Environment · 03, 05, 06, 09 · [Draft](render.png) for #34 · Model missing
+Environment · 03, 05, 06, 09 · [Approved](render.png) on #34 · Model missing
 
 Use [019 C](../../studies/019-cutaway/revision-c/render.png) for upholstery and the [ground floor](../../../act-1/volume-3/house-ground.svg) for placement. Face the west television. The plan allows roughly 2.60 × 0.78 m. Try 0.84 m overall height and a 0.43 m seat. Use metres, Y up, north −Z and a floor-centred pivot.
 
