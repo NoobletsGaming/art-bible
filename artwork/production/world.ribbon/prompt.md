@@ -1,6 +1,6 @@
 # Pink ribbon on root · world.ribbon
 
-environment · Scenes 11,12,13,14,15 · Draft for #41 · Model status missing
+environment · Scenes 11,12,13,14,15 · Approved on #41 · Model status missing
 
 [Render](render.png) from [group sheet](../../../artwork/production/sheets/i/I2.png), pixel bounds [110, 0, 1420, 445].
 Objects are scaled independently. Dimensions are proposals for modelling.

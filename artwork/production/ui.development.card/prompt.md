@@ -1,6 +1,6 @@
 # Development card · ui.development.card
 
-Revision B for review on #42 · UI art · after Scene 15 · runtime pending
+Revision B approved on #42 · UI art · after Scene 15 · runtime pending
 
 [Review image](render.png) · [Demo with inert support action](preview.html?mock) · [Configured preview](preview.html) · [Settings](card.js) · [First study](../sheets/j/J1.png)
 

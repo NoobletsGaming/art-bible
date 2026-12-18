@@ -1,6 +1,6 @@
 # Pip’s dew dipper · world.dipper
 
-environment · Scenes 14,15 · Draft for #41 · Model status revise
+environment · Scenes 14,15 · Approved on #41 · Model status revise
 
 [Render](render.png) from [group sheet](../../../artwork/production/sheets/i/I3.png), pixel bounds [0, 0, 1536, 545].
 Objects are scaled independently. Dimensions are proposals for modelling.

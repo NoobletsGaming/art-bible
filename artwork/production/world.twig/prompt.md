@@ -1,6 +1,6 @@
 # Beetle crossing twig · world.twig
 
-environment · Scenes 14,15 · Draft for #41 · Model status missing
+environment · Scenes 14,15 · Approved on #41 · Model status missing
 
 [Render](render.png) from [group sheet](../../../artwork/production/sheets/i/I3.png), pixel bounds [73, 637, 1463, 980].
 Objects are scaled independently. Dimensions are proposals for modelling.

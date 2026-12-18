@@ -1,6 +1,6 @@
 # Carved sigil geometry · world.sigil
 
-environment · Scenes 11,12 · Draft for #41 · Model status missing
+environment · Scenes 11,12 · Approved on #41 · Model status missing
 
 [Render](render.png) from [group sheet](../../../artwork/production/sheets/i/I2.png), pixel bounds [0, 492, 1536, 1024].
 Objects are scaled independently. Dimensions are proposals for modelling.

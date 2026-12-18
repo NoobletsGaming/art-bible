@@ -1,6 +1,6 @@
 # Fallen crossing log · world.log
 
-environment · Scenes 10 · Draft for #41 · Model status revise
+environment · Scenes 10 · Approved on #41 · Model status revise
 
 [Render](render.png) from [group sheet](../../../artwork/production/sheets/i/I1.png), pixel bounds [0, 0, 1536, 398].
 Objects are scaled independently. Dimensions are proposals for modelling.

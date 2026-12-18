@@ -1297,7 +1297,7 @@
       "variants": "Dormant. Sole contact. Flash. Fade to unlit",
       "spec": "Golden white line with pink edges, short flash on sole contact. No lingering particles or ribbon glow.",
       "check": "Light fades before tumble ends.",
-      "concept": "reference",
+      "concept": "approved",
       "isolation": "covered",
       "evidence": "Include the golden white flash with a pink edge in the world.sigil reference. Match the unlit grooves exactly."
     },
@@ -1451,9 +1451,9 @@
       "variants": "Enter. Read. Dismiss",
       "spec": "Atlas clouds, replaceable icon and live text. Optional Patreon links.",
       "check": "Card follows full fade and reads at phone size.",
-      "concept": "reference",
+      "concept": "approved",
       "isolation": "ready",
-      "evidence": "J1 B for review on #42. Keep Atlas return independent. Hide links without verified URLs."
+      "evidence": "J1 B approved on #42. Keep Atlas return independent. Hide links without verified URLs."
     },
     "ui.development.subline": {
       "id": "ui.development.subline",
@@ -1463,11 +1463,11 @@
       "source": "art:artwork/production/ui.development.card/render.png|art:artwork/production/ui.development.card/prompt.md|art:act-1/volume-2/15.md",
       "scenes": "card",
       "variants": "Visible on the development card",
-      "spec": "Proposed smaller line “Strawberry Hollow is in development.”",
+      "spec": "Approved smaller line “Strawberry Hollow is in development.”",
       "check": "Keep main line visually primary.",
-      "concept": "brief",
+      "concept": "approved",
       "isolation": "covered",
-      "evidence": "Use ui.development.card for the proposed subordinate line. Final copy remains open."
+      "evidence": "Use ui.development.card for the proposed subordinate line. Copy approved with J1 B."
     },
     "ui.development.input": {
       "id": "ui.development.input",
@@ -2431,9 +2431,9 @@
       "variants": "Approach, climb, reverse landing",
       "spec": "Log rises 55 cm above trail. Bark grip and 2 m stopping space each side.",
       "check": "Chibi can plant a palm and cross both directions.",
-      "concept": "reference",
+      "concept": "approved",
       "isolation": "ready",
-      "evidence": "I1.png draft for review on #41. FirstSteps-BalanceLog.blend contains a birch trunk and broken branches. Check the 55 cm rise and add clearance for the hand and knee contacts."
+      "evidence": "I1.png approved on #41. FirstSteps-BalanceLog.blend contains a birch trunk and broken branches. Check the 55 cm rise and add clearance for the hand and knee contacts."
     },
     "world.bank": {
       "id": "world.bank",
@@ -2445,9 +2445,9 @@
       "variants": "Dry approach, slide, reverse",
       "spec": "6 m horizontal run, 2 m drop. Soften soil without moving contact marks.",
       "check": "Back slide reaches root before sole reaches sigil.",
-      "concept": "reference",
+      "concept": "approved",
       "isolation": "ready",
-      "evidence": "I1.png draft for review on #41. 023 and trail-blocking.svg specify the 6 m run and 2 m drop. No matching bank with fixed contact marks identified. Shape the slope to the measured route."
+      "evidence": "I1.png approved on #41. 023 and trail-blocking.svg specify the 6 m run and 2 m drop. No matching bank with fixed contact marks identified. Shape the slope to the measured route."
     },
     "world.root": {
       "id": "world.root",
@@ -2473,9 +2473,9 @@
       "variants": "Fluttering tail, fixed knot",
       "spec": "Ordinary frayed pink fabric caught on bark. Attach at knot h 58 cm, tip h 52 cm.",
       "check": "Ribbon stays on same root after catch and shrink.",
-      "concept": "reference",
+      "concept": "approved",
       "isolation": "ready",
-      "evidence": "I2.png draft for review on #41. 023 and small-root.svg identify the ordinary pink fabric. No matching ribbon identified in the props library. Isolate a fixed knot and loose tail."
+      "evidence": "I2.png approved on #41. 023 and small-root.svg identify the ordinary pink fabric. No matching ribbon identified in the props library. Isolate a fixed knot and loose tail."
     },
     "world.sigil": {
       "id": "world.sigil",
@@ -2487,9 +2487,9 @@
       "variants": "Hidden under moss, exposed at sole",
       "spec": "Shallow carved lines on slope at x −60 cm, h 20 cm in landing coordinates.",
       "check": "Sole meets carving after hand catches. Geometry persists dark.",
-      "concept": "reference",
+      "concept": "approved",
       "isolation": "ready",
-      "evidence": "I2.png draft for review on #41. No carved geometry matched. Show the same shallow grooves before contact, at the flash and after the light fades. Include fx.sigil.light."
+      "evidence": "I2.png approved on #41. No carved geometry matched. Show the same shallow grooves before contact, at the flash and after the light fades. Include fx.sigil.light."
     },
     "world.root_ledges": {
       "id": "world.root_ledges",
@@ -2543,9 +2543,9 @@
       "variants": "In use, set beside web",
       "spec": "Small natural scoop proportioned to 4 cm Pip. Separate mesh and resting pose.",
       "check": "Dipper rests by web when Pip steps back.",
-      "concept": "reference",
+      "concept": "approved",
       "isolation": "ready",
-      "evidence": "I3.png draft for review on #41. dew_shell.glb contains a wood cup and wet spot. Adapt it into Pip’s small hand-held scoop with a handle and a resting pose by the web."
+      "evidence": "I3.png approved on #41. dew_shell.glb contains a wood cup and wet spot. Adapt it into Pip’s small hand-held scoop with a handle and a resting pose by the web."
     },
     "world.twig": {
       "id": "world.twig",
@@ -2557,9 +2557,9 @@
       "variants": "Fixed foreground crossing",
       "spec": "Twig 4 mm high, between seats towards south camera. Simple bark surface.",
       "check": "Beetle can tip and leave without crossing either hand or foot.",
-      "concept": "reference",
+      "concept": "approved",
       "isolation": "ready",
-      "evidence": "I3.png draft for review on #41. 024 B and the clearing plan place a 4 mm twig between the girls. The grove socks_twig_line is a clothesline. Isolate a bare crossing twig."
+      "evidence": "I3.png approved on #41. 024 B and the clearing plan place a 4 mm twig between the girls. The grove socks_twig_line is a clothesline. Isolate a bare crossing twig."
     },
     "world.leaf_drops": {
       "id": "world.leaf_drops",
