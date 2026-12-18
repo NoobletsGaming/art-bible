@@ -12,7 +12,6 @@
     "cast.beetle",
     "cast.dog.leash",
     "home.stairs",
-    "home.eastwindow",
     "home.curtains",
     "home.sofa",
     "home.coffeetable",
@@ -791,7 +790,7 @@
       "check": "Chibi can reach latch and pass without intersecting the leaf.",
       "concept": "approved",
       "isolation": "ready",
-      "evidence": "Door B awaits owner review on #33. The approved porch house guides the glazing and brass hardware. The interior reach test remains open."
+      "evidence": "Owner approved door B on #33. Keep the brass knob on the exterior left and the inward hinge on the right. Test interior reach in the blockout."
     },
     "home.roomdoors": {
       "id": "home.roomdoors",
@@ -854,14 +853,14 @@
       "name": "East casement",
       "owner": "environment",
       "status": "missing",
-      "source": "art:artwork/studies/017-arrival/interior-review/window-b/render.png|game:levels/intro_home/home_shell.gd",
+      "source": "art:artwork/production/home.eastwindow/render.png|art:artwork/production/home.eastwindow/prompt.md|art:artwork/production/world.cottage/revision-b/render.png|art:artwork/studies/017-arrival/interior-review/window-b/render.png|game:levels/intro_home/home_shell.gd",
       "scenes": "03,05,06,07,09",
       "variants": "Open / closed",
-      "spec": "Centre y 2 m. Sill 3.7 m, head 5.2 m. Hinged leaves and meeting rail.",
+      "spec": "1.2 × 1.5 m at y 2 m. Sill h 3.7 m. Ivory outward-opening leaves with moving meeting stiles and fixed sage shutters.",
       "check": "From inside, net sits left of pink tree and woodland.",
       "concept": "approved",
-      "isolation": "needed",
-      "evidence": "Window B sets the east view. The intro shell window is procedural. Isolate the opening and hinged leaves against the measured goal and tree rays."
+      "isolation": "ready",
+      "evidence": "Closed and open sheet awaits review on #33. At 72° the goal centre ray clears an ideal leaf by 9 cm. Verify the frame and cloth in context."
     },
     "home.curtains": {
       "id": "home.curtains",

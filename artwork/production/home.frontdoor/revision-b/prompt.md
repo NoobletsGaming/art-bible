@@ -2,7 +2,7 @@
 
 [Render](render.png) · [Approved house](../../world.cottage/revision-b/render.png) · [Ground plan](../../../../act-1/volume-3/house-ground.svg) · [Scene 07](../../../../act-1/volume-2/07.md) · [Batch A #33](https://github.com/NoobletsGaming/art-bible/issues/33)
 
-Environment · Scenes 02–07 and 09 · Isolated draft for review · Model missing
+Environment · Scenes 02–07 and 09 · Isolated exterior approved by owner on #33 · Model missing
 
 ## Fit and finish
 
