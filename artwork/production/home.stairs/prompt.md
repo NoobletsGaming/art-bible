@@ -2,7 +2,7 @@
 
 [Isolated study](render.png) · [Measured section](../../../act-1/volume-3/house-section.svg) · [Ground floor](../../../act-1/volume-3/house-ground.svg) · [Upper floor](../../../act-1/volume-3/house-upper.svg) · [Batch A #33](https://github.com/NoobletsGaming/art-bible/issues/33)
 
-Environment · Scenes 03, 04, 05, 06 and 09 · Isolated draft for review · Model missing
+Environment · Scenes 03, 04, 05, 06 and 09 · Isolated reference approved on #33 · Model missing
 
 ## Form and fit
 

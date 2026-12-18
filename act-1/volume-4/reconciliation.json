@@ -814,9 +814,9 @@
       "variants": "Up / down",
       "spec": "18 rises of 166.7 mm, 17 goings of 250 mm, 1 m clear. North wall.",
       "check": "Walk both ways with headroom and no landing collision.",
-      "concept": "reference",
+      "concept": "approved",
       "isolation": "ready",
-      "evidence": "Oak and ivory flight awaits owner review on #33. Use the section for 18 equal rises, including the top floor. The intro shell has no stair."
+      "evidence": "Oak and ivory flight approved on #33. Use the section for 18 equal rises, including the top floor. The intro shell has no stair."
     },
     "home.stairguard": {
       "id": "home.stairguard",
@@ -828,9 +828,9 @@
       "variants": "Open well / upper landing",
       "spec": "Guard exposed edge of 4.25 m run. Clear landing at east end.",
       "check": "Camera sees the well and Chibi cannot fall through the guard.",
-      "concept": "reference",
+      "concept": "approved",
       "isolation": "covered",
-      "evidence": "Reuse the guard design in home.stairs. Follow the upper plan for the continuation around the well beyond the pictured landing."
+      "evidence": "Reuse the approved guard design in home.stairs. Follow the upper plan for the continuation around the well beyond the pictured landing."
     },
     "home.frontwindow": {
       "id": "home.frontwindow",
