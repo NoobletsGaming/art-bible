@@ -53,3 +53,15 @@ For the separate review edition, use the Node and Chrome setup above and run `np
 ## Act 1 · From car to clearing
 
 [Volume III](act-1-volume-iii.html) maps the route, rooms, sightlines and change of scale. [Open the editable plans and review sequence](act-1/volume-3/README.md). Build this review edition independently with `npm run volume-three`. Place Act-1-Volume-III.pdf alongside the HTML for the download link. The generated PDF stays outside Git.
+
+## Act 1 · Asset catalogue
+
+[Volume IV](act-1-volume-iv.html) lists shared assets and scene requirements. Edit the TSV files and scene notes in [the catalogue](act-1/volume-4/), then run `npm run volume-four` with Node and Chrome. The build regenerates the offline reader, scene manifests and Act-1-Volume-IV.pdf. The PDF stays outside Git.
+
+Art paths are checked against this checkout. Source and game paths are checked against sibling `source-art` and `strawberry-hollow` checkouts when present. Set `SOURCE_ART_ROOT` and `GAME_ROOT` to override those locations, for example
+
+```sh
+SOURCE_ART_ROOT=/path/to/source-art GAME_ROOT=/path/to/strawberry-hollow npm run volume-four
+```
+
+The builder reports any skipped external file validation. A configured root must exist.
