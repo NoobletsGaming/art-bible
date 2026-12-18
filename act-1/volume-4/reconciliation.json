@@ -1,8 +1,6 @@
 {
   "version": 1,
-  "isolationQueue": [
-    "ui.development.card"
-  ],
+  "isolationQueue": [],
   "inspectFirst": [
     "cast.pip",
     "world.woodland",
@@ -1448,21 +1446,21 @@
       "name": "Development card",
       "owner": "UI art",
       "status": "missing",
-      "source": "art:act-1/volume-2/15.md|art:act-1/volume-1/23.md|game:ui/menu/art/shared/title_berry.png",
+      "source": "art:artwork/production/ui.development.card/render.png|art:artwork/production/ui.development.card/prompt.md|art:act-1/volume-2/15.md|art:act-1/volume-1/23.md|game:ui/menu/art/shared/title_berry.png",
       "scenes": "card",
       "variants": "Enter. Read. Dismiss",
       "spec": "“Our story is still growing.” in cream paper with a two-leaf strawberry.",
       "check": "Card follows full fade and reads at phone size.",
-      "concept": "brief",
-      "isolation": "needed",
-      "evidence": "Title berry is a possible motif. Check its silhouette against the two-leaf card design."
+      "concept": "reference",
+      "isolation": "ready",
+      "evidence": "J1.png draft for review on #42. Title berry is a possible motif. Check its silhouette against the two-leaf card design."
     },
     "ui.development.subline": {
       "id": "ui.development.subline",
       "name": "Development note",
       "owner": "Narrative UI",
       "status": "missing",
-      "source": "art:act-1/volume-2/15.md",
+      "source": "art:artwork/production/ui.development.card/render.png|art:artwork/production/ui.development.card/prompt.md|art:act-1/volume-2/15.md",
       "scenes": "card",
       "variants": "Visible on the development card",
       "spec": "Proposed smaller line “Strawberry Hollow is in development.”",
