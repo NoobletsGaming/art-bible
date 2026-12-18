@@ -11,7 +11,6 @@
     "cast.butterfly",
     "cast.beetle",
     "cast.dog.leash",
-    "home.frontdoor",
     "home.stairs",
     "home.eastwindow",
     "home.curtains",
@@ -785,14 +784,14 @@
       "name": "Front door and latch",
       "owner": "environment",
       "status": "missing",
-      "source": "art:artwork/studies/017-arrival/revision-b/render.png|art:act-1/volume-2/07.md|game:levels/intro_home/home_shell.gd",
+      "source": "art:artwork/production/home.frontdoor/render.png|art:artwork/production/home.frontdoor/prompt.md|art:act-1/volume-3/house-ground.svg|art:artwork/studies/017-arrival/revision-b/render.png|art:act-1/volume-2/07.md|game:levels/intro_home/home_shell.gd",
       "scenes": "02,03,04,05,06,07,09",
       "variants": "Open / shut / double catch",
       "spec": "Green painted timber, 2.2 m high. Inward swing with latch pivot.",
       "check": "Chibi can reach latch and pass without intersecting the leaf.",
       "concept": "approved",
-      "isolation": "needed",
-      "evidence": "017 B establishes the colour. Centre the doorway at x 3 m, with a hinge at the jamb. Show the latch, frame and inward swing."
+      "isolation": "ready",
+      "evidence": "Isolated exterior awaits review on #33. Use the right jamb for inward swing when viewed from outside. The procedural shell lacks this arched door."
     },
     "home.roomdoors": {
       "id": "home.roomdoors",
@@ -2024,7 +2023,7 @@
       "check": "Match front curtain and east window. Preserve both views.",
       "concept": "approved",
       "isolation": "ready",
-      "evidence": "Isolated draft awaits owner review on #33. Use Volume III for the x 3 m entry and roof pitch. The placeholder and fantasy cottage do not match."
+      "evidence": "Owner approved the isolated cottage on #33. Use Volume III for the x 3 m entry and roof pitch. The placeholder and fantasy cottage do not match."
     },
     "world.neighbours": {
       "id": "world.neighbours",

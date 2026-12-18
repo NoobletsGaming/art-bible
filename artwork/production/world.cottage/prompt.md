@@ -4,7 +4,7 @@
 
 [Isolated reference](render.png) · [Study 017 B](../../studies/017-arrival/revision-b/render.png) · [Elevations](../../../act-1/volume-3/house-elevations.svg) · [Ground floor](../../../act-1/volume-3/house-ground.svg) · [Upper floor](../../../act-1/volume-3/house-upper.svg)
 
-The approved direction comes from 017 B. This 1536 × 1024 south-east view is the first isolated draft for owner review. The reference pair exists. The production shell is missing. The game’s intro home is a procedural placeholder and ValleyAcornCottage has a different silhouette. Preserve both existing sources.
+The approved direction comes from 017 B. This 1536 × 1024 south-east view was approved by the owner at the first Batch A review. The reference pair exists. The production shell is missing. The game’s intro home is a procedural placeholder and ValleyAcornCottage has a different silhouette. Preserve both existing sources.
 
 ## Model to the plan
 
