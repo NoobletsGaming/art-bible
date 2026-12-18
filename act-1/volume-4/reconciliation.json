@@ -1,10 +1,6 @@
 {
   "version": 1,
   "isolationQueue": [
-    "cast.chibi.travelshoes",
-    "cast.chibi.goggles",
-    "cast.butterfly",
-    "cast.beetle",
     "ui.development.card",
     "world.log",
     "world.bank",
@@ -128,14 +124,14 @@
       "name": "Travel slip-ons",
       "owner": "Character art",
       "status": "missing",
-      "source": "art:artwork/studies/012-family/child-height/render.png|art:act-1/volume-2/02.md",
+      "source": "art:artwork/production/cast.chibi.travelshoes/render.png|art:artwork/production/cast.chibi.travelshoes/prompt.md|art:artwork/studies/012-family/child-height/render.png|art:act-1/volume-2/02.md",
       "scenes": "01,02,03,04,05,06,07,09",
       "variants": "Footwell. Entrance rack. Left at home",
       "spec": "Separate pair from striped adventuring trainers.",
       "check": "Pair stays at the door on the window detour.",
       "concept": "reference",
-      "isolation": "needed",
-      "evidence": "Family sheet gives the footwell context. No distinct travel slip-on master identified. Draw a plain pair separate from the striped trainers."
+      "isolation": "ready",
+      "evidence": "H1.png draft for review on #40. Family sheet gives the footwell context. No distinct travel slip-on master identified. Draw a plain pair separate from the striped trainers."
     },
     "cast.chibi.trainers": {
       "id": "cast.chibi.trainers",
@@ -170,14 +166,14 @@
       "name": "Swimming goggles",
       "owner": "Character art",
       "status": "revise",
-      "source": "art:artwork/studies/007-chibi/goggles.png|source:resources/gear/dive_mask/Chibi_Dive_Mask.blend",
+      "source": "art:artwork/production/cast.chibi.goggles/render.png|art:artwork/production/cast.chibi.goggles/prompt.md|art:artwork/studies/007-chibi/goggles.png|source:resources/gear/dive_mask/Chibi_Dive_Mask.blend",
       "scenes": "03,05,06,07,08,09,10,11,12,13,14,15",
       "variants": "Boxed. Lens peek. Forehead. Tilted",
       "spec": "Keep on forehead after dressing, cosmetic in this act.",
       "check": "One smooth lift and reset over the hair.",
       "concept": "approved",
-      "isolation": "needed",
-      "evidence": "Dive mask master has a single clear lens and separate snorkel parts. Match Study 007 classic paired goggles and verify forehead placement."
+      "isolation": "ready",
+      "evidence": "H1.png draft for review on #40. Dive mask master has a single clear lens and separate snorkel parts. Match Study 007 classic paired goggles and verify forehead placement."
     },
     "cast.pip": {
       "id": "cast.pip",
@@ -338,21 +334,21 @@
       "name": "Orange butterfly",
       "owner": "Character art",
       "status": "missing",
-      "source": "art:artwork/studies/015-creatures/butterfly-b/render.png|art:artwork/studies/015-creatures/README.md",
+      "source": "art:artwork/production/cast.butterfly/render.png|art:artwork/production/cast.butterfly/prompt.md|art:artwork/studies/015-creatures/butterfly-b/render.png|art:artwork/studies/015-creatures/README.md",
       "scenes": "09,10,11,13",
       "variants": "Flight. Hover. Perch. Return",
       "spec": "6 cm wingspan at small scale, orange with cocoa edging.",
       "check": "Match wing silhouette before and after shrinking.",
       "concept": "approved",
-      "isolation": "needed",
-      "evidence": "Study 015 B shows human and fairy viewing distances. No matching butterfly master identified. Preserve marking across views and allow later customization."
+      "isolation": "ready",
+      "evidence": "H2 reuses approved 015 B unchanged. Isolation brief for review on #40. Align spots and forks on an editable template."
     },
     "cast.butterfly.weave": {
       "id": "cast.butterfly.weave",
       "name": "Butterfly wing pattern",
       "owner": "Character art",
       "status": "missing",
-      "source": "art:artwork/studies/015-creatures/butterfly-b/render.png",
+      "source": "art:artwork/production/cast.butterfly/render.png|art:artwork/production/cast.butterfly/prompt.md|art:artwork/studies/015-creatures/butterfly-b/render.png",
       "scenes": "09,10,11,13",
       "variants": "Human view. Close woven detail",
       "spec": "Gold thread loops and stitches suggest craft. Keep editable later.",
@@ -380,14 +376,14 @@
       "name": "Cobalt beetle",
       "owner": "Character art",
       "status": "missing",
-      "source": "art:artwork/studies/015-creatures/render.png",
+      "source": "art:artwork/production/cast.beetle/render.png|art:artwork/production/cast.beetle/prompt.md|art:artwork/studies/015-creatures/render.png",
       "scenes": "14,15",
       "variants": "Walking. Caught. Tipped. Paddling. Righted",
       "spec": "9 mm long, six legs and rounded cobalt shell.",
       "check": "Front legs catch twig then all feet paddle visibly.",
       "concept": "approved",
-      "isolation": "needed",
-      "evidence": "Study 015 A shows the cobalt beetle. No matching beetle master identified. Isolate six legs and shell at 9 mm with a twig grip view."
+      "isolation": "ready",
+      "evidence": "H3.png draft for review on #40. Study 015 A shows the cobalt beetle. No matching beetle master identified. Isolate six legs and shell at 9 mm with a twig grip view."
     },
     "cast.walker.pose": {
       "id": "cast.walker.pose",
@@ -478,7 +474,7 @@
       "name": "Unpack and goggles pose",
       "owner": "Animation",
       "status": "missing",
-      "source": "art:act-1/volume-2/03.md|art:artwork/studies/007-chibi/goggles-transformation.png",
+      "source": "art:artwork/production/cast.chibi.goggles/render.png|art:artwork/production/cast.chibi.goggles/prompt.md|art:act-1/volume-2/03.md|art:artwork/studies/007-chibi/goggles-transformation.png",
       "scenes": "03",
       "variants": "Find. Rip. Lift lens. Lower",
       "spec": "Two hands pull tape and lift goggles to eyes briefly.",
@@ -660,7 +656,7 @@
       "name": "Beetle crossing",
       "owner": "Animation",
       "status": "missing",
-      "source": "art:act-1/volume-2/14.md|art:artwork/studies/015-creatures/render.png",
+      "source": "art:artwork/production/cast.beetle/render.png|art:artwork/production/cast.beetle/prompt.md|art:act-1/volume-2/14.md|art:artwork/studies/015-creatures/render.png",
       "scenes": "14,15",
       "variants": "Climb. Rock. Tip. Paddle. Right. Leave",
       "spec": "Small comic beat in clear gap between seated girls.",
