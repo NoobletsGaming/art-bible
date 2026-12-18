@@ -2,7 +2,7 @@
 
 [Rest and lift](render.png) · [Porch house](../world.cottage/revision-b/render.png) · [East casement](../home.eastwindow/render.png) · [Bedroom pause](../../studies/020-bedroom/revision-e/render.png) · [Batch A #33](https://github.com/NoobletsGaming/art-bible/issues/33)
 
-Environment · Scenes 02, 03, 05, 06, 07 and 09 · Isolated reference for review · Production model missing
+Environment · Scenes 02, 03, 05, 06, 07 and 09 · Isolated reference approved by owner on #33 · Production model missing
 
 ## Shared assembly
 

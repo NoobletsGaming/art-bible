@@ -11,7 +11,6 @@
     "cast.butterfly",
     "cast.beetle",
     "cast.dog.leash",
-    "home.stairs",
     "home.sofa",
     "home.coffeetable",
     "home.television",
@@ -810,28 +809,28 @@
       "name": "Straight staircase",
       "owner": "environment",
       "status": "missing",
-      "source": "art:act-1/volume-3/house-section.svg|art:act-1/volume-3/house-upper.svg|game:levels/intro_home/home_shell.gd",
+      "source": "art:artwork/production/home.stairs/render.png|art:artwork/production/home.stairs/prompt.md|art:act-1/volume-3/house-section.svg|art:act-1/volume-3/house-upper.svg|game:levels/intro_home/home_shell.gd",
       "scenes": "03,04,05,06,09",
       "variants": "Up / down",
       "spec": "18 rises of 166.7 mm, 17 goings of 250 mm, 1 m clear. North wall.",
       "check": "Walk both ways with headroom and no landing collision.",
       "concept": "reference",
-      "isolation": "needed",
-      "evidence": "The 017 plan specifies a single straight flight. The intro shell has no stair. Isolate the 18 rises and 17 goings with the landing."
+      "isolation": "ready",
+      "evidence": "Oak and ivory flight awaits owner review on #33. Use the section for 18 equal rises, including the top floor. The intro shell has no stair."
     },
     "home.stairguard": {
       "id": "home.stairguard",
       "name": "Stair guard and landing",
       "owner": "environment",
       "status": "missing",
-      "source": "art:act-1/volume-3/house-section.svg|art:act-1/volume-3/house-upper.svg",
+      "source": "art:artwork/production/home.stairs/render.png|art:artwork/production/home.stairs/prompt.md|art:act-1/volume-3/house-section.svg|art:act-1/volume-3/house-upper.svg",
       "scenes": "03,04,05,06,09",
       "variants": "Open well / upper landing",
       "spec": "Guard exposed edge of 4.25 m run. Clear landing at east end.",
       "check": "Camera sees the well and Chibi cannot fall through the guard.",
       "concept": "reference",
       "isolation": "covered",
-      "evidence": "The section marks the open well. Include the rail and landing with home.stairs and check headroom along the flight."
+      "evidence": "Reuse the guard design in home.stairs. Follow the upper plan for the continuation around the well beyond the pictured landing."
     },
     "home.frontwindow": {
       "id": "home.frontwindow",
@@ -871,9 +870,9 @@
       "variants": "Rest / flutter",
       "spec": "Ivory voile on a fixed oak pole. Fit the drop to each sill. Limit the sweep during the field view and butterfly encounter.",
       "check": "Curtain clears the sill and preserves the view to the flowers.",
-      "concept": "reference",
+      "concept": "approved",
       "isolation": "ready",
-      "evidence": "Rest and lift sheet awaits review on #33. Reuse the assembly at both windows. Test the south silhouette and the east view separately."
+      "evidence": "Rest and lift sheet approved on #33. Reuse the assembly at both windows. Test the south silhouette and the east view separately."
     },
     "home.sofa": {
       "id": "home.sofa",
