@@ -1,6 +1,6 @@
 # Chibi’s loose bed · home.bed
 
-environment · Scenes 03,05,06,09 · Draft for #35 · Model status missing
+environment · Scenes 03,05,06,09 · Approved on #35 · Model status missing
 
 [Render](render.png) from [group sheet](../../../artwork/production/sheets/c/C1.png), pixel bounds [0, 0, 1024, 811].
 Objects are scaled independently. Dimensions are proposals for modelling.

@@ -1,13 +1,13 @@
 # Adventure box · home.box
 
-environment · Scenes 03,05,06,09 · Draft for #35 · Model status missing
+environment · Scenes 03,05,06,09 · Approved on #35 · Model status missing
 
 [Render](render.png) from [group sheet](../../../artwork/production/sheets/c/C2.png), pixel bounds [0, 0, 1536, 512].
 Objects are scaled independently. Dimensions are proposals for modelling.
 
 ## Isolated asset
 
-Cardboard box by west partition with hinged flaps. Chibi drew the strawberry herself. Use one 0.42 × 0.34 × 0.32 m trial shell and one fixed crayon drawing for both states. Keep the strawberry below the flap. Follow home.boxtape for tape placement. Extend the centre strip across the top of the berry with a reachable peel edge, keeping the fruit readable. C2 stops short. Align torn remnants with that strip. Animate the peel and flap pivots. Empty here for modelling. Reveal separate trainers, scarf and goggles on opening. Keep the opening clear of the partition.
+Cardboard box by west partition with hinged flaps. Chibi drew the strawberry herself. Use one 0.42 × 0.34 × 0.32 m trial shell and one fixed crayon drawing for both states. Keep the strawberry below the flap. Follow home.boxtape for tape placement. End the centre strip above the leaves with a reachable peel edge. Keep the entire strawberry visible in both states. Align torn remnants with that strip. Animate the peel and flap pivots. Empty here for modelling. Reveal separate trainers, scarf and goggles on opening. Keep the opening clear of the partition.
 
 States — Taped / torn / open
 

@@ -1030,7 +1030,7 @@
       "check": "The idle pose and clear floor match 020 E.",
       "concept": "approved",
       "isolation": "ready",
-      "evidence": "C1.png draft for review on #35. The intro shell uses temporary furniture_bits/bed_single_A.gltf. Replace its fixed placement and appearance with the loose yellow bed in 020 E."
+      "evidence": "C1.png approved on #35. The intro shell uses temporary furniture_bits/bed_single_A.gltf. Replace its fixed placement and appearance with the loose yellow bed in 020 E."
     },
     "home.box": {
       "id": "home.box",
@@ -1042,9 +1042,9 @@
       "variants": "Taped / torn / open",
       "spec": "Cardboard box by west partition with hinged flaps. Chibi drew the strawberry herself.",
       "check": "One opening exposes gear. Flaps remain open on return.",
-      "concept": "reference",
+      "concept": "approved",
       "isolation": "ready",
-      "evidence": "C2.png draft for review on #35. The moving crate scene uses the temporary homely_house package. Replace with Chibi’s cardboard adventure box and hinged flaps."
+      "evidence": "C2.png approved on #35. The moving crate scene uses the temporary homely_house package. Replace with Chibi’s cardboard adventure box and hinged flaps."
     },
     "home.boxtape": {
       "id": "home.boxtape",
@@ -1054,11 +1054,11 @@
       "source": "art:artwork/production/home.box/prompt.md|art:artwork/production/home.box/render.png|art:artwork/studies/020-bedroom/revision-e/render.png|art:act-1/volume-2/03.md",
       "scenes": "03,05,06,09",
       "variants": "Intact / ripped",
-      "spec": "Paper packing tape across the drawn berry. Give the seam a peel edge.",
+      "spec": "End the paper tape above the leaves. Keep the strawberry fully visible. Give the seam a peel edge.",
       "check": "Rip starts at a reachable edge and the drawing remains recognisable.",
-      "concept": "reference",
+      "concept": "approved",
       "isolation": "covered",
-      "evidence": "C2 shows both states. Extend the tape over the upper edge of the drawing in the model and align torn ends with the seam."
+      "evidence": "Owner approved C2 on #35. Keep the tape clear of the drawing and align torn ends with the seam."
     },
     "home.shoerack": {
       "id": "home.shoerack",
@@ -1070,9 +1070,9 @@
       "variants": "Empty / slip-ons",
       "spec": "Low timber rack beside door. Keep 1.2 m passage clear.",
       "check": "Travel shoes land beside rack and remain there.",
-      "concept": "reference",
+      "concept": "approved",
       "isolation": "ready",
-      "evidence": "C1.png draft for review on #35. The plan locates the rack beside the door. No matching rack in building items. Keep the 1.2 m passage and slip-on landing clear."
+      "evidence": "C1.png approved on #35. The plan locates the rack beside the door. No matching rack in building items. Keep the 1.2 m passage and slip-on landing clear."
     },
     "home.cartons": {
       "id": "home.cartons",
@@ -1084,9 +1084,9 @@
       "variants": "Carried / stacked / open",
       "spec": "Folded cardboard, taped seams. Grip points for movers, stack beyond route.",
       "check": "No carton blocks stairs, landing or doorway.",
-      "concept": "reference",
+      "concept": "approved",
       "isolation": "ready",
-      "evidence": "C2.png draft for review on #35. The moving crate scene is a temporary homely_house pack, not a production carton. Replace with taped cardboard and carry grips."
+      "evidence": "C2.png approved on #35. The moving crate scene is a temporary homely_house pack, not a production carton. Replace with taped cardboard and carry grips."
     },
     "home.takeaway": {
       "id": "home.takeaway",

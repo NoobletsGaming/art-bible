@@ -1,6 +1,6 @@
 # Entry shoe rack · home.shoerack
 
-environment · Scenes 02,03,05,06,07,09 · Draft for #35 · Model status missing
+environment · Scenes 02,03,05,06,07,09 · Approved on #35 · Model status missing
 
 [Render](render.png) from [group sheet](../../../artwork/production/sheets/c/C1.png), pixel bounds [0, 875, 1024, 1536].
 Objects are scaled independently. Dimensions are proposals for modelling.

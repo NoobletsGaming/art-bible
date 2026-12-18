@@ -1,6 +1,6 @@
 # Moving cartons · home.cartons
 
-environment · Scenes 02,03,04,05,06,07,09 · Draft for #35 · Model status missing
+environment · Scenes 02,03,04,05,06,07,09 · Approved on #35 · Model status missing
 
 [Render](render.png) from [group sheet](../../../artwork/production/sheets/c/C2.png), pixel bounds [0, 512, 1536, 1024].
 Objects are scaled independently. Dimensions are proposals for modelling.
