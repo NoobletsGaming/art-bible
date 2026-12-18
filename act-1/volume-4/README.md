@@ -21,17 +21,31 @@ Each TSV row has a stable ID, name, owner, status, source, scenes, variants, spe
 
 Use `reusable` when the candidate has been inspected and fits. Use `revise` when an inspected candidate needs changes. Use `review` for an unverified candidate and `missing` when a production asset is still needed. Concept references may accompany any status. Record an inspection before changing a candidate to reusable.
 
-Read the scene manifest, look up each ID and inspect the referenced source. Check dimensions, materials, state changes and the scene acceptance check. Reuse a suitable asset across scenes. Record a revision or a missing asset in the catalogue before commissioning work. Door detours and the return to the window use the same home, gear and brochure IDs as the direct route.
+Read the scene manifest, look up each ID and inspect the referenced source. Check dimensions, materials, state changes and the scene acceptance check. Reuse a suitable asset across scenes. Record a revision or a missing asset in the catalogue before commissioning work. Missing records can describe cues or off-camera work and do not automatically require isolated artwork. Door detours and the return to the window use the same home, gear and brochure IDs as the direct route.
+
+## Reference and production status
+
+The `concept` column records the available visual direction. `approved` means a specific design choice is recorded, `reference` means a study illustrates the idea, and `brief` means the direction is written. Approval of an art direction does not establish that a model fits.
+
+The `isolation` column records the next reference decision. `ready` requires a genuine isolated render and its prompt, `needed` calls for a distinct reference, `covered` names a shared parent or sufficient existing study in the evidence, `defer` postpones a reference, and `na` applies to nonvisual work or actions without a separate image. A scene illustration alone does not qualify as an isolated pair. Consult [the reconciliation report](reconciliation.json) for the inventory evidence and outstanding checks.
 
 ## Reading the evidence
 
-The local inventory compares the study checkout at `e4ecb07` with source-art at `3e16c99` and the working game checkout based on `75dedb6`. A file match establishes a candidate. The three reusable text records preserve exact copy. Animation clips, typography and other runtime references still need a fit check. The proposed revisions describe where to start that review. No model was imported, posed or approved for production in this pass.
+[Candidate measurements](measurements.md) record read-only Blender measurements for all nine conditional references and supporting meshes.
+
+The local inventory compares Volume IV at `126655b` with source-art at `3e16c99` and the working game checkout based on `75dedb6`. A file match establishes a candidate. Each row records the specific finding in `evidence`. Animation clips, typography and other runtime references still need a fit check where marked for review. Blender source contents and GLB metadata were inspected for cast candidates. No game import, pose test or production approval was performed. The local Chibi Revision 21 master is untracked in the source checkout and needs preservation before production use.
 
 Each manifest includes optional detours, carried props and controls over absence. For example, the truck entry in 07 means the space where it stood must be clear. The closed rooms in 03 describe the layout. Defer their contents unless they become visible. A missing record means no suitable match was identified in this pass. Check existing bundles again before creating anything.
 
+## Choosing the next reference
+
+[Open the isolation list](../../act-1-volume-iv.html#isolation-queue) to see the distinct sheets proposed for Step 3. [Inspect candidates first](../../act-1-volume-iv.html#isolation-review) lists references whose need depends on an existing asset. Retire a proposed sheet if the candidate supplies the required views. The unlit and lit sigil share one sheet. The reflection belongs on the television sheet. Use the existing six-contact plate for animation.
+
+The game labels its temporary furniture and props as replacements in `assets/temp_placeholder/README.md`. A matching placeholder supplies evidence of how the object is used. It cannot qualify the production artwork as reusable. Check the actual masters before authorising any new commission.
+
 ## Building the reader
 
-Run `npm run volume-four` from the book root. The builder writes `act-1-volume-iv.html`, `Act-1-Volume-IV.pdf` and `act-1/volume-4/manifests.json`. Check the scene references, duplicate IDs, local paths, screen layouts and print pages after changes.
+Run `npm run volume-four` from the book root. The builder writes `act-1-volume-iv.html`, `Act-1-Volume-IV.pdf`, `act-1/volume-4/manifests.json` and `act-1/volume-4/reconciliation.json`. Check the scene references, duplicate IDs, local paths, screen layouts and print pages after changes.
 
 ## Production sequence
 

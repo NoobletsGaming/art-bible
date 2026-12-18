@@ -33,7 +33,7 @@ function verifyPath(ref){
  return {kind,f}
 }
 for(const s of scenes)verifyPath('art:'+s.image)
-const fields='id name owner status source scenes variants spec check'.split(' ')
+const fields='id name owner status source scenes variants spec check concept isolation evidence'.split(' ')
 const ids=new Set(),names=new Set(),assets=[]
 const files=fs.readdirSync(dir).filter(f=>f.endsWith('.tsv')).sort()
 for(const f of ['cast','home','world','presentation','sound'])if(!files.includes(f+'.tsv'))fail('Missing catalogue '+f)
@@ -49,6 +49,12 @@ for(const file of files){
   if(names.has(name))fail('Duplicate name '+a.name)
   ids.add(a.id);names.add(name)
   if(!['reusable','revise','missing','review'].includes(a.status))fail('Invalid status '+label)
+  if(!['approved','reference','brief'].includes(a.concept))fail('Invalid concept '+label)
+  if(!['ready','needed','covered','defer','na'].includes(a.isolation))fail('Invalid isolation '+label)
+  if(a.isolation==='ready'){
+   const folder='artwork/production/'+a.id
+   if(!exists(roots.art,folder+'/render.png')||!exists(roots.art,folder+'/prompt.md'))fail('Missing isolated pair '+a.id)
+  }
   a.refs=a.source.split('|');a.refs.forEach(verifyPath)
   a.sceneIds=a.scenes.split(',')
   if(new Set(a.sceneIds).size!==a.sceneIds.length||a.sceneIds.some(s=>!sceneIds.includes(s)))fail('Invalid scenes '+label)
@@ -63,6 +69,10 @@ for(const [id,expected] of Object.entries({'home.brochure':sceneIds.slice(3,15),
 }
 const manifest={version:1,scenes:byScene}
 fs.writeFileSync(dir+'/manifests.json',JSON.stringify(manifest,null,2)+'\n')
+const isolationQueue=assets.filter(a=>a.isolation==='needed'&&a.status!=='review')
+const inspectFirst=assets.filter(a=>a.isolation==='needed'&&a.status==='review')
+const reconciliation={version:1,isolationQueue:isolationQueue.map(a=>a.id),inspectFirst:inspectFirst.map(a=>a.id),records:Object.fromEntries(assets.map(a=>[a.id,Object.fromEntries(fields.map(f=>[f,a[f]]))]))}
+fs.writeFileSync(dir+'/reconciliation.json',JSON.stringify(reconciliation,null,2)+'\n')
 const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]))
 const z=n=>String(n).padStart(2,'0')
 const chunk=(a,n)=>Array.from({length:Math.ceil(a.length/n)},(_,i)=>a.slice(i*n,(i+1)*n))
@@ -70,17 +80,35 @@ const pages=[], add=(id,kicker,title,body)=>pages.push({id,kicker,title,body})
 const groups=files.map(f=>f.slice(0,-4))
 const groupTitle=g=>g[0].toUpperCase()+g.slice(1)
 const counts=Object.fromEntries(['reusable','revise','missing','review'].map(s=>[s,assets.filter(a=>a.status===s).length]))
+const tally=(field,values)=>Object.fromEntries(values.map(v=>[v,assets.filter(a=>a[field]===v).length]))
+const concepts=tally('concept',['approved','reference','brief'])
+const isolations=tally('isolation',['ready','needed','covered','defer','na'])
 const sceneAssets=id=>assets.filter(a=>a.sceneIds.includes(id))
-const catalogue=Object.fromEntries(groups.map(g=>[g,chunk(assets.filter(a=>a.group===g),3)]))
+const catalogue=Object.fromEntries(groups.map(g=>[g,chunk(assets.filter(a=>a.group===g),2)]))
 const assetLink=a=>'#asset-'+a.id
 add('contents','Catalogue','Contents',`<p>Act I covers fifteen scenes and a separate development card. The catalogue records ${assets.length} assets across ${groups.length} disciplines.</p>
 <div class="toc"><h3>Scenes</h3>${scenes.map(s=>`<a href="#scene-${s.id}"><b>${s.id}</b> ${esc(s.title)}</a>`).join('')}</div>
-<div class="toc"><h3>Catalogue</h3>${groups.map(g=>`<a href="#group-${esc(g)}">${esc(groupTitle(g))} · ${assets.filter(a=>a.group===g).length}</a>`).join('')}<a href="#template">Asset specification template</a></div>`)
-add('coverage','Coverage','What remains to make',`<p>These statuses describe the current evidence for each asset. The reusable records preserve approved wording. Check model, animation and font candidates in context before production.</p>
+<div class="toc"><h3>Catalogue</h3>${groups.map(g=>`<a href="#group-${esc(g)}">${esc(groupTitle(g))} · ${assets.filter(a=>a.group===g).length}</a>`).join('')}<a href="#coverage">Status guide</a><a href="#isolation-queue">Isolation backlog · ${isolationQueue.length}</a><a href="#isolation-review">Inspect first · ${inspectFirst.length}</a><a href="#template">Asset specification template</a></div>`)
+add('coverage','Coverage','Production assessment',`<p>Each record separates production suitability, concept direction and isolated reference needs. Review the evidence on each entry.</p>
 <div class="stats">${Object.entries(counts).map(([s,n])=>`<div><b>${n}</b><span>${s}</span></div>`).join('')}</div>
-<p><strong>Reusable</strong> means an existing asset meets the specification. <strong>Revise</strong> calls for changes to an existing asset. <strong>Missing</strong> means a suitable match has yet to be found. <strong>Review</strong> identifies an unverified candidate.</p>
-<p>Scene lists include return visits and continuity checks. In scene 07, for example, the car and truck entries require an empty drive. Defer furnishings behind closed doors. Catalogue pages preserve the source paths, variants, specifications and acceptance checks. Paths beginning with art refer to this repository. Source and game paths refer to the sibling checkouts.</p>
-<p><a href="${dir}/manifests.json">Open scene manifests</a> · <a href="${dir}/template.md">Open specification template</a></p>`)
+<p><strong>Reusable</strong> means the existing material meets this requirement. <strong>Revise</strong> identifies a known change to a candidate. <strong>Missing</strong> means no suitable production match was identified. <strong>Review</strong> names a candidate that needs a specific test.</p>
+<p>These counts include cues, effects, text and off-camera items. Review each record before commissioning work.</p>
+<p><a href="#concept-guide">Concept and isolation guide</a> · <a href="#isolation-queue">Isolation backlog</a></p>`)
+add('concept-guide','Coverage','Concept and isolation',`<div class="stats three">${Object.entries(concepts).map(([s,n])=>`<div><b>${n}</b><span>${s}</span></div>`).join('')}</div>
+<p><strong>Approved</strong> records specific approved direction. <strong>Reference</strong> identifies a study or illustration. <strong>Brief</strong> records written direction.</p>
+<div class="stats">${Object.entries(isolations).map(([s,n])=>`<div><b>${n}</b><span>${s}</span></div>`).join('')}</div>
+<p><strong>Ready</strong> has an isolated render and prompt. <strong>Needed</strong> calls for a dedicated reference. <strong>Covered</strong> uses a shared reference or parent asset. <strong>Defer</strong> waits for a later visible need. <strong>NA</strong> has no visual isolation task.</p>
+<p><a href="#isolation-queue">Isolation backlog · ${isolationQueue.length}</a> · <a href="#isolation-review">Inspect first · ${inspectFirst.length}</a> · <a href="${dir}/reconciliation.json">Machine-readable assessment</a> · <a href="${dir}/measurements.md">Mesh measurements</a></p>`)
+function addQueue(id,title,list,description){
+ const batches=chunk(list,24)
+ if(!batches.length){
+  add(id,'Isolation',title,'<p>No records currently belong to this list.</p>')
+  return
+ }
+ batches.forEach((batch,i)=>add(i?id+'-'+i:id,'Isolation',title,`<p>${description} ${list.length} records.</p><div class="assetlist">${batch.map(a=>`<a href="${assetLink(a)}"><b>${esc(a.id)}</b><span>${esc(a.name)}</span></a>`).join('')}</div>`))
+}
+addQueue('isolation-queue','Isolation backlog',isolationQueue,'Dedicated visual references to prepare after catalogue approval.')
+addQueue('isolation-review','Inspect existing candidates first',inspectFirst,'Inspect the production candidate before committing to a dedicated visual reference.')
 for(const s of scenes){
  const list=sceneAssets(s.id)
  const batches=chunk(list,26)
@@ -94,6 +122,8 @@ for(const g of groups){
  batches.forEach((batch,i)=>add(i?'group-'+g+'-'+i:'group-'+g,'Catalogue · '+groupTitle(g),groupTitle(g),batch.map(a=>`
  <article class="asset" id="asset-${esc(a.id)}"><h3>${esc(a.name)}</h3><div class="meta">${esc(a.id)} · ${esc(a.owner)} · ${esc(a.status)}</div>
  <p><strong>Scenes</strong> ${a.sceneIds.map(id=>`<a href="#scene-${id}">${id}</a>`).join(', ')}</p>
+ <p><strong>Concept</strong> ${esc(a.concept)} · <strong>Isolation</strong> ${esc(a.isolation)}</p>
+ <p><strong>Evidence</strong> ${esc(a.evidence)}</p>
  <p><strong>Variants</strong> ${esc(a.variants)}</p><p><strong>Specification</strong> ${esc(a.spec)}</p>
  <p><strong>Check</strong> ${esc(a.check)}</p>
  <div class="sources"><strong>Sources</strong>${a.refs.map(ref=>{const {kind,f}=verifyPath(ref);return kind==='art'?`<a href="${esc(f)}">${esc(ref)}</a>`:`<span>${esc(ref)}</span>`}).join('')}</div></article>`).join('')))

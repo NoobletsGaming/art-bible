@@ -1,6 +1,6 @@
 # Isolated asset brief
 
-Use the stable catalogue ID as the folder name under `artwork/production/`. Each future asset folder contains `render.png` and `prompt.md`. Preserve the original studies and source masters. Review existing candidates before commissioning a new asset. Creating the folder and artwork belongs to the separately approved isolation work.
+Use the stable catalogue ID as the folder name under `artwork/production/`. Each future asset folder contains `render.png` and `prompt.md`. Preserve the original studies and source masters. Review existing candidates before commissioning a new asset. Creating the folder and artwork belongs to the separately approved isolation work. Check the catalogue first for `ready`, `covered`, `defer` or `na` decisions. Use `needed` for a distinct reference that remains to be made.
 
 ## Folder and prompt
 
@@ -15,9 +15,10 @@ Copy the sections below into `prompt.md` for each asset. Replace the examples wi
 ### Identity
 
 - Stable ID and name
-- Owner discipline, status and consuming scene IDs
+- Owner discipline, production status, concept status, isolation decision and consuming scene IDs
 - Catalogue source paths and approved study references
-- Existing master or runtime candidate, its inspection result and any licence or export constraints
+- Existing master or runtime candidate, the evidence and any licence or export constraints
+- Shared parent ID for covered references, or the reason for deferring a reference
 
 ### Dimensions and appearance
 

@@ -41,3 +41,7 @@ p{margin:0 0 .8em}
  .assetlist b{font-size:9pt}
  .toc{font-size:11pt}
 }
+
+.stats.three{grid-template-columns:repeat(3,minmax(0,1fr))}
+.asset p{overflow-wrap:anywhere}
+@media print{.stats{gap:5px}.stats div{padding:7px}.stats b{font-size:23pt}}
