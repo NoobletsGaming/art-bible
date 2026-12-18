@@ -129,9 +129,9 @@
       "variants": "Footwell. Entrance rack. Left at home",
       "spec": "Separate pair from striped adventuring trainers.",
       "check": "Pair stays at the door on the window detour.",
-      "concept": "reference",
+      "concept": "approved",
       "isolation": "ready",
-      "evidence": "H1.png draft for review on #40. Family sheet gives the footwell context. No distinct travel slip-on master identified. Draw a plain pair separate from the striped trainers."
+      "evidence": "H1.png approved on #40. Family sheet gives the footwell context. No distinct travel slip-on master identified. Draw a plain pair separate from the striped trainers."
     },
     "cast.chibi.trainers": {
       "id": "cast.chibi.trainers",
@@ -173,7 +173,7 @@
       "check": "One smooth lift and reset over the hair.",
       "concept": "approved",
       "isolation": "ready",
-      "evidence": "H1.png draft for review on #40. Dive mask master has a single clear lens and separate snorkel parts. Match Study 007 classic paired goggles and verify forehead placement."
+      "evidence": "H1.png approved on #40. Dive mask master has a single clear lens and separate snorkel parts. Match Study 007 classic paired goggles and verify forehead placement."
     },
     "cast.pip": {
       "id": "cast.pip",
@@ -341,7 +341,7 @@
       "check": "Match wing silhouette before and after shrinking.",
       "concept": "approved",
       "isolation": "ready",
-      "evidence": "H2 reuses approved 015 B unchanged. Isolation brief for review on #40. Align spots and forks on an editable template."
+      "evidence": "H2 reuses approved 015 B unchanged. Isolation brief approved on #40. Align spots and forks on an editable template."
     },
     "cast.butterfly.weave": {
       "id": "cast.butterfly.weave",
@@ -383,7 +383,7 @@
       "check": "Front legs catch twig then all feet paddle visibly.",
       "concept": "approved",
       "isolation": "ready",
-      "evidence": "H3.png draft for review on #40. Study 015 A shows the cobalt beetle. No matching beetle master identified. Isolate six legs and shell at 9 mm with a twig grip view."
+      "evidence": "H3.png approved on #40. Study 015 A shows the cobalt beetle. No matching beetle master identified. Isolate six legs and shell at 9 mm with a twig grip view."
     },
     "cast.walker.pose": {
       "id": "cast.walker.pose",

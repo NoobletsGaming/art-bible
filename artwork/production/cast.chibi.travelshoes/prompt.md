@@ -1,6 +1,6 @@
 # Travel slip-ons · cast.chibi.travelshoes
 
-Character art · Scenes 01,02,03,04,05,06,07,09 · Draft for #40 · Model status missing
+Character art · Scenes 01,02,03,04,05,06,07,09 · Approved on #40 · Model status missing
 
 [Render](render.png) from [group sheet](../../../artwork/production/sheets/h/H1.png), pixel bounds [0, 0, 1536, 529].
 Objects are scaled independently. Dimensions are proposals for modelling.

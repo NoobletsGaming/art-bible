@@ -1,6 +1,6 @@
 # Swimming goggles · cast.chibi.goggles
 
-Character art · Scenes 03,05,06,07,08,09,10,11,12,13,14,15 · Draft for #40 · Model status revise
+Character art · Scenes 03,05,06,07,08,09,10,11,12,13,14,15 · Approved on #40 · Model status revise
 
 [Render](render.png) from [group sheet](../../../artwork/production/sheets/h/H1.png), pixel bounds [0, 544, 1536, 1024].
 Objects are scaled independently. Dimensions are proposals for modelling.

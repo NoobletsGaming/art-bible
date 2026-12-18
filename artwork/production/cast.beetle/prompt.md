@@ -1,6 +1,6 @@
 # Cobalt beetle · cast.beetle
 
-Character art · Scenes 14,15 · Draft for #40 · Model status missing
+Character art · Scenes 14,15 · Approved on #40 · Model status missing
 
 [Render](render.png) from [group sheet](../../../artwork/production/sheets/h/H3.png), pixel bounds [0, 0, 1536, 1024].
 Objects are scaled independently. Dimensions are proposals for modelling.
