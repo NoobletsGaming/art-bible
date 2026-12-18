@@ -1,6 +1,6 @@
 # Private residential street · world.street
 
-environment · Scenes 01,02,03,05,07,08 · Draft for #37 · Model status missing
+environment · Scenes 01,02,03,05,07,08 · Approved on #37 · Model status missing
 
 [Render](render.png) from [group sheet](../../../artwork/production/sheets/e/E3.png), pixel bounds [0, 470, 1536, 1024].
 Objects are scaled independently. Dimensions are proposals for modelling.

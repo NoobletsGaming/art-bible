@@ -2023,9 +2023,9 @@
       "variants": "Plain blocks at varying distances",
       "spec": "Crisp simple pastel shapes, low contrast. City lies north-west beyond the suburb.",
       "check": "Visible on approach without becoming a landmark.",
-      "concept": "reference",
+      "concept": "approved",
       "isolation": "ready",
-      "evidence": "E3.png draft for review on #37. Atlas J and Mint Street show plain distant pastel blocks. No matching city set identified in the woodland or building libraries."
+      "evidence": "E3.png approved on #37. Atlas J and Mint Street show plain distant pastel blocks. No matching city set identified in the woodland or building libraries."
     },
     "world.car": {
       "id": "world.car",
@@ -2037,9 +2037,9 @@
       "variants": "Moving, parked, departing, absent",
       "spec": "Compact rounded car, rear window at Chibi height. Separate doors and wheel pivots.",
       "check": "Pier appears on right. Empty drive reads on return.",
-      "concept": "reference",
+      "concept": "approved",
       "isolation": "ready",
-      "evidence": "E1.png draft for review on #37. Atlas J supplies the rounded car and lake sightline. No matching family car identified in the environment props. Isolate doors and wheels."
+      "evidence": "E1.png approved on #37. Atlas J supplies the rounded car and lake sightline. No matching family car identified in the environment props. Isolate doors and wheels."
     },
     "world.truck": {
       "id": "world.truck",
@@ -2051,9 +2051,9 @@
       "variants": "Unloading, departure, absent",
       "spec": "Neutral painted box truck with company marking. Separate rear door and loading surface.",
       "check": "Unloading leaves entrance open. Truck exits without crossing field.",
-      "concept": "reference",
+      "concept": "approved",
       "isolation": "ready",
-      "evidence": "E1.png draft for review on #37. 017 B and 013 establish the New Beginnings truck. No matching truck identified in the props library. Separate loading door and wheels."
+      "evidence": "E1.png approved on #37. 017 B and 013 establish the New Beginnings truck. No matching truck identified in the props library. Separate loading door and wheels."
     },
     "world.street": {
       "id": "world.street",
@@ -2065,9 +2065,9 @@
       "variants": "Approach, cul-de-sac, empty",
       "spec": "Road curves around lake to cul-de-sac. Low kerbs and muted pavement keep entry and 3 m recall area clear.",
       "check": "No loop across field. Car reaches and leaves driveway.",
-      "concept": "reference",
+      "concept": "approved",
       "isolation": "ready",
-      "evidence": "E3.png draft for review on #37. Atlas J and site-drive.svg give the approach. Isolate the road and kerbs in the neighbourhood placement plan with world.drive and world.entrance_gate."
+      "evidence": "E3.png approved on #37. Atlas J and site-drive.svg give the approach. Isolate the road and kerbs in the neighbourhood placement plan with world.drive and world.entrance_gate."
     },
     "world.drive": {
       "id": "world.drive",
@@ -2093,9 +2093,9 @@
       "variants": "Open on approach",
       "spec": "Restrained iron gates at north-west private street entrance. Leave vehicle clearance.",
       "check": "Car passes through open gate without clipping.",
-      "concept": "reference",
+      "concept": "approved",
       "isolation": "ready",
-      "evidence": "E2.png draft for review on #37. Atlas J gives the open private entrance. The handoff fence is a temporary straight bay, not a vehicle gate. Isolate moving leaves and posts."
+      "evidence": "E2.png approved on #37. Atlas J gives the open private entrance. The handoff fence is a temporary straight bay, not a vehicle gate. Isolate moving leaves and posts."
     },
     "world.side_gate": {
       "id": "world.side_gate",
@@ -2107,9 +2107,9 @@
       "variants": "Closed beside private garden path",
       "spec": "Small gate at x 6 across private dirt path. Distinct from public field circuit.",
       "check": "Closed gate prevents an unintended exit through the garden.",
-      "concept": "reference",
+      "concept": "approved",
       "isolation": "ready",
-      "evidence": "E2.png draft for review on #37. 017 B and site-garden.svg locate the small private gate. The intro shell uses temporary fence bays. Isolate the gate across the side path."
+      "evidence": "E2.png approved on #37. 017 B and site-garden.svg locate the small private gate. The intro shell uses temporary fence bays. Isolate the gate across the side path."
     },
     "world.garden": {
       "id": "world.garden",

@@ -1,6 +1,6 @@
 # New Beginnings moving truck · world.truck
 
-vehicle art · Scenes 01,02,03,07 · Draft for #37 · Model status missing
+vehicle art · Scenes 01,02,03,07 · Approved on #37 · Model status missing
 
 [Render](render.png) from [group sheet](../../../artwork/production/sheets/e/E1.png), pixel bounds [0, 750, 1024, 1536].
 Objects are scaled independently. Dimensions are proposals for modelling.

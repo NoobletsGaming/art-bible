@@ -1,6 +1,6 @@
 # Private street gates · world.entrance_gate
 
-environment · Scenes 01,02 · Draft for #37 · Model status missing
+environment · Scenes 01,02 · Approved on #37 · Model status missing
 
 [Render](render.png) from [group sheet](../../../artwork/production/sheets/e/E2.png), pixel bounds [0, 0, 1254, 608].
 Objects are scaled independently. Dimensions are proposals for modelling.

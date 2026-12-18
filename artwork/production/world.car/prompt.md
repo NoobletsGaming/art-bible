@@ -1,6 +1,6 @@
 # Rounded family car · world.car
 
-vehicle art · Scenes 01,02,05,07,09 · Draft for #37 · Model status missing
+vehicle art · Scenes 01,02,05,07,09 · Approved on #37 · Model status missing
 
 [Render](render.png) from [group sheet](../../../artwork/production/sheets/e/E1.png), pixel bounds [0, 0, 1024, 750].
 Objects are scaled independently. Dimensions are proposals for modelling.

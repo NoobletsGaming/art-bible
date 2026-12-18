@@ -1,6 +1,6 @@
 # Pedestrian side gate · world.side_gate
 
-environment · Scenes 02,07,08,09 · Draft for #37 · Model status missing
+environment · Scenes 02,07,08,09 · Approved on #37 · Model status missing
 
 [Render](render.png) from [group sheet](../../../artwork/production/sheets/e/E2.png), pixel bounds [221, 652, 1033, 1254].
 Objects are scaled independently. Dimensions are proposals for modelling.
