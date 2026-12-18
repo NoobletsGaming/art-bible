@@ -11,7 +11,6 @@
     "cast.butterfly",
     "cast.beetle",
     "cast.dog.leash",
-    "home.sofa",
     "home.coffeetable",
     "home.television",
     "home.remote",
@@ -879,14 +878,14 @@
       "name": "Lounge sofa",
       "owner": "environment",
       "status": "missing",
-      "source": "art:artwork/studies/019-cutaway/revision-c/render.png|art:act-1/volume-2/05.md",
+      "source": "art:artwork/production/home.sofa/render.png|art:artwork/production/home.sofa/prompt.md|art:act-1/volume-3/house-ground.svg|art:artwork/studies/019-cutaway/revision-c/render.png|art:act-1/volume-2/05.md",
       "scenes": "03,05,06,09",
       "variants": "Remote on seat / lifted",
       "spec": "Soft upholstered sofa facing west television. Scale to adult seating.",
       "check": "Chibi can reach the remote without clipping the cushion.",
       "concept": "reference",
-      "isolation": "needed",
-      "evidence": "019 C supplies the lounge silhouette. No matching lounge sofa in building items. Isolate adult seating and test Chibi’s reach to the remote."
+      "isolation": "ready",
+      "evidence": "019 C guides the silhouette. Isolated draft awaits review on #34. Test remote reach with the eventual model."
     },
     "home.coffeetable": {
       "id": "home.coffeetable",
