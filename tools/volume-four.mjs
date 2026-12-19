@@ -98,7 +98,7 @@ add('concept-guide','Coverage','Concept and isolation',`<div class="stats three"
 <p><strong>Approved</strong> records specific approved direction. <strong>Reference</strong> identifies a study or illustration. <strong>Brief</strong> records written direction.</p>
 <div class="stats">${Object.entries(isolations).map(([s,n])=>`<div><b>${n}</b><span>${s}</span></div>`).join('')}</div>
 <p><strong>Ready</strong> has an isolated render and prompt. <strong>Needed</strong> calls for a dedicated reference. <strong>Covered</strong> uses a shared reference or parent asset. <strong>Defer</strong> waits for a later visible need. <strong>NA</strong> has no visual isolation task.</p>
-<p><a href="#isolation-queue">Isolation backlog · ${isolationQueue.length}</a> · <a href="#isolation-review">Inspect first · ${inspectFirst.length}</a> · <a href="${dir}/reconciliation.json">Machine-readable assessment</a> · <a href="${dir}/measurements.md">Mesh measurements</a></p>`)
+<p><a href="#isolation-queue">Isolation backlog · ${isolationQueue.length}</a> · <a href="#isolation-review">Inspect first · ${inspectFirst.length}</a> · <a href="${dir}/reconciliation.json">Machine-readable assessment</a> · <a href="${dir}/measurements.md">Mesh measurements</a> · <a href="${dir}/candidate-review.html">Phase 3 comparison</a></p>`)
 function addQueue(id,title,list,description){
  const batches=chunk(list,24)
  if(!batches.length){
@@ -107,7 +107,7 @@ function addQueue(id,title,list,description){
  }
  batches.forEach((batch,i)=>add(i?id+'-'+i:id,'Isolation',title,`<p>${description} ${list.length} records.</p><div class="assetlist">${batch.map(a=>`<a href="${assetLink(a)}"><b>${esc(a.id)}</b><span>${esc(a.name)}</span></a>`).join('')}</div>`))
 }
-addQueue('isolation-queue','Isolation backlog',isolationQueue,'Dedicated visual references to prepare after catalogue approval.')
+addQueue('isolation-queue','Isolation backlog',isolationQueue,'Proposed dedicated references awaiting owner review.')
 addQueue('isolation-review','Inspect existing candidates first',inspectFirst,'Inspect the production candidate before committing to a dedicated visual reference.')
 for(const s of scenes){
  const list=sceneAssets(s.id)

@@ -39,6 +39,8 @@ Each manifest includes optional detours, carried props and controls over absence
 
 ## Choosing the next reference
 
+[Compare all nine candidates](candidate-review.html) with the approved studies. The 53 primary pairs are approved. Phase 3 proposes two more sheets covering Pip, the hiding leaf and the web. These three entries await owner review before commissioning. The other six have sufficient studies. Trial reuse still requires a placement check.
+
 [Open the isolation list](../../act-1-volume-iv.html#isolation-queue) to see the distinct sheets proposed for Step 3. [Inspect candidates first](../../act-1-volume-iv.html#isolation-review) lists references whose need depends on an existing asset. Retire a proposed sheet if the candidate supplies the required views. The unlit and lit sigil share one sheet. The reflection belongs on the television sheet. Use the existing six-contact plate for animation.
 
 The game labels its temporary furniture and props as replacements in `assets/temp_placeholder/README.md`. A matching placeholder supplies evidence of how the object is used. It cannot qualify the production artwork as reusable. Check the actual masters before authorising any new commission.

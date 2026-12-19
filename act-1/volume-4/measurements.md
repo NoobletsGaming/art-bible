@@ -1,6 +1,6 @@
 # Volume IV · Candidate measurements
 
-Before commissioning references, compare these existing meshes with the required view. The first ten rows cover the nine records in [Inspect existing candidates first](../../act-1-volume-iv.html#isolation-review). The ground uses two files. Additional rows support comparison with Chibi and the web.
+Before commissioning references, compare these existing meshes with the required view. The first ten rows cover the nine records in the [Phase 3 comparison](candidate-review.html). The ground uses two files. Additional rows support comparison with Chibi and the web.
 
 ## Method
 
@@ -31,4 +31,4 @@ Blender 5.2.5 LTS imported each GLB into a separate empty scene with automatic s
 - **Root.** Keep the local rise at 18 cm and knot 58 cm above the landing. Check the hand grip before shrinking and the silhouette from below. A uniform resize of the arch cannot establish both contacts.
 - **Web.** For a metre-based test scene, 0.07 ÷ 1.8259 gives a starting uniform scale of about 0.0383 for the complete web and drops. Measure the actual thread frame after placement. Keep Pip’s 4 cm reach, the spider’s foreleg and drop contact in frame.
 
-These checks remain open for the blockout. No source files were saved and no new artwork was made.
+These checks remain open for the blockout. The later Phase 3 review adds isolated diagnostic renders. No source models were changed.

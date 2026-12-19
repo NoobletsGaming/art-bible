@@ -1,17 +1,11 @@
 {
   "version": 1,
-  "isolationQueue": [],
-  "inspectFirst": [
+  "isolationQueue": [
     "cast.pip",
-    "world.woodland",
-    "world.forest_floor",
-    "world.grass",
-    "world.clover",
     "world.leaf_shelter",
-    "world.moss",
-    "world.root",
     "world.web"
   ],
+  "inspectFirst": [],
   "records": {
     "cast.chibi": {
       "id": "cast.chibi",
@@ -171,7 +165,7 @@
       "id": "cast.pip",
       "name": "Pip body",
       "owner": "Character art",
-      "status": "review",
+      "status": "revise",
       "source": "art:artwork/studies/009-pip/wings-ABC.png|source:resources/characters/pip/PipFairy.blend|game:features/fairies/pip.glb|source:resources/characters/pip/pip.asset.json",
       "scenes": "14,15",
       "variants": "4 cm. Standing. Seated",
@@ -179,7 +173,7 @@
       "check": "Compare both seats on the same ground plane.",
       "concept": "approved",
       "isolation": "needed",
-      "evidence": "PipFairy.blend and game GLB have a skinned body, petal dress and blossom. Check plum hair and 4 cm scale against Study 009."
+      "evidence": "#43 · Revise. The skinned model has two clips, sage hair, a pale dress and pale wings. The head, hair and petal shapes need a close-up pass. Check the rig before preserving it. K1 · Front, profile, back and wing detail."
     },
     "cast.pip.wings": {
       "id": "cast.pip.wings",
@@ -2285,15 +2279,15 @@
       "id": "world.woodland",
       "name": "Woodland trees and depth",
       "owner": "vegetation",
-      "status": "review",
+      "status": "revise",
       "source": "art:artwork/studies/022-crossing/render.png|art:artwork/studies/024-clearing/revision-b/render.png|game:assets/environment/woodland/life_oak/distant_trunk_b.glb",
       "scenes": "03,05,06,08,09,10,11,12,13,14,15",
       "variants": "Human-scale edge and ground-level interior",
       "spec": "Layer trunks, understory and canopy. Reuse candidates only after height check.",
       "check": "Woodland feels extensive without rainforest-sized edge trees.",
       "concept": "reference",
-      "isolation": "needed",
-      "evidence": "Life oak distant_trunk_b is a woodland candidate. Test scale and repeated canopy depth from the path and low clearing views. Compose a layered set."
+      "isolation": "covered",
+      "evidence": "#43 · Adapt. The candidate is a cut-off trunk with one fork. Its 39.56-unit height includes no crown. Limit this piece to distant depth. Covered by 022 and 024 B."
     },
     "world.brush_gap": {
       "id": "world.brush_gap",
@@ -2327,15 +2321,15 @@
       "id": "world.forest_floor",
       "name": "Woodland ground",
       "owner": "terrain",
-      "status": "review",
+      "status": "revise",
       "source": "art:artwork/studies/022-crossing/render.png|game:assets/environment/woodland/forest/moss_terrain.glb|game:assets/environment/woodland/forest/river_pebble.glb",
       "scenes": "10,11,12,13,14,15",
       "variants": "Human trail to miniature floor",
       "spec": "Moss, earth, leaf litter and embedded pebbles. Keep slope contacts clear and avoid stretched textures.",
       "check": "No floating feet or obvious texture scale jump at landing.",
       "concept": "reference",
-      "isolation": "needed",
-      "evidence": "moss_terrain is a single woodland mesh and river_pebble a separate mesh. Test scale, slope contacts and continuous material before assembling the ground."
+      "isolation": "covered",
+      "evidence": "#43 · Adapt. The tile spans 6.2 × 6.2 units with 1.41 units of relief. The separate rounded pebble can dress edges. Neither supplies a continuous bank or fine litter. Covered by 022, I1 and 024 B."
     },
     "world.understory": {
       "id": "world.understory",
@@ -2362,28 +2356,28 @@
       "spec": "Use separate human and miniature placements. Bend silhouettes around route.",
       "check": "Grass frames the path without obscuring faces or feet.",
       "concept": "reference",
-      "isolation": "needed",
-      "evidence": "bank_satin_grass is a close-scale clover-bank tuft. Test its size and silhouette in the field and miniature views, keeping faces clear."
+      "isolation": "covered",
+      "evidence": "#43 · Trial reuse. Three simple arcing blades make a useful edge tuft. At 0.452 raw units high, it needs separate placements for human and miniature views. Covered by 022 and 024 B."
     },
     "world.clover": {
       "id": "world.clover",
       "name": "Clover canopy",
       "owner": "vegetation",
-      "status": "review",
-      "source": "art:artwork/studies/024-clearing/revision-b/render.png|source:resources/environment/woodland/clover_bank/CloverBank.blend|game:assets/environment/woodland/clover_bank/bank_clover.glb",
+      "status": "revise",
+      "source": "art:artwork/studies/024-clearing/revision-b/render.png|source:resources/environment/woodland/clover_bank/CloverBank.blend|game:assets/environment/woodland/clover_bank/bank_clover.glb|art:artwork/studies/001-woodland-clover/2026-12-13/B.png",
       "scenes": "12,13,14,15",
       "variants": "Distant leaf, underside, shelter",
       "spec": "At miniature scale underside 11 cm above moss. Overlapping shelter 24 cm across.",
       "check": "Veins read below leaf. Both 5 cm Chibi and 4 cm Pip fit.",
       "concept": "approved",
-      "isolation": "needed",
-      "evidence": "bank_clover and CloverBank.blend contain a clover mesh. Compare Clover B’s rounded lobes and test the 11 cm underside and 24 cm shelter."
+      "isolation": "covered",
+      "evidence": "#43 · Adapt. Several stems share the mesh. Fitting its 0.546-unit depth to 24 cm gives a total height near 25 cm. This cannot establish the underside clearance. Covered by Clover B and 024 B."
     },
     "world.leaf_shelter": {
       "id": "world.leaf_shelter",
       "name": "Hiding leaf",
       "owner": "vegetation",
-      "status": "review",
+      "status": "revise",
       "source": "art:artwork/studies/024-clearing/revision-b/render.png|game:assets/environment/woodland/grove_flora/leaf_shelter.glb",
       "scenes": "14,15",
       "variants": "Pip hides, peeks and retreats",
@@ -2391,7 +2385,7 @@
       "check": "Wings project on both sides and retreat clears beetle view.",
       "concept": "reference",
       "isolation": "needed",
-      "evidence": "leaf_shelter contains a dry roof and flank curl. Test whether Pip can hide and peek at 4 cm without blocking the web or both faces."
+      "evidence": "#43 · Replace. The existing assembly is a dry roof, main roof and flank curl. Pip needs one independent leaf that can hide her body while revealing her wing tips. K2 · Hiding leaf and folded-back sightline beside the web."
     },
     "world.moss": {
       "id": "world.moss",
@@ -2404,8 +2398,8 @@
       "spec": "Soft low moss on continuous ground. Keep seats 12 cm apart centre to centre.",
       "check": "Two faces and central twig remain visible at seated height.",
       "concept": "reference",
-      "isolation": "needed",
-      "evidence": "moss_pillow is a separate woodland mesh. Check seat contact and repeat spacing at the two 12 cm centre marks before reuse."
+      "isolation": "covered",
+      "evidence": "#43 · Trial reuse. The pillow has raised edges and a 0.204-unit peak across 0.881 units of width. At a trial 6 cm width its relief is about 14 mm, higher than the beetle. Covered by 024 B and I3."
     },
     "world.flowers": {
       "id": "world.flowers",
@@ -2453,15 +2447,15 @@
       "id": "world.root",
       "name": "Marked crossing root",
       "owner": "environment",
-      "status": "review",
+      "status": "revise",
       "source": "art:artwork/studies/023-bank/render.png|game:assets/environment/woodland/valley_root/moss_root_arch.glb",
       "scenes": "11,12,13,14,15",
       "variants": "Hand catch and miniature reverse",
       "spec": "Root rises 18 cm locally. Rough bark mark at knot h 58 cm above landing.",
       "check": "Same bark mark reads from hand catch and low reverse.",
       "concept": "reference",
-      "isolation": "needed",
-      "evidence": "moss_root_arch is the valley root mesh. Test a hand-sized catch and the bark mark at knot height 58 cm against the measured slope."
+      "isolation": "covered",
+      "evidence": "#43 · Adapt. Scaling the entire 10.565 × 1.966 × 4.989 arch to an 18 cm rise gives about 38 cm span and 7 cm total depth. That depth includes moss and does not measure the grip. Covered by 023 and I2."
     },
     "world.ribbon": {
       "id": "world.ribbon",
@@ -2523,7 +2517,7 @@
       "id": "world.web",
       "name": "Spider web geometry",
       "owner": "environment",
-      "status": "review",
+      "status": "revise",
       "source": "art:artwork/studies/024-clearing/revision-b/render.png|game:assets/environment/grove_props/dew_web.glb",
       "scenes": "13,14,15",
       "variants": "Working web with dew and empty strands",
@@ -2531,7 +2525,7 @@
       "check": "Pip can reach the web while both faces remain visible.",
       "concept": "reference",
       "isolation": "needed",
-      "evidence": "dew_web contains inner silk, outer silk and drops. Check its 7 cm frame, transparent threads and reach from Pip’s seat before reuse."
+      "evidence": "#43 · Rebuild. The model shows two shallow sagging runs with drops. At 7 cm wide the inner silk is only 1.2 cm high. The isolated GLB uses opaque materials. K2 · Share the leaf study. Include anchors and one close view of the dew contact."
     },
     "world.dipper": {
       "id": "world.dipper",
