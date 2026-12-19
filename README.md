@@ -67,3 +67,5 @@ SOURCE_ART_ROOT=/path/to/source-art GAME_ROOT=/path/to/strawberry-hollow npm run
 The builder reports any skipped external file validation. A configured root must exist.
 
 [Volume V](act-1-volume-v.html) prepares production handoffs. Open the [local brief builder](act-1-volume-v.html#dispatch) or read the [Markdown handbook](act-1/volume-5/README.md). Run `npm run volume-five` after Volume IV. The generated A4 PDF stays local. Owner review and the skills audit precede production.
+
+[Act I skills audit](act-1/skills-audit/README.md) records cross-repository guidance, scale rehearsals, scratch verification and the separate readiness gate after Volume V.

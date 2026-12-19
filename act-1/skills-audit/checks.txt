@@ -1,0 +1,37 @@
+game 75dedb6 77 files
+source 3e16c99 12 files
+art 8ccecc1 167 files
+Changed inputs
+0
+Missing local paths
+3
+game .agents/skills/chibi-blender-terrain/SKILL.md → ../../../levels/first_steps/terrain/README.md
+game .agents/skills/chibi-blender-terrain/SKILL.md → ../../../levels/first_steps/terrain/woodland_terrain_material.tres
+source docs/art-direction.md → ../resources/environment/woodland/first_steps_moss_review/FirstSteps-Palette-Flowers.png
+Direct script examples to review
+10
+docs/references/actor-state-machines.md:60
+docs/references/actor-state-machines.md:61
+docs/references/desktop-mobile-verification.md:18
+docs/references/desktop-mobile-verification.md:19
+docs/references/sh-fsm-integration.md:79
+docs/references/sh-fsm-integration.md:87
+docs/references/sh-fsm-integration.md:88
+docs/references/sh-fsm-integration.md:89
+docs/references/world-authoring-and-editor.md:24
+docs/references/world-streaming-and-time.md:23
+Survey metres 221.887
+Survey metres 86.0
+Survey metres 165.43
+Bank x, h 215.8 -1.42
+Bank x, h 215.8 -1.48
+Bank x, h 216.4 -1.8
+home.brochure missing ready 12 consumers
+world.root revise covered 5 consumers
+world.ribbon missing ready 5 consumers
+world.sigil missing ready 2 consumers
+cast.pip revise ready 2 consumers
+cast.spider review ready 2 consumers
+world.web revise ready 3 consumers
+{'pairs': 57}
+Evidence only. Read the register before any readiness decision.
