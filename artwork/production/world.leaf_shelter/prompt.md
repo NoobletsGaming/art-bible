@@ -1,6 +1,6 @@
 # Hiding leaf · world.leaf_shelter
 
-vegetation · Scenes 14,15 · Draft for #44 · Model status revise
+vegetation · Scenes 14,15 · Approved on #44 · Model status revise
 
 [Render](render.png) from [group sheet](../../../artwork/production/sheets/k/K2.png), pixel bounds [0, 0, 1536, 450].
 Objects are scaled independently. Dimensions are proposals for modelling.

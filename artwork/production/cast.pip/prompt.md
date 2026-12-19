@@ -1,6 +1,6 @@
 # Pip body · cast.pip
 
-Character art · Scenes 14,15 · Draft for #44 · Model status revise
+Character art · Scenes 14,15 · Approved on #44 · Model status revise
 
 [Render](render.png) from [group sheet](../../../artwork/production/sheets/k/K1.png), pixel bounds [0, 0, 1774, 887].
 Objects are scaled independently. Dimensions are proposals for modelling.

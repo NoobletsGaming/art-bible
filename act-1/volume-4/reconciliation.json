@@ -169,7 +169,7 @@
       "check": "Compare both seats on the same ground plane.",
       "concept": "approved",
       "isolation": "ready",
-      "evidence": "K1.png draft for review on #44. #43 · Revise. The skinned model has two clips, sage hair, a pale dress and pale wings. The head, hair and petal shapes need a close-up pass. Check the rig before preserving it. K1 · Front, profile, back and wing detail."
+      "evidence": "K1.png approved on #44. #43 · Revise. The skinned model has two clips, sage hair, a pale dress and pale wings. The head, hair and petal shapes need a close-up pass. Check the rig before preserving it. K1 · Front, profile, back and wing detail."
     },
     "cast.pip.wings": {
       "id": "cast.pip.wings",
@@ -341,17 +341,17 @@
     },
     "cast.spider": {
       "id": "cast.spider",
-      "name": "Chestnut spider",
+      "name": "Dew spider B",
       "owner": "Character art",
       "status": "review",
-      "source": "art:artwork/studies/015-creatures/render.png|game:features/fairies/grove/dew_spider.glb",
+      "source": "art:artwork/production/cast.spider/render.png|art:artwork/production/cast.spider/prompt.md|art:artwork/studies/015-creatures/render.png|game:features/fairies/grove/dew_spider.glb",
       "scenes": "14,15",
       "variants": "Working. Nudging dew. Resting",
-      "spec": "Eight legs, chestnut body. Check size against 7 cm web frame.",
+      "spec": "Two eyes, caramel plush, daisy markings and eight stubby paws. Check against the 7 cm web.",
       "check": "One drop moves with a clear leg contact.",
       "concept": "approved",
-      "isolation": "covered",
-      "evidence": "Dew spider GLB has DrawThread, Release and Turn actions. Check whether a separate leg nudge can touch the 7 cm web without clipping."
+      "isolation": "ready",
+      "evidence": "B approved on #44. C reserved for a future optional appearance. Check the existing silhouette and rig. Dew spider GLB has DrawThread, Release and Turn actions. Check whether a separate leg nudge can touch the 7 cm web without clipping."
     },
     "cast.beetle": {
       "id": "cast.beetle",
@@ -624,7 +624,7 @@
       "name": "Spider adjustment",
       "owner": "Animation",
       "status": "review",
-      "source": "art:artwork/studies/015-creatures/render.png|art:act-1/volume-2/14.md|game:features/fairies/grove/dew_spider.glb",
+      "source": "art:artwork/production/cast.spider/render.png|art:artwork/production/cast.spider/prompt.md|art:artwork/studies/015-creatures/render.png|art:act-1/volume-2/14.md|game:features/fairies/grove/dew_spider.glb",
       "scenes": "14,15",
       "variants": "Step. Nudge drop. Settle",
       "spec": "One deliberate correction along web strand.",
@@ -1296,7 +1296,7 @@
       "name": "Moving dew",
       "owner": "Effects",
       "status": "review",
-      "source": "art:artwork/studies/015-creatures/render.png|art:act-1/volume-2/14.md|game:assets/environment/grove_props/dew_shell.glb|game:assets/audio/grove/SFX_Grove_DewTok.wav",
+      "source": "art:artwork/production/cast.spider/render.png|art:artwork/production/cast.spider/prompt.md|art:artwork/studies/015-creatures/render.png|art:act-1/volume-2/14.md|game:assets/environment/grove_props/dew_shell.glb|game:assets/audio/grove/SFX_Grove_DewTok.wav",
       "scenes": "12,13,14,15",
       "variants": "Hang. Tremble. Drop. Nudge",
       "spec": "Small refractive drops cling to leaf tips and web strands.",
@@ -1970,7 +1970,7 @@
       "status": "missing",
       "source": "art:artwork/studies/016-overview/revision-j/render.png|art:act-1/volume-3/site-drive.svg",
       "scenes": "01,02,07,08",
-      "variants": "Repeat varied roof and render",
+      "variants": "Vary siding, roof and porch",
       "spec": "Compact affluent homes, 2–4 m gaps. Cluster along private street and beyond field.",
       "check": "Home reads as part of a row from car and field.",
       "concept": "reference",
@@ -2379,9 +2379,9 @@
       "variants": "Pip hides, peeks and retreats",
       "spec": "Separate leaf beside web, big enough for 4 cm Pip. Leave wing silhouette visible.",
       "check": "Wings project on both sides and retreat clears beetle view.",
-      "concept": "reference",
+      "concept": "approved",
       "isolation": "ready",
-      "evidence": "K2.png draft for review on #44. #43 · Replace. The existing assembly is a dry roof, main roof and flank curl. Pip needs one independent leaf that can hide her body while revealing her wing tips. K2 · Hiding leaf and folded-back sightline beside the web."
+      "evidence": "K2.png approved on #44. #43 · Replace. The existing assembly is a dry roof, main roof and flank curl. Pip needs one independent leaf that can hide her body while revealing her wing tips. K2 · Hiding leaf and folded-back sightline beside the web."
     },
     "world.moss": {
       "id": "world.moss",
@@ -2514,14 +2514,14 @@
       "name": "Spider web geometry",
       "owner": "environment",
       "status": "revise",
-      "source": "art:artwork/production/world.web/render.png|art:artwork/production/world.web/prompt.md|art:artwork/studies/024-clearing/revision-b/render.png|game:assets/environment/grove_props/dew_web.glb",
+      "source": "art:artwork/production/world.web/revision-b/render.png|art:artwork/production/world.web/revision-b/prompt.md|art:artwork/production/cast.spider/render.png|art:artwork/production/world.web/render.png|art:artwork/production/world.web/prompt.md|art:artwork/studies/024-clearing/revision-b/render.png|game:assets/environment/grove_props/dew_web.glb",
       "scenes": "13,14,15",
       "variants": "Working web with dew and empty strands",
       "spec": "Web frame 7 cm across on far side near Pip. Fine threads and distinct anchor points.",
       "check": "Pip can reach the web while both faces remain visible.",
-      "concept": "reference",
+      "concept": "approved",
       "isolation": "ready",
-      "evidence": "K2.png draft for review on #44. #43 · Rebuild. The model shows two shallow sagging runs with drops. At 7 cm wide the inner silk is only 1.2 cm high. The isolated GLB uses opaque materials. K2 · Share the leaf study. Include anchors and one close view of the dew contact."
+      "evidence": "K2.png approved on #44. #43 · Rebuild. The model shows two shallow sagging runs with drops. At 7 cm wide the inner silk is only 1.2 cm high. The isolated GLB uses opaque materials. K2 · Share the leaf study. Include anchors and one close view of the dew contact."
     },
     "world.dipper": {
       "id": "world.dipper",

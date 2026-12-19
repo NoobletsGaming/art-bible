@@ -1,9 +1,11 @@
 # Spider web geometry · world.web
 
-environment · Scenes 13,14,15 · Draft for #44 · Model status revise
+environment · Scenes 13,14,15 · Approved on #44 · Model status revise
 
 [Render](render.png) from [group sheet](../../../artwork/production/sheets/k/K2.png), pixel bounds [0, 450, 1536, 1024].
 Objects are scaled independently. Dimensions are proposals for modelling.
+
+Use the [web crop](revision-b/render.png) with [spider B](../cast.spider/render.png). The original inset records the gesture only.
 
 ## Isolated asset
 

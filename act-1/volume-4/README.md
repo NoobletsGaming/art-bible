@@ -39,7 +39,7 @@ Each manifest includes optional detours, carried props and controls over absence
 
 ## Choosing the next reference
 
-[Compare all nine candidates](candidate-review.html) with the approved studies. The 53 primary pairs are approved. Batch K adds three pairs across two sheets covering Pip, the hiding leaf and the web. Both sheets await owner review on #44. The other six have sufficient studies. Trial reuse still requires a placement check.
+[Compare all nine candidates](candidate-review.html) with the approved studies. The 53 primary pairs are approved. Batch K adds three approved pairs for Pip, the hiding leaf and the web. Spider B brings the total to 57. C remains a future appearance option. See the [visual continuity audit](continuity.md). The other six have sufficient studies. Trial reuse still requires a placement check.
 
 [Open the isolation list](../../act-1-volume-iv.html#isolation-queue) to see the distinct sheets proposed for Step 3. [Inspect candidates first](../../act-1-volume-iv.html#isolation-review) lists references whose need depends on an existing asset. Retire a proposed sheet if the candidate supplies the required views. The unlit and lit sigil share one sheet. The reflection belongs on the television sheet. Use the existing six-contact plate for animation.
 
