@@ -1,5 +1,7 @@
 # Act I · Skills audit and production gate
 
+[Final production readiness review](readiness.md)
+
 [Integration review and remaining decisions](integration.md)
 
 [Checkpoint 2 rerun and pending decisions](checkpoint-2.md)
