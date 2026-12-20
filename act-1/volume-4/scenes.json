@@ -1,0 +1,114 @@
+[
+  {
+    "id": "01",
+    "image": "artwork/studies/016-overview/revision-j/render.png",
+    "beat": "Follow the treetops from the back seat. The city gives way to a glimpse of the lake on Chibi’s right, then the gates and the waiting truck.",
+    "check": "Look away for the whole journey. Arrival still completes. Keep the slip-ons in the footwell and her hands empty.",
+    "title": "The journey"
+  },
+  {
+    "id": "02",
+    "image": "artwork/studies/017-arrival/revision-b/render.png",
+    "beat": "The last movers keep crossing the doorway. Chibi can tug Mum’s sleeve or watch the dog walker. Save the family framing for the return.",
+    "check": "Trigger the third ask as the timer ends. Take one photograph. The three-metre recall never counts as an ask.",
+    "title": "Our new home"
+  },
+  {
+    "id": "03",
+    "image": "artwork/studies/017-arrival/interior-review/window-b/render.png",
+    "beat": "Leave slip-ons by the door. Follow the straight north stair to the partly open bedroom. A pink crown catches her eye beyond the rail.",
+    "check": "Hold the goal left of the tree. The other doors stay closed. The torn tape stays broken when Mum calls.",
+    "title": "Finding my room"
+  },
+  {
+    "id": "04",
+    "image": "artwork/studies/021-lunch/revision-c/render.png",
+    "beat": "Three attempts to join in diminish as Mum and Dad make plans. Mum draws a house and four o’clock on the central trifold, then leaves it inside the front door.",
+    "check": "Watch muted. Check the pen reach, the unbroken ink marks and the kiss goodbye. Keep the same folded paper for later.",
+    "title": "Lunch"
+  },
+  {
+    "id": "05",
+    "image": "artwork/studies/020-bedroom/revision-e/render.png",
+    "beat": "The latch clicks. The unplugged television gives nothing back. The loose bed and patch of light leave room to sit if the player pauses.",
+    "check": "Interrupt the seated pose immediately. A direct visit to the box needs no wait. Leave the first tear for the forest.",
+    "title": "A little time to myself"
+  },
+  {
+    "id": "06",
+    "image": "artwork/studies/005-shoes/second-shoe.png",
+    "beat": "Let either the trainers or scarf come first. Chibi adds her goggles once both are on. Carry the map out with her.",
+    "check": "Test all four combinations at the latch. Check the dawn of an idea on her face before she reaches for the goggles.",
+    "title": "Every adventurer needs goggles"
+  },
+  {
+    "id": "07",
+    "image": "artwork/studies/017-arrival/revision-b/render.png",
+    "beat": "Repeat the photograph lens with Chibi alone. Let her glance up at the curtain before the path draws her east.",
+    "check": "Clear the truck, family, car and moving clutter from the reference view. Preserve the step, branch and curtain on a return.",
+    "title": "Stepping outside"
+  },
+  {
+    "id": "08",
+    "image": "artwork/studies/006-park/G.png",
+    "beat": "Use the fence rhythm and the abandoned football to draw out the solitary walk. The field circuit stays complete beyond the playable route.",
+    "check": "Check the ball between rails before the butterfly arrives. Keep the dirt path outside the fence and the pitch empty.",
+    "title": "Empty park"
+  },
+  {
+    "id": "09",
+    "image": "artwork/studies/018-park/revision-c/render.png",
+    "beat": "Hold a sliver of sky between wing and fingertip. Frame the net side-on beneath a branch. Reveal the trunk on the turn into the brush.",
+    "check": "Show the objective once. Detour home and rejoin via the outer sill. The ball and trunk in the study fall outside the initial camera crop.",
+    "title": "Butterfly"
+  },
+  {
+    "id": "10",
+    "image": "artwork/studies/022-crossing/render.png",
+    "beat": "The butterfly perches while Chibi experiments with the log. A dirty palm and a smudge on her trainer bring the climb down to earth.",
+    "check": "Reverse after the climb. Preserve the scuffs and one guide. Keep the next bend readable without exposing the bank.",
+    "title": "Into the woods"
+  },
+  {
+    "id": "11",
+    "image": "artwork/studies/023-bank/render.png",
+    "beat": "Hand off at the slip. Track the back slide, grip, pivot, sole contact and tumble. Only the carving lights up.",
+    "check": "Clear the objective. Keep the grip on the ribbon fork until release. Use the measured downhill direction and allow no timed input.",
+    "title": "The slipping bank"
+  },
+  {
+    "id": "12",
+    "image": "act-1/volume-3/small-root.svg",
+    "beat": "At 5 cm, Chibi shakes out her hair and looks up at the same ribbon. Mum’s ink is still there on the tiny brochure.",
+    "check": "Match the bark scar and knot. The light is gone. Restore control after the brave pose with the worn outfit intact.",
+    "title": "The root above her"
+  },
+  {
+    "id": "13",
+    "image": "artwork/studies/001-woodland-clover/2026-12-13/B.png",
+    "beat": "Follow moisture and leaf shadows across roughly 230 cm of moss. A familiar flash of orange appears near the web.",
+    "check": "Allow 60–90 seconds with pauses. Check that the approach can turn back towards the ribbon and the butterfly marking is recognisable.",
+    "title": "A little way alone"
+  },
+  {
+    "id": "14",
+    "image": "artwork/studies/008-a-little-courage-from-both/storyboard.png",
+    "beat": "The spider corrects the dew. Pip notices Chibi’s first tear, sets her dipper down and gives her space. The beetle draws their eyes together.",
+    "check": "Play without input. Use 4 cm Pip with her first green wings. Keep the hiding leaf, dipper, web and beetle distinct.",
+    "title": "A little courage from both"
+  },
+  {
+    "id": "15",
+    "image": "artwork/studies/024-clearing/revision-b/render.png",
+    "beat": "The beetle clears the twig. Laughter subsides. The leaf echoes the bedroom curtain, now with someone beside Chibi.",
+    "check": "Preserve the space between their hands. Hold “...but we don't have to face it alone.” in silence. Finish the fade before the card.",
+    "title": "A place beside her"
+  },
+  {
+    "id": "card",
+    "image": "artwork/studies/016-overview/revision-j/render.png",
+    "beat": "Our story is still growing. Give the reusable development card its own entrance after black. The Atlas illustration here is a destination reference.",
+    "check": "Release held actions before accepting a fresh press. Removing the card must preserve the seated ending and its final silence.",
+    "title": "Our story is still growing"
+  }
+]

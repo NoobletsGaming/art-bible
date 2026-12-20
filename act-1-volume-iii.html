@@ -1,0 +1,508 @@
+<!doctype html><html lang="en-GB"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>From car to clearing · Strawberry Hollow</title><style>*{box-sizing:border-box}
+:root{--green:#284a3b;--berry:#a44440;--paper:#fffaf0;--rule:#d7d1ba}
+body{margin:0;background:#e6e8df;color:#293c34;font:20px/1.55 Georgia,serif}
+main{max-width:880px;margin:auto}
+section{--accent:var(--berry);display:flex;flex-direction:column;min-height:90vh;margin:18px auto;padding:46px 8%;background:var(--paper);border-radius:8px}
+.phase2{--accent:#885419}.phase3{--accent:#316160}
+small,header,footer,nav,.listing b,.listing i{font:600 13px/1.4 system-ui,sans-serif;letter-spacing:.06em}
+header,footer{display:flex;align-items:center;justify-content:space-between;gap:5px;color:#4b6656}
+header{padding-bottom:16px;border-bottom:1px solid var(--rule)}
+small{display:block;color:var(--accent);margin-top:42px;text-transform:uppercase;letter-spacing:.12em}
+footer{border-top:1px solid var(--rule);padding-top:14px;margin-top:auto}
+nav{display:flex;flex-wrap:wrap;gap:12px 24px}
+a{color:inherit;text-decoration:none}
+a:hover,a:focus{text-decoration:underline;text-underline-offset:4px}
+.tabs{color:#586653;margin-bottom:12px}.tabs b,article strong{color:var(--accent)}
+.tabs b{border-bottom:2px solid;padding-bottom:3px}
+h1,h2{font:normal 54px/1.03 Baskerville,Georgia,serif;letter-spacing:-.038em;color:var(--green);margin:12px 0 26px}
+article{padding:8px 0 24px}
+article p{margin:0 0 .94em}article strong{font-weight:bold}
+blockquote{font-style:italic;margin:10px 0}
+.cover{padding:0;overflow:hidden;background:#213f34;color:var(--paper)}
+.cover img{width:100%;display:block}
+.covertext{padding:6% 9% 9%}
+.cover small{color:#f9ce99;margin:0}
+h1{color:var(--paper);font-size:clamp(56px,10vw,108px);margin:32px 0}
+.cover p{font-style:italic;font-size:25px}
+.cover a{border:1px solid #d7d1ba;padding:12px 16px;border-radius:30px}
+.listing{padding-bottom:20px}
+.listing a{display:grid;grid-template-columns:36px 1fr auto;align-items:baseline;border-bottom:1px solid var(--rule);padding:5px 0;gap:6px}
+.listing b{color:var(--berry)}.listing i{color:#506257}
+@media screen and (max-width:640px){
+ body{font-size:17px}
+ section{padding:22px 6%;margin:6px 0;min-height:auto}
+ header,footer,small,nav{font-size:11px;letter-spacing:.01em}
+ nav{gap:12px}h2{font-size:39px}small{margin-top:24px}
+ .covertext{padding:42px 6%}.cover p{font-size:20px}.cover a{padding:9px}
+ .listing a{grid-template-columns:24px 1fr auto}
+}
+@page{size:A4;margin:0}
+@media print{
+ body{font-size:14pt;line-height:1.48;background:white}
+ main{max-width:none}
+ section{margin:0;width:210mm;height:297mm;min-height:0;padding:14mm 19mm;break-after:page;border-radius:0}
+ section:last-child{break-after:auto}
+ nav{display:none}
+ .cover{padding:0}
+ .cover img{height:127mm;object-fit:cover}
+ .covertext{padding:20mm}
+ .cover h1{font-size:78pt}
+ h2{font-size:37pt;margin:14px 0 24px}
+ small{margin-top:36px}
+ article{padding:6px 0 14px}
+ .listing a{padding:4px 0}
+ footer{justify-content:flex-end}
+}
+aside{border-left:3px solid var(--accent);padding:16px 20px;background:#f4efdf;font:italic 18px/1.45 Georgia,serif;margin:0 0 24px}
+aside b{display:block;font:700 12px/1.3 system-ui,sans-serif;letter-spacing:.12em;color:var(--accent);text-transform:uppercase;margin-bottom:6px}
+@media print{aside{font-size:12pt;padding:12px 18px;margin:0 0 14px}article{padding-bottom:0}}
+
+.scene-art{margin:0 0 16px}
+.scene-art img{display:block;width:100%;max-height:340px;object-fit:contain;border-radius:6px;background:#f4efdf}
+.scene-art figcaption{font:500 12px/1.35 system-ui,sans-serif;color:#4b6656;margin-top:6px}
+.scene-art a:focus-visible{outline:3px solid var(--accent);outline-offset:3px}
+@media screen and (max-width:640px){.scene-art img{max-height:250px}}
+@media print{
+ .with-art{font-size:11.5pt;line-height:1.36}
+ .with-art small{margin-top:12px;font-size:9pt}
+ .with-art h2{font-size:30pt;margin:8px 0 10px}
+ .scene-art{margin:0 0 8px;break-inside:avoid}
+ .scene-art img{width:auto;max-width:100%;height:74mm;max-height:74mm;object-fit:contain;margin:auto;background:transparent}
+ .scene-art figcaption{font-size:8pt;margin-top:3px}
+ .with-art article{padding:3px 0 8px}
+ .with-art article p{margin:0 0 .55em}
+ .with-art aside{font-size:10pt;padding:8px 12px;margin:0 0 8px}
+}
+main{max-width:1020px}
+section:not(.cover){padding:40px 6%}
+.plate img{display:block;width:100%;border:1px solid var(--rule);margin-bottom:16px}
+.plate{cursor:zoom-in}
+.index{columns:2;column-gap:35px}
+.index div{break-inside:avoid;padding:4px 0}
+.index h3{margin:4px 0 8px;font:600 17px system-ui;color:var(--berry)}
+.index a{display:block;padding:4px 0;border-bottom:1px solid var(--rule);font-size:17px;line-height:1.2}
+.index b{font:600 13px system-ui;color:#596957;margin-right:8px}
+table{border-collapse:collapse;width:100%;margin-bottom:1em}
+td,th{text-align:left;border-bottom:1px solid var(--rule);padding:4px}
+@media screen and (max-width:650px){.index{columns:1}table{font-size:14px}h2{font-size:35px}}
+@media print{
+ section:not(.cover){padding:12mm 14mm}
+ small{margin-top:20px}
+ h2{font-size:29pt;margin:11px 0 16px}
+ body{font-size:12.7pt;line-height:1.39}
+ article{padding-top:4px}
+ .index a{font-size:15px;padding:3px 0}
+ .index h3{font-size:16px}
+ .index{column-gap:22px}
+ .plate img{margin:0 0 12px}
+}
+.artplate img{object-fit:contain;max-height:58vh;border:0;background:#ede9dc}
+@media print{
+ .artplate img{max-height:166mm;object-fit:contain;margin-bottom:16px}
+}
+@media print{
+ #contents .index a{font-size:13px;padding:2px 0}
+ #contents .index h3{font-size:15px}
+ #contents .index div{padding:2px 0}
+}
+</style>
+<main><section id="cover" class="cover"><img src="artwork/studies/016-overview/revision-j/render.png" alt="Atlas J · Strawberry Hollow">
+<div class="covertext"><small>Strawberry Hollow　 /　 Act 1</small><h1>From car<br>to clearing</h1><p>Volume III　 ·　 Geography and layout</p><nav><a href="#contents">Read the plans</a><a download href="Act-1-Volume-III.pdf">Download PDF</a></nav></div></section>
+<section id="contents"><header>Strawberry Hollow <span>Act 1　 /　 Volume III</span></header><small>Working plans　 /　 Review edition</small><h2>Contents</h2><p>Read north upwards in plan. Open any diagram for a closer look. Dimensions are proposed for visual review.</p><div class="index"><div><h3>The neighbourhood</h3><a href="#district1"><b>03</b> One place, twice the size of a world</a><a href="#district1art1"><b>04</b> 016 · Atlas J</a><a href="#district2"><b>05</b> The long way to the front door</a><a href="#district3"><b>06</b> A map three people read differently</a><a href="#district4"><b>07</b> The shutter and the threshold</a><a href="#district4art1"><b>08</b> 017 B · Arrival</a><a href="#district4art2"><b>09</b> Porch house · Approved exterior</a><a href="#district5"><b>10</b> The near side of the field</a><a href="#district5art1"><b>11</b> 018 C · Park</a><a href="#district6"><b>12</b> A view that works both ways</a><a href="#district7"><b>13</b> From the fingertip to the sill</a><a href="#district8"><b>14</b> What the player can reach</a><a href="#district9"><b>15</b> A photograph that fits</a></div><div><h3>The family house</h3><a href="#house1"><b>16</b> A house with two ways to look out</a><a href="#house2"><b>17</b> The rooms already in use</a><a href="#house2art1"><b>18</b> 019 C · Cutaway</a><a href="#house2art2"><b>19</b> 021 C · Lunch</a><a href="#house3"><b>20</b> A room facing the field</a><a href="#house3art1"><b>21</b> 020 E · Bedroom</a><a href="#house3art2"><b>22</b> East window · Approved reference</a><a href="#house4"><b>23</b> Along the north wall</a><a href="#house5"><b>24</b> The shape from the street</a><a href="#house5art1"><b>25</b> Porch entrance · Approved reference</a><a href="#house6"><b>26</b> The same frame twice</a><a href="#house7"><b>27</b> A gap in the glass</a></div><div><h3>The woodland</h3><a href="#trail1"><b>28</b> Under the canopy</a><a href="#trail2"><b>29</b> Over the fallen trunk</a><a href="#trail2art1"><b>30</b> 022 · Crossing</a><a href="#trail3"><b>31</b> The slipping bank</a><a href="#trail3art1"><b>32</b> 023 · Bank</a><a href="#trail4"><b>33</b> Weight through the fall</a><a href="#trail5"><b>34</b> Keeping the contact in view</a><a href="#trail6"><b>35</b> A route back</a><a href="#trail7"><b>36</b> Time to look around</a></div><div><h3>Under the leaves</h3><a href="#small1"><b>37</b> The landing to the clearing</a><a href="#small2"><b>38</b> Room beneath the clover</a><a href="#small2art1"><b>39</b> 024 B · Clearing</a><a href="#small3"><b>40</b> A beetle over the twig</a><a href="#small4"><b>41</b> Chibi and Pip at scale</a><a href="#small5"><b>42</b> The ribbon on the root</a><a href="#small6"><b>43</b> Ground camera sections</a><a href="#small7"><b>44</b> Seeing the way back</a><a href="#small8"><b>45</b> Walking time and pauses</a></div><div><h3>The camera book</h3><a href="#shots1"><b>46</b> Camera marks · home</a><a href="#shots2"><b>47</b> Camera marks · the invitation</a><a href="#shots3"><b>48</b> Camera marks · a smaller world</a></div><div><h3>Concept briefs & review</h3><a href="#handoff1"><b>49</b> Before drawing the street</a><a href="#handoff2"><b>50</b> Before drawing the rooms</a><a href="#handoff3"><b>51</b> Before drawing the woodland</a><a href="#handoff4"><b>52</b> Objects that cross the cut</a><a href="#handoff5"><b>53</b> A walk in both directions</a><a href="#handoff6"><b>54</b> What the next pass must settle</a></div></div><footer><a href="#cover">Cover</a><span>02</span></footer></section>
+<section id="district1"><header>Strawberry Hollow <span>Act 1　 /　 Volume III</span></header><small>The neighbourhood　 /　 01</small><h2>One place, twice the size of a world</h2>
+<a class="plate " aria-label="Open One place, twice the size of a world at full size" href="act-1/volume-3/site-world.svg" target="_blank"><img alt="One place, twice the size of a world" src="act-1/volume-3/site-world.svg"></a>
+<article><p><strong>Reading the atlas.</strong> Centre zero on the south façade. The door is 3 m east. Face north. The lake is on the left, the field on the right and the pastel city beyond the roofs. The creek comes down from the woods and enters the lake south of the pier. The family arrives by road. Chibi later walks east along the near rail. At the far end of the red line her next whole adventure fits inside a few metres.</p>
+<p><strong>Survey key.</strong> All dimensions are proposals for drawing. Use metres east (x), north (y) and above the threshold (h). North is up in the plans unless marked. Sections label their own axes. Switch to centimetres only at the landing. Atlas J sets relationships. The surveyed route here gives them a testable shape.</p>
+</article><footer><nav><a href="#contents">← Back</a><a href="#contents">Contents</a><a href="#district1art1">Next →</a></nav><span>03</span></footer></section>
+<section id="district1art1"><header>Strawberry Hollow <span>Act 1　 /　 Volume III</span></header><small>The neighbourhood · Concept reference　 /　 02</small><h2>016 · Atlas J</h2>
+<a class="plate artplate" aria-label="Open 016 · Atlas J at full size" href="artwork/studies/016-overview/revision-j/render.png" target="_blank"><img alt="016 · Atlas J" src="artwork/studies/016-overview/revision-j/render.png"></a>
+<article><p>The lake, pier, field and woodland share one geography. Use the measured plan for clearance and navigation.</p></article><footer><nav><a href="#district1">← Back</a><a href="#contents">Contents</a><a href="#district2">Next →</a></nav><span>04</span></footer></section>
+<section id="district2"><header>Strawberry Hollow <span>Act 1　 /　 Volume III</span></header><small>The neighbourhood　 /　 03</small><h2>The long way to the front door</h2>
+<a class="plate " aria-label="Open The long way to the front door at full size" href="act-1/volume-3/site-drive.svg" target="_blank"><img alt="The long way to the front door" src="act-1/volume-3/site-drive.svg"></a>
+<article><p><strong>01 · From the back seat.</strong> Start at (−145, 123) among trees leaving the city. Flat pastel blocks keep their edges and fade in contrast. Curve down beside the lake. A gap on Chibi’s right reveals the pier and boat. Pass the open iron gates and three neighbours before the west drive. The moving truck gives her house away.</p>
+<p><strong>Time budget.</strong> Allow about a minute for 222 m. Try 30 seconds for the first 135 m, then slow for the gates, the last houses and parking. Smooth the bends in the blockout. The cul-de-sac ends at home. Keep the truck’s exit clear. The separate footbridge crosses the creek west of home.</p>
+</article><footer><nav><a href="#district1art1">← Back</a><a href="#contents">Contents</a><a href="#district3">Next →</a></nav><span>05</span></footer></section>
+<section id="district3"><header>Strawberry Hollow <span>Act 1　 /　 Volume III</span></header><small>The neighbourhood　 /　 04</small><h2>A map three people read differently</h2>
+<a class="plate " aria-label="Open A map three people read differently at full size" href="act-1/volume-3/site-brochure.svg" target="_blank"><img alt="A map three people read differently" src="act-1/volume-3/site-brochure.svg"></a>
+<article><p><strong>04, 06, 12 · Prop brief.</strong> Draw the pier as a wooden comb, the goal as a white frame and the woodland as overlapping crowns. Keep Mum’s tennis courts and Dad’s golf green large enough to recognise beneath their fingers. Their positions are graphic placeholders outside the walking route. Leave the park unnamed until the owner chooses. Strawberry Hollow names the neighbourhood.</p>
+<p><strong>Plan the folds.</strong> Centre a landscape A4 brochure on the lunch table, pen beside it. Fold twice into three panels, roughly 99 × 210 mm closed. Mum reaches across to draw the house and a clock showing four in the clear margin. Chibi finds the folded paper by the door later. Retain the creases and ink through the fall. Keep the walk to Pip off the print.</p>
+</article><footer><nav><a href="#district2">← Back</a><a href="#contents">Contents</a><a href="#district4">Next →</a></nav><span>06</span></footer></section>
+<section id="district4"><header>Strawberry Hollow <span>Act 1　 /　 Volume III</span></header><small>The neighbourhood　 /　 05</small><h2>The shutter and the threshold</h2>
+<a class="plate " aria-label="Open The shutter and the threshold at full size" href="act-1/volume-3/site-garden.svg" target="_blank"><img alt="The shutter and the threshold" src="act-1/volume-3/site-garden.svg"></a>
+<article><p><strong>02 and 07 · Same lens twice.</strong> Stage the family at y −2, Chibi between her parents. Frame north from (0, −7, 1.1). In a 3∶2 still a horizontal field of 80° covers roughly 11.7 m at the façade. Pitch up 15°. Keep the full still inside wider screens. Keep the upstairs south window, garden path and one branch in the crop. Mark the feet before everyone moves. Repeat on departure with Chibi alone. The drive is west of the crop, so show the empty bay in the preceding wider view.</p>
+<p><strong>Working lanes.</strong> The car occupies the west drive. Park the truck in the lay-by east of the path to the door, unloading towards the west. Keep a clear 2 m walk to the entrance. Stop carrying boxes before the shutter. Centre the gold ring on Mum when she stops. On the first visit her call bounds exploration. It disappears with the adults.</p>
+</article><footer><nav><a href="#district3">← Back</a><a href="#contents">Contents</a><a href="#district4art1">Next →</a></nav><span>07</span></footer></section>
+<section id="district4art1"><header>Strawberry Hollow <span>Act 1　 /　 Volume III</span></header><small>The neighbourhood · Concept reference　 /　 06</small><h2>017 B · Arrival</h2>
+<a class="plate artplate" aria-label="Open 017 B · Arrival at full size" href="artwork/studies/017-arrival/revision-b/render.png" target="_blank"><img alt="017 B · Arrival" src="artwork/studies/017-arrival/revision-b/render.png"></a>
+<article><p>The end cottage sits beside the field. The side gate closes the dirt passage while the public path remains open.</p></article><footer><nav><a href="#district4">← Back</a><a href="#contents">Contents</a><a href="#district4art2">Next →</a></nav><span>08</span></footer></section>
+<section id="district4art2"><header>Strawberry Hollow <span>Act 1　 /　 Volume III</span></header><small>The neighbourhood · Concept reference　 /　 07</small><h2>Porch house · Approved exterior</h2>
+<a class="plate artplate" aria-label="Open Porch house · Approved exterior at full size" href="artwork/production/world.cottage/revision-b/render.png" target="_blank"><img alt="Porch house · Approved exterior" src="artwork/production/world.cottage/revision-b/render.png"></a>
+<article><p>The later exterior sets the West Virginia porch and siding direction. Recheck the photograph marks and grade against the survey.</p></article><footer><nav><a href="#district4art1">← Back</a><a href="#contents">Contents</a><a href="#district5">Next →</a></nav><span>09</span></footer></section>
+<section id="district5"><header>Strawberry Hollow <span>Act 1　 /　 Volume III</span></header><small>The neighbourhood　 /　 08</small><h2>The near side of the field</h2>
+<a class="plate " aria-label="Open The near side of the field at full size" href="act-1/volume-3/site-park.svg" target="_blank"><img alt="The near side of the field" src="act-1/volume-3/site-park.svg"></a>
+<article><p><strong>03, 08 and 09 · The walk.</strong> From the threshold go 5 m south and 62 m east to the butterfly. At 1.2 m/s that is 56 seconds without stopping. The next 19 m lead to the woodland. Keep the path 1.8 m wide, centred at y −5, with the low wooden rail at y −3. A narrow grass lip lets her brush the fence. The ball at (42, −0.5) lies well beyond her fingers. The near rail and returns keep her out of the pitch.</p>
+<p><strong>Layers.</strong> Keep the football ground rectangular. A full path circles the outside of its fence. Follow the southern stretch towards the flowering tree at (69, −7.8). At x 78 the formal walk bends north. The butterfly draws Chibi east through a natural gap. Use planting to guide her along the playable strip.</p>
+</article><footer><nav><a href="#district4art2">← Back</a><a href="#contents">Contents</a><a href="#district5art1">Next →</a></nav><span>10</span></footer></section>
+<section id="district5art1"><header>Strawberry Hollow <span>Act 1　 /　 Volume III</span></header><small>The neighbourhood · Concept reference　 /　 09</small><h2>018 C · Park</h2>
+<a class="plate artplate" aria-label="Open 018 C · Park at full size" href="artwork/studies/018-park/revision-c/render.png" target="_blank"><img alt="018 C · Park" src="artwork/studies/018-park/revision-c/render.png"></a>
+<article><p>The low rail separates the path from the pitch. Keep the goal in side profile and the butterfly clear against the sky.</p></article><footer><nav><a href="#district5">← Back</a><a href="#contents">Contents</a><a href="#district6">Next →</a></nav><span>11</span></footer></section>
+<section id="district6"><header>Strawberry Hollow <span>Act 1　 /　 Volume III</span></header><small>The neighbourhood　 /　 10</small><h2>A view that works both ways</h2>
+<a class="plate " aria-label="Open A view that works both ways at full size" href="act-1/volume-3/site-rays.svg" target="_blank"><img alt="A view that works both ways" src="act-1/volume-3/site-rays.svg"></a>
+<article><p><strong>Through the east window.</strong> Test the eye at (4.2, 2, 4.25), 80 cm inside the east wall. Aim 3° south of east with a 56° horizontal field. The west-facing net sits left at +13.2°, the butterfly at −6.6° and the pink tree at −8.6°. Leave the woodland visible beyond the flowers. The wing ray clears the 85 cm rail by 1.33 m at x 47.63.</p>
+<p><strong>Back from the path.</strong> At the same point turn west and find the casement just above the rail. At a child’s eye height of 1.1 m the reverse ray still clears it. A close butterfly and the house lie in very different directions. Give home its own glance. Keep the bright gap, field, sky and flowering bough in the encounter frame. The ball belongs in scene 08; the trunk comes into view as Chibi turns to follow the butterfly. Do not move the house into that shot.</p>
+</article><footer><nav><a href="#district5art1">← Back</a><a href="#contents">Contents</a><a href="#district7">Next →</a></nav><span>12</span></footer></section>
+<section id="district7"><header>Strawberry Hollow <span>Act 1　 /　 Volume III</span></header><small>The neighbourhood　 /　 11</small><h2>From the fingertip to the sill</h2>
+<a class="plate " aria-label="Open From the fingertip to the sill at full size" href="act-1/volume-3/site-return.svg" target="_blank"><img alt="From the fingertip to the sill" src="act-1/volume-3/site-return.svg"></a>
+<article><p><strong>09 · Two routes, one visitor.</strong> If Chibi turns around, carry the orange movement along the rail or perch it within sight. At x 9 the routes divide. Chibi goes west to the path, north to the latch and upstairs. The butterfly turns north through the side garden, rises outside the east wall and waits on the outer sill. Leave room between the open casement and the nearest flowering twig.</p>
+<p><strong>If she changes her mind.</strong> On an immediate exit, lead her back from the branch by the door. If she reaches the sill, reprise the hand gap from the path. Return the butterfly outside along the same garden edge. Rejoin at the next visible perch. One map, one visitor and one invitation survive both routes.</p>
+</article><footer><nav><a href="#district6">← Back</a><a href="#contents">Contents</a><a href="#district8">Next →</a></nav><span>13</span></footer></section>
+<section id="district8"><header>Strawberry Hollow <span>Act 1　 /　 Volume III</span></header><small>The neighbourhood　 /　 12</small><h2>What the player can reach</h2>
+<a class="plate " aria-label="Open What the player can reach at full size" href="act-1/volume-3/site-access.svg" target="_blank"><img alt="What the player can reach" src="act-1/volume-3/site-access.svg"></a>
+<article><p><strong>Movement.</strong> When Dad opens the car, keep the short walk from the west driveway to the front path together as a family. Start the three-metre recall when Mum stops beside the entrance. Give the young woman with the dog a clear patch across the street, safely beyond the car route. That little incident has finished before the afternoon walk.</p>
+<p><strong>Boundary.</strong> After lunch use the near rail, dense planting at its ends and a low garden edge along the road. Leave a break for the trail and no tempting gap into the pitch. Keep the lake, pier and creek visible in selected views. The golf and tennis clubs are destinations on paper. A turn back before the slip always retraces the same ground. Close the little gate on the private dirt path beside the cottage. At the woods leave only a gap in low growth.</p>
+</article><footer><nav><a href="#district7">← Back</a><a href="#contents">Contents</a><a href="#district9">Next →</a></nav><span>14</span></footer></section>
+<section id="district9"><header>Strawberry Hollow <span>Act 1　 /　 Volume III</span></header><small>The neighbourhood　 /　 13</small><h2>A photograph that fits</h2>
+<a class="plate " aria-label="Open A photograph that fits at full size" href="act-1/volume-3/site-photo.svg" target="_blank"><img alt="A photograph that fits" src="act-1/volume-3/site-photo.svg"></a>
+<article><p><strong>Lens check.</strong> The child’s shoes and the front eaves span about 47.4° vertically. The ridge sits 4 m behind the façade and subtends about 30.2° from the camera. An 80° horizontal lens cropped directly to 16∶9 gives only about 50.5° vertically. A 3∶2 family photograph at that horizontal angle gives 58.4°. Keep the same vertical field for the afternoon gameplay echo and let widescreen reveal a little more on each side. No need to cut off the roof or move the family.</p>
+<p><strong>Rehearsal.</strong> Put the picture mark at (0, −2), three metres west of the door axis, before Chibi turns east. Keep the empty drive readable on the walk out. A photograph made by the last mover and one taken with a timer can use the same tripod mark. Leave that choice open.</p>
+</article><footer><nav><a href="#district8">← Back</a><a href="#contents">Contents</a><a href="#house1">Next →</a></nav><span>15</span></footer></section>
+<section id="house1"><header>Strawberry Hollow <span>Act 1　 /　 Volume III</span></header><small>The family house　 /　 14</small><h2>A house with two ways to look out</h2>
+<a class="plate " aria-label="Open A house with two ways to look out at full size" href="act-1/volume-3/site-garden.svg" target="_blank"><img alt="A house with two ways to look out" src="act-1/volume-3/site-garden.svg"></a>
+<article><p><strong>Survey.</strong> Place the front threshold at (3, 0), facing south. East is positive x, north is positive y and h is height above the threshold. The house spans x −5 to 5 and y 0 to 8. The driveway sits to the west, with the car centred at (−8, −5). A short walk leads to the door. The path joins the field route at y −5 and continues east. Leave the truck in its lay-by during the arrival.</p>
+<p><strong>The return.</strong> Keep the branch at (−3.8, −1.2) clear of the entrance. Its flowers frame the west roof in the photograph. Leave a second, lighter bough beside the east bedroom window for the visitor. The two branches give the family picture and the window encounter distinct silhouettes.</p>
+</article><footer><nav><a href="#district9">← Back</a><a href="#contents">Contents</a><a href="#house2">Next →</a></nav><span>16</span></footer></section>
+<section id="house2"><header>Strawberry Hollow <span>Act 1　 /　 Volume III</span></header><small>The family house　 /　 15</small><h2>The rooms already in use</h2>
+<a class="plate " aria-label="Open The rooms already in use at full size" href="act-1/volume-3/house-ground.svg" target="_blank"><img alt="The rooms already in use" src="act-1/volume-3/house-ground.svg"></a>
+<article><p><strong>02–05 · Ground floor.</strong> The sofa faces the west wall. Keep the low table between the sofa and the television. Put the television against the outer wall, with its loose plug visible beside the socket. The remote rests on the sofa. Keep the dining table to the north-east, four chairs tucked close enough to leave a route around them. Kitchen worktops line the east and north walls. A few taped cartons sit against the west wall beyond the sofa.</p>
+<p><strong>The hall.</strong> The front door swings inwards. Leave the folded brochure just inside it after the goodbye. Chibi’s slip-ons land at the rack beside the front door. One lies sideways until Mum straightens it. Keep at least 1.2 m of passage clear past the shoes. The three place settings include takeaway cartons, napkins, strawberry milk and the A4 trifold centred within Mum’s reach.</p>
+</article><footer><nav><a href="#house1">← Back</a><a href="#contents">Contents</a><a href="#house2art1">Next →</a></nav><span>17</span></footer></section>
+<section id="house2art1"><header>Strawberry Hollow <span>Act 1　 /　 Volume III</span></header><small>The family house · Concept reference　 /　 16</small><h2>019 C · Cutaway</h2>
+<a class="plate artplate" aria-label="Open 019 C · Cutaway at full size" href="artwork/studies/019-cutaway/revision-c/render.png" target="_blank"><img alt="019 C · Cutaway" src="artwork/studies/019-cutaway/revision-c/render.png"></a>
+<article><p>Register the straight stair on both floors. The plan governs the measured landing and door swings.</p></article><footer><nav><a href="#house2">← Back</a><a href="#contents">Contents</a><a href="#house2art2">Next →</a></nav><span>18</span></footer></section>
+<section id="house2art2"><header>Strawberry Hollow <span>Act 1　 /　 Volume III</span></header><small>The family house · Concept reference　 /　 17</small><h2>021 C · Lunch</h2>
+<a class="plate artplate" aria-label="Open 021 C · Lunch at full size" href="artwork/studies/021-lunch/revision-c/render.png" target="_blank"><img alt="021 C · Lunch" src="artwork/studies/021-lunch/revision-c/render.png"></a>
+<article><p>The trifold and pen sit within Mum’s reach at the centre of the table. Carry the marked paper to the door.</p></article><footer><nav><a href="#house2art1">← Back</a><a href="#contents">Contents</a><a href="#house3">Next →</a></nav><span>19</span></footer></section>
+<section id="house3"><header>Strawberry Hollow <span>Act 1　 /　 Volume III</span></header><small>The family house　 /　 18</small><h2>A room facing the field</h2>
+<a class="plate " aria-label="Open A room facing the field at full size" href="act-1/volume-3/house-upper.svg" target="_blank"><img alt="A room facing the field" src="act-1/volume-3/house-upper.svg"></a>
+<article><p><strong>03, 05–06 · Upper floor.</strong> Close the doors to the larger south-west bedroom, shared two-desk study and bathroom. Show the open stair well along the north wall, with a guard at its exposed edge and a clear landing at the east end. Chibi’s door stands ajar. Set the yellow bed loosely along the north wall of her room, head west, foot pulled forward about half a metre. The hand-drawn strawberry box rests by the west partition. Leave space to kneel and later sit in the sun.</p>
+<p><strong>Two openings.</strong> The south window, centred at x 3, belongs in the family photograph. The east casement, centred at y 2, gives Chibi the view of the field. Keep a clear standing place just inside it. The door opens from the hall at the landing. Leave the centre of the room free for her turn towards the empty doorway and for the low seated pose in the sun.</p>
+</article><footer><nav><a href="#house2art2">← Back</a><a href="#contents">Contents</a><a href="#house3art1">Next →</a></nav><span>20</span></footer></section>
+<section id="house3art1"><header>Strawberry Hollow <span>Act 1　 /　 Volume III</span></header><small>The family house · Concept reference　 /　 19</small><h2>020 E · Bedroom</h2>
+<a class="plate artplate" aria-label="Open 020 E · Bedroom at full size" href="artwork/studies/020-bedroom/revision-e/render.png" target="_blank"><img alt="020 E · Bedroom" src="artwork/studies/020-bedroom/revision-e/render.png"></a>
+<article><p>The bed sits loosely across the room. Keep the patch of sun and the open floor beside Chibi.</p></article><footer><nav><a href="#house3">← Back</a><a href="#contents">Contents</a><a href="#house3art2">Next →</a></nav><span>21</span></footer></section>
+<section id="house3art2"><header>Strawberry Hollow <span>Act 1　 /　 Volume III</span></header><small>The family house · Concept reference　 /　 20</small><h2>East window · Approved reference</h2>
+<a class="plate artplate" aria-label="Open East window · Approved reference at full size" href="artwork/production/home.eastwindow/render.png" target="_blank"><img alt="East window · Approved reference" src="artwork/production/home.eastwindow/render.png"></a>
+<article><p>The casement frames the field. Check the open leaf, curtain and sightline from the child’s position.</p></article><footer><nav><a href="#house3art1">← Back</a><a href="#contents">Contents</a><a href="#house4">Next →</a></nav><span>22</span></footer></section>
+<section id="house4"><header>Strawberry Hollow <span>Act 1　 /　 Volume III</span></header><small>The family house　 /　 21</small><h2>Along the north wall</h2>
+<a class="plate " aria-label="Open Along the north wall at full size" href="act-1/volume-3/house-section.svg" target="_blank"><img alt="Along the north wall" src="act-1/volume-3/house-section.svg"></a>
+<article><p><strong>03 · Stair study.</strong> A single flight climbs east along the north wall. Eighteen equal rises over 3 m give about 166.7 mm each. Seventeen goings of 250 mm give a 4.25 m run. Allow 1 m clear between rails. The upper floor takes the final rise.</p>
+<p><strong>Follow the rail.</strong> Cross the open lounge towards the west foot. Follow Chibi up at sock height, then let the light through her door lead the turn. Check clearance over the entire run and a clear descent when Mum calls. Keep the top and bottom free of cartons.</p>
+</article><footer><nav><a href="#house3art2">← Back</a><a href="#contents">Contents</a><a href="#house5">Next →</a></nav><span>23</span></footer></section>
+<section id="house5"><header>Strawberry Hollow <span>Act 1　 /　 Volume III</span></header><small>The family house　 /　 22</small><h2>The shape from the street</h2>
+<a class="plate " aria-label="Open The shape from the street at full size" href="act-1/volume-3/house-elevations.svg" target="_blank"><img alt="The shape from the street" src="act-1/volume-3/house-elevations.svg"></a>
+<article><p><strong>02 and 07 · Exterior.</strong> The south elevation is 10 m wide. The door is centred on x 3 and rises to h 2.2. The west ground-floor window sits below the left roof slope. Above the east half of the façade, the bedroom’s south window spans x 2.3 to 3.7. Both bedroom sills sit at h 3.7 and the heads at h 5.2. The eaves are at h 6 and the ridge at h 7.5. Run the ridge east–west, with the gable facing east as in 017 B.</p>
+<p><strong>From the east.</strong> The casement spans y 1.4 to 2.6. Give it a visible central meeting rail and a curtain that lifts lightly in the breeze. Keep the flower stem outside the opening. From the street, the south curtain and the doorway identify home together. From the field, the east casement is the familiar point above the rail.</p>
+</article><footer><nav><a href="#house4">← Back</a><a href="#contents">Contents</a><a href="#house5art1">Next →</a></nav><span>24</span></footer></section>
+<section id="house5art1"><header>Strawberry Hollow <span>Act 1　 /　 Volume III</span></header><small>The family house · Concept reference　 /　 23</small><h2>Porch entrance · Approved reference</h2>
+<a class="plate artplate" aria-label="Open Porch entrance · Approved reference at full size" href="artwork/production/home.frontdoor/revision-b/render.png" target="_blank"><img alt="Porch entrance · Approved reference" src="artwork/production/home.frontdoor/revision-b/render.png"></a>
+<article><p>Match the door casing, glazing and hinge to the porch house. Check the inward swing against the hall route.</p></article><footer><nav><a href="#house5">← Back</a><a href="#contents">Contents</a><a href="#house6">Next →</a></nav><span>25</span></footer></section>
+<section id="house6"><header>Strawberry Hollow <span>Act 1　 /　 Volume III</span></header><small>The family house　 /　 24</small><h2>The same frame twice</h2>
+<a class="plate " aria-label="Open The same frame twice at full size" href="act-1/volume-3/site-photo.svg" target="_blank"><img alt="The same frame twice" src="act-1/volume-3/site-photo.svg"></a>
+<article><p><strong>02, 07 · Match the shutter.</strong> Set the camera at (0, −7, h 1.1), looking north. Try 80° horizontal in a 3∶2 frame, pitched up 15°. Preserve the full frame on widescreen. Place the family at y −2, Chibi between her parents. Mum’s mark is (1, −2). Use the last mover for the shutter or a short self-timer. Leave the south bedroom window, the west flowering branch and a little sky inside the crop.</p>
+<p><strong>Repeat on departure.</strong> Save the lens, aim and path edge. Remove the car, truck and movers for the second view. Chibi turns at the path edge and finds her window. Let her head lead her shoulders. If she walks straight on, keep her camera free and let the matched view wait for her turn. The path carries her east towards the field.</p>
+</article><footer><nav><a href="#house5art1">← Back</a><a href="#contents">Contents</a><a href="#house7">Next →</a></nav><span>26</span></footer></section>
+<section id="house7"><header>Strawberry Hollow <span>Act 1　 /　 Volume III</span></header><small>The family house　 /　 25</small><h2>A gap in the glass</h2>
+<a class="plate " aria-label="Open A gap in the glass at full size" href="act-1/volume-3/site-park.svg" target="_blank"><img alt="A gap in the glass" src="act-1/volume-3/site-park.svg"></a>
+<article><p><strong>03 and 09 · Window study.</strong> Test the eye at (4.2, 2, 4.25), 80 cm inside the east wall. Aim 3° south of east with a 56° horizontal field. The west-facing net sits left at +13.2°, the butterfly at −6.6° and the pink tree at −8.6°. Leave the woodland visible beyond the flowers.</p>
+<p><strong>The visitor.</strong> On the return, the butterfly rises outside the east wall and rests among the flowers. Open the casement far enough to read the gap. Chibi lifts one finger towards it while her hand stays inside the sill. Let the wing glint once. She can lower her hand and leave at any moment. Keep the box and sun patch in their earlier positions.</p>
+</article><footer><nav><a href="#house6">← Back</a><a href="#contents">Contents</a><a href="#trail1">Next →</a></nav><span>27</span></footer></section>
+<section id="trail1"><header>Strawberry Hollow <span>Act 1　 /　 Volume III</span></header><small>The woodland　 /　 26</small><h2>Under the canopy</h2>
+<a class="plate " aria-label="Open Under the canopy at full size" href="act-1/volume-3/trail-map.svg" target="_blank"><img alt="Under the canopy" src="act-1/volume-3/trail-map.svg"></a>
+<article><p>Enter at the east edge of the park with the field still visible behind Chibi. The butterfly moves ahead through patches of spring sunlight, then turns north-east between the trees. Let the path bend enough to hide the bank until the final approach. Keep the ground firm at the entrance and soften it gradually beyond the log. A few low roots interrupt the edge of the trail without blocking the route. The centreline measures 165.43 metres from the entrance to the slip at (211, 79). Coordinates use east for x and north for y. Heights use the same metre scale. The map fixes the route and landmarks while leaving the spacing of individual trees and ferns open.</p>
+</article><footer><nav><a href="#house7">← Back</a><a href="#contents">Contents</a><a href="#trail2">Next →</a></nav><span>28</span></footer></section>
+<section id="trail2"><header>Strawberry Hollow <span>Act 1　 /　 Volume III</span></header><small>The woodland　 /　 27</small><h2>Over the fallen trunk</h2>
+<a class="plate " aria-label="Open Over the fallen trunk at full size" href="act-1/volume-3/trail-log.svg" target="_blank"><img alt="Over the fallen trunk" src="act-1/volume-3/trail-log.svg"></a>
+<article><p>At (115, 2), set the trunk across the direction of travel. The proposed section exposes 0.55 metres of a trunk 1.2 metres across. Leave clear ground on either side so the player can stop, look or approach at a run. The butterfly rests on the bark while Chibi finds her footing. Let her plant a palm, lift a knee and shift her weight over the top. A brief hands-on-hips pose gives the summit a readable beat. She lands with a soft thud and brushes at a smudge on her shorts. Keep the mark when it spreads, and let a little damp earth collect on her trainers farther along. Show the landing place before she commits to the climb.</p>
+</article><footer><nav><a href="#trail1">← Back</a><a href="#contents">Contents</a><a href="#trail2art1">Next →</a></nav><span>29</span></footer></section>
+<section id="trail2art1"><header>Strawberry Hollow <span>Act 1　 /　 Volume III</span></header><small>The woodland · Concept reference　 /　 28</small><h2>022 · Crossing</h2>
+<a class="plate artplate" aria-label="Open 022 · Crossing at full size" href="artwork/studies/022-crossing/render.png" target="_blank"><img alt="022 · Crossing" src="artwork/studies/022-crossing/render.png"></a>
+<article><p>The log crosses the trail at a climbable height. Keep stopping ground clear on both sides.</p></article><footer><nav><a href="#trail2">← Back</a><a href="#contents">Contents</a><a href="#trail3">Next →</a></nav><span>30</span></footer></section>
+<section id="trail3"><header>Strawberry Hollow <span>Act 1　 /　 Volume III</span></header><small>The woodland　 /　 29</small><h2>The slipping bank</h2>
+<a class="plate " aria-label="Open The slipping bank at full size" href="act-1/volume-3/trail-slope.svg" target="_blank"><img alt="The slipping bank" src="act-1/volume-3/trail-slope.svg"></a>
+<article><p>The trail reaches the slip at (211, 79), at height zero. From there the bank runs due east for six metres and drops two metres. Use a straight grade for the first blocking study, then soften the soil surface without moving the contact points. The root sits at 4.8 metres along the bank. Its grip is 18 centimetres above the local ground, at world height −1.42 metres. The ribbon tip hangs six centimetres below the knot. The sigil lies at 5.4 metres, at height −1.8 metres. The landing is at (217, 79), height −2 metres. Keep the knot and rough bark mark together so Chibi can recognise them from below.</p>
+</article><footer><nav><a href="#trail2art1">← Back</a><a href="#contents">Contents</a><a href="#trail3art1">Next →</a></nav><span>31</span></footer></section>
+<section id="trail3art1"><header>Strawberry Hollow <span>Act 1　 /　 Volume III</span></header><small>The woodland · Concept reference　 /　 30</small><h2>023 · Bank</h2>
+<a class="plate artplate" aria-label="Open 023 · Bank at full size" href="artwork/studies/023-bank/render.png" target="_blank"><img alt="023 · Bank" src="artwork/studies/023-bank/render.png"></a>
+<article><p>The root and ribbon stay fixed as the foot reaches downhill. Use the measured section for the contact sequence.</p></article><footer><nav><a href="#trail3">← Back</a><a href="#contents">Contents</a><a href="#trail4">Next →</a></nav><span>32</span></footer></section>
+<section id="trail4"><header>Strawberry Hollow <span>Act 1　 /　 Volume III</span></header><small>The woodland　 /　 31</small><h2>Weight through the fall</h2>
+<a class="plate " aria-label="Open Weight through the fall at full size" href="act-1/volume-3/trail-blocking.svg" target="_blank"><img alt="Weight through the fall" src="act-1/volume-3/trail-blocking.svg"></a>
+<article><p>The downhill ankle slips first. Let the hips drop and the back meet the earth as the shoes travel ahead. Chibi searches across her body with one hand while the other elbow stays close. The grip stops the hand for a beat. Her shoulder turns around it and her legs swing beneath her. Only then do the fingers peel away and one foot reach for the sigil. The sole lights the carving once, briefly golden white with a blush edge. Leaves rush across the view as she tumbles clear. Carry the dirt from the log and add a smear along her sleeve. The ribbon stays on the root. No timed input is needed for the grip or the step.</p>
+</article><footer><nav><a href="#trail3art1">← Back</a><a href="#contents">Contents</a><a href="#trail5">Next →</a></nav><span>33</span></footer></section>
+<section id="trail5"><header>Strawberry Hollow <span>Act 1　 /　 Volume III</span></header><small>The woodland　 /　 32</small><h2>Keeping the contact in view</h2>
+<a class="plate " aria-label="Open Keeping the contact in view at full size" href="act-1/volume-3/trail-camera.svg" target="_blank"><img alt="Keeping the contact in view" src="act-1/volume-3/trail-camera.svg"></a>
+<article><p>Track from the south side of the bank, looking towards the root. The proposed camera track sits 1.5 metres from the centreline and follows the action with a little room ahead. Begin near Chibi’s shoulder height. Keep her eyes, reaching hand and moving shoes in the same view as the grip approaches. The hand closes at the root before the shoulder turns. Keep the sole clear against the moss as it meets the sigil. Check the contact from a turned player view as well as the usual approach. The track is a starting point for framing, and its distance can change to clear a trunk. Keep the ribbon and bark mark visible together until the leaves cover the view.</p>
+</article><footer><nav><a href="#trail4">← Back</a><a href="#contents">Contents</a><a href="#trail6">Next →</a></nav><span>34</span></footer></section>
+<section id="trail6"><header>Strawberry Hollow <span>Act 1　 /　 Volume III</span></header><small>The woodland　 /　 33</small><h2>A route back</h2>
+<a class="plate " aria-label="Open A route back at full size" href="act-1/volume-3/trail-return.svg" target="_blank"><img alt="A route back" src="act-1/volume-3/trail-return.svg"></a>
+<article><p>Before the slip, the player can turn back towards the park at any point. Keep the butterfly available within sight and let it wait near the route. At the ferns beyond the log, a small glimmer beneath a leaf offers a closer look. Leave space to step aside and return to the same trail. A row of dew or a flower opening can catch the light for a moment. A faint chime fades into the woodland rustle. Chibi may lean closer before the butterfly draws her attention ahead again. The return crosses the same log and keeps the dirt already collected. At the slip, clear the butterfly objective and hand movement to the fall sequence. Keep its disappearance out of view.</p>
+</article><footer><nav><a href="#trail5">← Back</a><a href="#contents">Contents</a><a href="#trail7">Next →</a></nav><span>35</span></footer></section>
+<section id="trail7"><header>Strawberry Hollow <span>Act 1　 /　 Volume III</span></header><small>The woodland　 /　 34</small><h2>Time to look around</h2>
+<a class="plate " aria-label="Open Time to look around at full size" href="act-1/volume-3/trail-time.svg" target="_blank"><img alt="Time to look around" src="act-1/volume-3/trail-time.svg"></a>
+<article><p>At 1.2 metres per second, the 165.43-metre centreline takes about 138 seconds to walk. Allow another 15 to 35 seconds for a look at the log, the leaf or the changing ground. That gives an easy traverse of roughly two minutes thirty-three seconds to two minutes fifty-three seconds. The fall and recovery come afterwards. A player who runs or turns back can take a different amount of time. For the first play check, walk directly to the bank, then repeat with a pause at the log and a short detour to the leaf. Confirm the butterfly stays findable, the climb reads clearly and the bank remains approachable. Watch the dirt and ribbon through the landing and recovery.</p>
+</article><footer><nav><a href="#trail6">← Back</a><a href="#contents">Contents</a><a href="#small1">Next →</a></nav><span>36</span></footer></section>
+<section id="small1"><header>Strawberry Hollow <span>Act 1　 /　 Volume III</span></header><small>Under the leaves　 /　 35</small><h2>The landing to the clearing</h2>
+<a class="plate " aria-label="Open The landing to the clearing at full size" href="act-1/volume-3/small-route.svg" target="_blank"><img alt="The landing to the clearing" src="act-1/volume-3/small-route.svg"></a>
+<article><p>Use the landing as the origin of this local plan. East is positive x, north is positive y and h measures height above the landing. All dimensions are centimetres. The bank falls east towards the landing, at one centimetre down for every three across. Its ribbon remains at the same bark mark. The sigil lies halfway between the root and the landing in plan.</p>
+<p>From the landing, let Chibi turn back towards the bank. The walk then bends north of a clover stem and opens east into the clearing. Keep the ground between these points continuous and broad enough for a turn. The line marks a comfortable walk, with space to wander either side. The clearing begins at x 185. The seated meeting is at x 220. The western bank remains visible through the approach wherever the grass allows.</p>
+</article><footer><nav><a href="#trail7">← Back</a><a href="#contents">Contents</a><a href="#small2">Next →</a></nav><span>37</span></footer></section>
+<section id="small2"><header>Strawberry Hollow <span>Act 1　 /　 Volume III</span></header><small>Under the leaves　 /　 36</small><h2>Room beneath the clover</h2>
+<a class="plate " aria-label="Open Room beneath the clover at full size" href="act-1/volume-3/small-clearing.svg" target="_blank"><img alt="Room beneath the clover" src="act-1/volume-3/small-clearing.svg"></a>
+<article><p>Set the clover canopy over the clearing, with a high opening towards the western approach. The leaf’s broad underside gives the two girls a common shelter. Leave the web on the far side, close to Pip’s working position. Its edges need clear attachment points and room for the spider to move. Pip’s dipper rests beside the web when she notices Chibi.</p>
+<p>Place Chibi’s seat at x 220, y 55 and Pip’s at x 232, y 55. Their twelve-centimetre separation leaves space for a hesitant step and a seated pause. The twig sits between them, nearer the camera side of the plan. Keep the central patch clear enough to see both faces over it. Test the same spacing standing and seated. Pip can retreat behind a leaf without crossing Chibi’s path.</p>
+</article><footer><nav><a href="#small1">← Back</a><a href="#contents">Contents</a><a href="#small2art1">Next →</a></nav><span>38</span></footer></section>
+<section id="small2art1"><header>Strawberry Hollow <span>Act 1　 /　 Volume III</span></header><small>Under the leaves · Concept reference　 /　 37</small><h2>024 B · Clearing</h2>
+<a class="plate artplate" aria-label="Open 024 B · Clearing at full size" href="artwork/studies/024-clearing/revision-b/render.png" target="_blank"><img alt="024 B · Clearing" src="artwork/studies/024-clearing/revision-b/render.png"></a>
+<article><p>Keep the forest floor enclosed and the moss between the girls clear. Check the beetle and web against the scale plan.</p></article><footer><nav><a href="#small2">← Back</a><a href="#contents">Contents</a><a href="#small3">Next →</a></nav><span>39</span></footer></section>
+<section id="small3"><header>Strawberry Hollow <span>Act 1　 /　 Volume III</span></header><small>Under the leaves　 /　 38</small><h2>A beetle over the twig</h2>
+<a class="plate " aria-label="Open A beetle over the twig at full size" href="act-1/volume-3/small-beetle.svg" target="_blank"><img alt="A beetle over the twig" src="act-1/volume-3/small-beetle.svg"></a>
+<article><p>The twig runs roughly east to west across the open patch. Give the beetle a short approach from the grass and a clear view of the obstacle. Start its front legs against the bark, then let them climb over while the rear feet push. Its body rocks past the centre of balance and rolls onto its back. Leave a moment of paddling feet before it rights itself and goes on.</p>
+<p>Keep the action low enough for both seated girls to follow. Pip’s gaze leads Chibi’s towards the twig. Her snort comes first, and Chibi’s laugh follows while her cheek is still wet. Try a side view from the south with both faces visible. The tumble should remain legible at that distance. The beetle has its own route through the clearing and needs no intervention.</p>
+</article><footer><nav><a href="#small2art1">← Back</a><a href="#contents">Contents</a><a href="#small4">Next →</a></nav><span>40</span></footer></section>
+<section id="small4"><header>Strawberry Hollow <span>Act 1　 /　 Volume III</span></header><small>Under the leaves　 /　 39</small><h2>Chibi and Pip at scale</h2>
+<a class="plate " aria-label="Open Chibi and Pip at scale at full size" href="act-1/volume-3/small-scale.svg" target="_blank"><img alt="Chibi and Pip at scale" src="act-1/volume-3/small-scale.svg"></a>
+<article><p><strong>Approved heights.</strong> Chibi stands 5 cm tall and Pip stands 4 cm tall. Pip is 0.8 times Chibi’s height. Use the same ground plane for both figures. Test their seated poses at the 12 cm centre spacing and keep the beetle visible between them.</p>
+<p>Match the root, ribbon, butterfly and log to the preceding scenes. Check hand, foot and head contacts with proportioned models before accepting any reach.</p>
+</article><footer><nav><a href="#small3">← Back</a><a href="#contents">Contents</a><a href="#small5">Next →</a></nav><span>41</span></footer></section>
+<section id="small5"><header>Strawberry Hollow <span>Act 1　 /　 Volume III</span></header><small>Under the leaves　 /　 40</small><h2>The ribbon on the root</h2>
+<a class="plate " aria-label="Open The ribbon on the root at full size" href="act-1/volume-3/small-root.svg" target="_blank"><img alt="The ribbon on the root" src="act-1/volume-3/small-root.svg"></a>
+<article><p>The root crosses the bank at x minus 120, y zero. Ground there is h 40. Put the knot at h 58 and the loose tip at h 52, beside the rough bark mark. Keep the ribbon attached through the catch and the later look upwards. The sigil sits on the slope at x minus 60, h 20. Its brief light ends before the landing.</p>
+<p>The sliding hand closes on the marked bark at the knot while the loose ribbon brushes the knuckles. The shoulder pivots round the grip before the foot reaches the carving. Rehearse this contact with full-sized Chibi. The little figure at the landing gives the first clear view of the height above her. Let the flash interrupt the tumble. Keep the reason for the magic open.</p>
+</article><footer><nav><a href="#small4">← Back</a><a href="#contents">Contents</a><a href="#small6">Next →</a></nav><span>42</span></footer></section>
+<section id="small6"><header>Strawberry Hollow <span>Act 1　 /　 Volume III</span></header><small>Under the leaves　 /　 41</small><h2>Ground camera sections</h2>
+<a class="plate " aria-label="Open Ground camera sections at full size" href="act-1/volume-3/small-camera.svg" target="_blank"><img alt="Ground camera sections" src="act-1/volume-3/small-camera.svg"></a>
+<article><p>Place the ground camera close to Chibi’s eye height, provisionally 3.75 cm above the moss for a 5 cm child. A low view beneath the clover should reveal the branching veins and the drop at its rim. Leave a gap between lens and leaf so a slight turn does not clip the underside. Let the leaf’s thickness remain visible against the light.</p>
+<p>For the reverse view, move behind Chibi and tilt towards the ribbon. Hold the bark mark in the same part of the root as in the fall. At the clearing, lower the view with her as she sits. Frame Pip’s retreat, the beetle and both faces in successive views. Check the full camera sweep with the grass in place, including a turn back towards the landing.</p>
+</article><footer><nav><a href="#small5">← Back</a><a href="#contents">Contents</a><a href="#small7">Next →</a></nav><span>43</span></footer></section>
+<section id="small7"><header>Strawberry Hollow <span>Act 1　 /　 Volume III</span></header><small>Under the leaves　 /　 42</small><h2>Seeing the way back</h2>
+<a class="plate " aria-label="Open Seeing the way back at full size" href="act-1/volume-3/small-sightlines.svg" target="_blank"><img alt="Seeing the way back" src="act-1/volume-3/small-sightlines.svg"></a>
+<article><p>From the first step, the ribbon gives Chibi a fixed point above the landing. Test the line from her eyes to the knot at the landing, leaf and grass. As she walks east, open a narrow view between clover stems towards the bank. Repeat that view near the open grass. The root may disappear briefly behind a leaf, with a clear place to stand and look back. Keep the climb steep and broken by roots so the route home reads as difficult from below.</p>
+<p>Place the butterfly’s return near the approach to the clearing. Its orange crosses the gap between two leaves where the player can see it from the walking line and the nearby detour. Let it pass ahead without pulling the camera. A player who waits near the bank can watch the grass settle. The butterfly remains off the route until the approach.</p>
+</article><footer><nav><a href="#small6">← Back</a><a href="#contents">Contents</a><a href="#small8">Next →</a></nav><span>44</span></footer></section>
+<section id="small8"><header>Strawberry Hollow <span>Act 1　 /　 Volume III</span></header><small>Under the leaves　 /　 43</small><h2>Walking time and pauses</h2>
+<a class="plate " aria-label="Open Walking time and pauses at full size" href="act-1/volume-3/small-timing.svg" target="_blank"><img alt="Walking time and pauses" src="act-1/volume-3/small-timing.svg"></a>
+<article><p>The walking line measures about 230 centimetres from the landing to Chibi’s seat. At a provisional cautious pace of 4.5 centimetres per second, the moving portion takes about 51 seconds. Allow another nine to thirty-nine seconds for the upward look, the trembling drop and a pause after the rustle. This gives a sixty to ninety second first walk. A quick player may arrive sooner, and a lingering player can stay longer.</p>
+<p>Try a direct walk, a northward detour and a long wait at the landing. Check the return view on each route and the butterfly’s appearance near the clearing. At the clearing boundary, ease the incoming stride into the directed meeting. The timing estimate covers the walk alone. Pip’s retreat, the beetle’s tumble and the shared laugh each have their own space.</p>
+</article><footer><nav><a href="#small7">← Back</a><a href="#contents">Contents</a><a href="#shots1">Next →</a></nav><span>45</span></footer></section>
+<section id="shots1"><header>Strawberry Hollow <span>Act 1　 /　 Volume III</span></header><small>The camera book　 /　 44</small><h2>Camera marks · home</h2>
+
+<article><p>Use these as provisional lens centres for concept thumbnails. Coordinates are (east, north, height) in metres. Angles are horizontal. Keep the crop loose enough for a small phone. Match the lens before adjusting animation.</p>
+<table>
+<thead>
+<tr>
+<th>Scene</th>
+<th>First camera test</th>
+<th>Protect in the frame</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>01</td>
+<td>Back seat at h 1.05, 65°, right window on approach</td>
+<td>Reflect Chibi in the window. Keep the pier, gates and final cottage in successive gaps between trunks.</td>
+</tr>
+<tr>
+<td>02</td>
+<td>(0, −7, 1.1), north, 80° on 3∶2</td>
+<td>Family feet, south curtain, front eaves and roof ridge. Keep moving boxes outside the shutter view.</td>
+</tr>
+<tr>
+<td>03</td>
+<td>(3, 0.4, 1.05), north-west, 70°</td>
+<td>Look past the shoes to the north stair. Cut upstairs to (4.2, 2, 4.25), 3° south of east, 56°.</td>
+</tr>
+<tr>
+<td>04</td>
+<td>(2.8, 3.6, 1.05), north, 60°</td>
+<td>A clear approach to the end of the table. Place Chibi nearest the hall, Mum and Dad beyond. Show the doodle in a separate insert.</td>
+</tr>
+<tr>
+<td>05</td>
+<td>(4.6, 0.45, 3.65), north-west, 72°</td>
+<td>Box by west partition, bed askew, empty floor on the right. Use a second angle towards the casement for the curtain.</td>
+</tr>
+<tr>
+<td>06</td>
+<td>Repeat 05 and lower towards the trainer</td>
+<td>Keep the goggles in the paper until the scarf and shoes are on. Preserve the empty patch even on the fast route.</td>
+</tr>
+</tbody></table>
+</article><footer><nav><a href="#small8">← Back</a><a href="#contents">Contents</a><a href="#shots2">Next →</a></nav><span>46</span></footer></section>
+<section id="shots2"><header>Strawberry Hollow <span>Act 1　 /　 Volume III</span></header><small>The camera book　 /　 45</small><h2>Camera marks · the invitation</h2>
+
+<article><table>
+<thead>
+<tr>
+<th>Scene</th>
+<th>First camera test</th>
+<th>Protect in the frame</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>07</td>
+<td>Same mark as 02, widen horizontally for play</td>
+<td>Keep the house fixed. Show the missing car before the turn. Let the path pull the eye east.</td>
+</tr>
+<tr>
+<td>08</td>
+<td>(38, −6, 1.05), north-east, 68°</td>
+<td>Frame the ball through the rails, then raise the gaze to the net. No other people on the field.</td>
+</tr>
+<tr>
+<td>09</td>
+<td>(63, −7, 1.1), 55° north of east, 70°</td>
+<td>Keep a sliver of sky between fingertip and wing. Frame the goal and an overhead flowering bough. The ball is seen in 08; reveal the trunk on the turn. For the optional window encounter, look east from just inside the room.</td>
+</tr>
+<tr>
+<td>10</td>
+<td>(113, 0, 1.15), north-east, 65°</td>
+<td>Both stopping places, a palm on bark and the perched butterfly. Keep the landing visible over the crest.</td>
+</tr>
+<tr>
+<td>11</td>
+<td>Track at y 77.5, looking north, 70°</td>
+<td>Follow local ground down the slope. Move from the palm to the sole without reversing screen direction.</td>
+</tr>
+</tbody></table>
+<p><strong>A useful failure test.</strong> The ball sits close enough to the rail that a horizontal slat can hide it. From the proposed camera the ray to a ball centre at h 0.11 crosses the rail at about h 0.54. Keep the space from h 0.40 to 0.68 open around x 40.2. Move a post before changing the football’s position.</p>
+</article><footer><nav><a href="#shots1">← Back</a><a href="#contents">Contents</a><a href="#shots3">Next →</a></nav><span>47</span></footer></section>
+<section id="shots3"><header>Strawberry Hollow <span>Act 1　 /　 Volume III</span></header><small>The camera book　 /　 46</small><h2>Camera marks · a smaller world</h2>
+
+<article><p>Switch to <strong>local centimetres</strong> from the landing. Keep lens heights relative to the moss. A nearby stem can hide a whole face. Test each shot once with foreground foliage and once without.</p>
+<table>
+<thead>
+<tr>
+<th>Scene</th>
+<th>First camera test</th>
+<th>Protect in the frame</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>12</td>
+<td>(0, 0, 3.75), west, 55°</td>
+<td>The knot sits roughly 24° above level. Lift from the drop to the bark, let the pink tail cross open sky, then find the inked clock.</td>
+</tr>
+<tr>
+<td>13</td>
+<td>(55, 20, 3.75), west, 60°, then reverse</td>
+<td>Leave a tunnel through grass from the first clover to the root. From (115, 45) look ahead for the orange against a darker leaf.</td>
+</tr>
+<tr>
+<td>14</td>
+<td>(226, 40, 3.2), north, 72°</td>
+<td>The frame spans about 22 cm at the seats. Show Pip at work separately before the two-shot. Keep the hiding leaf clear of the beetle.</td>
+</tr>
+<tr>
+<td>15</td>
+<td>Same mark, widen towards 80°</td>
+<td>Hold the central gap and room for the closing words. The last frame belongs to the girls. The development card follows the fade.</td>
+</tr>
+</tbody></table>
+<p><strong>Distance check.</strong> At the seats, six centimetres of moss between the proposed body envelopes must remain visible. In the final view let the canopy shadow echo the bedroom curtain. The web remains in the world beyond them, ready for the next scene.</p>
+</article><footer><nav><a href="#shots2">← Back</a><a href="#contents">Contents</a><a href="#handoff1">Next →</a></nav><span>48</span></footer></section>
+<section id="handoff1"><header>Strawberry Hollow <span>Act 1　 /　 Volume III</span></header><small>Concept briefs & review　 /　 47</small><h2>Before drawing the street</h2>
+
+<article><p><strong>Request 01 · Overhead and pocket map.</strong> Pair the survey with Atlas J (016). Draw the lake west, the creek along the south, the field hard beside the house and the path opening into woodland to the east. Give the roofs room to establish the neighbourhood. The printed prop keeps just enough for a child to point out her walk. Reject a plate if the pier changes shore or the woods disclose their interior. Keep the bridge at the creek crossing west of home.</p>
+<p><strong>017 B · The arrival pair.</strong> Draw the south front from the photograph mark, then remove people, vehicles and clutter except Chibi. Reuse the same lens and trim. The curtain has to read twice. Use Batch A revision B for yellow siding, a raised porch and sage door. Test porch clearance before locking camera marks. Let the surrounding houses share eaves and garden boundaries with slight shifts of colour. The family sees a considerable step up.</p>
+<p><strong>018 C · Park G framing.</strong> Start just south of the path at (63, −7, 1.1), aiming 55° north of east with a 70° horizontal field. Keep the field behind the child, flowering branch above and unbroken woodland beyond the net. See the ball in 08 and reveal the trunk on the turn. Clear sky immediately around the orange silhouette matters more than fitting every landmark in. Compare the same view at phone size. Check clear spring light, then a muted sky test for readability.</p>
+</article><footer><nav><a href="#shots3">← Back</a><a href="#contents">Contents</a><a href="#handoff2">Next →</a></nav><span>49</span></footer></section>
+<section id="handoff2"><header>Strawberry Hollow <span>Act 1　 /　 Volume III</span></header><small>Concept briefs & review　 /　 48</small><h2>Before drawing the rooms</h2>
+
+<article><p><strong>019 C · Follow the socks.</strong> Draw a roof-off axonometric from the south-west and a child-height reverse from the landing. Register both floors on the stair. The door reveals the foot of the stair and a tempting glimpse into the west room. Keep shoe rack, low hooks and the table at the margins. Draw the closed rooms as boundaries. Remove a wall only for the diagram.</p>
+<p><strong>021 C · Lunch into quiet.</strong> Draw across the table at seated height. Place the trifold at the centre of the table. Mum draws a house and a four o’clock clock beside it, then leaves it by the door. Allow room for Dad’s mock handshake, Mum’s backhand and Chibi folding the wrapper. Stage a separate hall view of the goodbye if a partition interrupts the sightline. For the empty-house reverse, show paper bags, coffee cups, strawberry milk, quiet fridge, remote and the dark television reflecting a child. Identify which props move between frames.</p>
+<p><strong>020 E · The square of sun.</strong> Reconcile 004 and 005 with the corner room. Honey floor, yellow bedding, mint hoodie and a mostly empty floor. Draw the open box before and after dressing, with the goggles in the paper until both choices are complete. Follow with the optional outside visitor. Check that the sill, curtain and branch stay in the same positions from both sides of the wall.</p>
+</article><footer><nav><a href="#handoff1">← Back</a><a href="#contents">Contents</a><a href="#handoff3">Next →</a></nav><span>50</span></footer></section>
+<section id="handoff3"><header>Strawberry Hollow <span>Act 1　 /　 Volume III</span></header><small>Concept briefs & review　 /　 49</small><h2>Before drawing the woodland</h2>
+
+<article><p><strong>022 · Canopy and log.</strong> One forward and one reverse plate at the crossing. Use a 2.4 m trail mouth, 1.8 m typical walking strip, 1.4 m minimum between ferns and 2 m stopping space on each side of the trunk. A short widening after the log allows a low view of the dew. Preserve the bend where the butterfly leaves the marked route. Keep two ways of reading the glimmer possible.</p>
+<p><strong>023 · Six contacts.</strong> Show the slip, back slide, grip, pivot, sole and tumble from the south. Bring a full-sized hand study to the ribbon fork. Keep the carving under the moss until contact. Draw the same fork from below with neither light nor butterfly. The change of scale should read in silhouette. The ribbon has no glow.</p>
+<p><strong>024 B · A place to sit.</strong> Check Chibi at 5 cm and Pip at 4 cm against the same clover, web and fallen twig. Stage the spider’s correction, wings poking out, the retreat, the girls following the same effort and the last smile. Use Study 008 for acting and 009 for Pip’s first wings. Pair the final frame with the bedroom floor. The beetle can leave without crossing a hand or a foot. Hold the gap between the girls.</p>
+</article><footer><nav><a href="#handoff2">← Back</a><a href="#contents">Contents</a><a href="#handoff4">Next →</a></nav><span>51</span></footer></section>
+<section id="handoff4"><header>Strawberry Hollow <span>Act 1　 /　 Volume III</span></header><small>Concept briefs & review　 /　 50</small><h2>Objects that cross the cut</h2>
+
+<article><p>Use the following <strong>trial dimensions</strong> for comparison, measured in the same world before and after the fall. Ground the comparisons in the same projected view before adding perspective.</p>
+<table>
+<thead>
+<tr>
+<th>Reference</th>
+<th>Physical size</th>
+<th>Relative to 5 cm Chibi</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>Pip standing</td>
+<td>4 cm</td>
+<td>0.8 ×</td>
+</tr>
+<tr>
+<td>Orange wings spread</td>
+<td>6 cm</td>
+<td>1.2 ×</td>
+</tr>
+<tr>
+<td>Clover underside</td>
+<td>11 cm above moss</td>
+<td>2.2 ×</td>
+</tr>
+<tr>
+<td>Overlapping leaf shelter</td>
+<td>24 cm across</td>
+<td>4.8 ×</td>
+</tr>
+<tr>
+<td>Web frame</td>
+<td>7 cm across</td>
+<td>1.4 ×</td>
+</tr>
+<tr>
+<td>Beetle</td>
+<td>0.9 cm long</td>
+<td>0.18 ×</td>
+</tr>
+<tr>
+<td>Twig</td>
+<td>0.4 cm high</td>
+<td>0.08 ×</td>
+</tr>
+<tr>
+<td>Root above its ground</td>
+<td>18 cm</td>
+<td>3.6 ×</td>
+</tr>
+<tr>
+<td>Log above trail</td>
+<td>55 cm</td>
+<td>11 ×</td>
+</tr>
+</tbody></table>
+<p>Seat spacing is centre to centre. Allow 3 cm either side of each centre as a first seated footprint. Two such envelopes leave 6 cm between them. Place the hiding leaf separate from the canopy. From the south, Pip’s wings must project beyond its edges. Check that her retreat leaves the beetle visible.</p>
+<p>A 5 cm child can stand beneath an 11 cm leaf. Check the sprout, raised hands and room for the leaf to dip. The striped trainers, goggles, dirt and map shrink with Chibi. Everything in the table remains in place.</p>
+</article><footer><nav><a href="#handoff3">← Back</a><a href="#contents">Contents</a><a href="#handoff5">Next →</a></nav><span>52</span></footer></section>
+<section id="handoff5"><header>Strawberry Hollow <span>Act 1　 /　 Volume III</span></header><small>Concept briefs & review　 /　 51</small><h2>A walk in both directions</h2>
+
+<article><p><strong>Fast pass.</strong> Sit facing away from the field. Walk in as soon as the photograph finishes, go straight up, then return to lunch. Dress without sitting idle. From the doorway to the forest is 86 m. The log is another 32.65 m along the trail. At the slip the distance walked from the door totals 251.43 m. The bank adds 6 m horizontally and drops 2 m. The first journey ends under a leaf.</p>
+<p><strong>Long pass.</strong> Detour to the television and pause at the sill. After the near-touch, walk the 67 m home. Check the outside flight and the straight stair in both directions. Come back to the same invitation. That detour adds 134 m outdoors, about 112 seconds at the planning pace, plus the visit indoors. Reverse from the log before the slip and confirm the field comes back into view. Once small, keep the route back visible in glimpses.</p>
+<p><strong>One coordinate seam.</strong> Add local centimetres divided by 100 to (217, 79, −2). The knot becomes (215.8, 79, −1.42). Chibi’s seat is (219.2, 79.55, −2). For a later Godot blockout, map east to X, height to Y and north to negative Z. Keep the survey independent of any choice to enlarge the miniature set.</p>
+</article><footer><nav><a href="#handoff4">← Back</a><a href="#contents">Contents</a><a href="#handoff6">Next →</a></nav><span>53</span></footer></section>
+<section id="handoff6"><header>Strawberry Hollow <span>Act 1　 /　 Volume III</span></header><small>Concept briefs & review　 /　 52</small><h2>What the next pass must settle</h2>
+
+<article><p><strong>Review together.</strong> Compare the cul-de-sac, offset entry, straight stair and east-window view. Use the plans for geometry where the cutaway differs. Check the temporary bed angle, central trifold, net orientation and the space around the girls. Keep the park unnamed.</p>
+<p><strong>Run the checks on a future blockout.</strong> Stand on each camera mark. Inspect door swings, stair headroom, the truck’s swept path, reach to the ribbon and the gap beneath the leaf with proportioned bodies. Check shadows through both windows and the distance at which a wing reads. These are drawing studies. No terrain, collision, lighting or animation has been tested in Godot.</p>
+<p><strong>Production order.</strong> Review the consolidated books and concepts. After owner approval assemble Volume IV and isolate the required assets. Prepare Volume V. Then complete the skills audit in issue #24 before implementation. Compare units, scale, templates, examples and verification rules with the approved sources. Correct stale guidance and record the revision. Repeat the affected checks whenever a decision changes. A suggested measurement on these sheets becomes a production rule only on approval.</p>
+</article><footer><nav><a href="#handoff5">← Back</a><a href="#contents">Contents</a><a href="#cover">Cover</a></nav><span>54</span></footer></section></main><script>
+const sheets=[...document.querySelectorAll('section')]
+addEventListener('keydown',e=>{
+ if(e.metaKey||e.ctrlKey||e.altKey||!['ArrowLeft','ArrowRight'].includes(e.key))return
+ const i=sheets.findLastIndex(s=>s.getBoundingClientRect().top<innerHeight/3)
+ const next=sheets[i+(e.key==='ArrowRight'?1:-1)]
+ if(next){e.preventDefault();location.hash=next.id}
+})
+</script></html>

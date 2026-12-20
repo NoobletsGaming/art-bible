@@ -1,7 +1,7 @@
 import fs from 'node:fs'
 import {fileURLToPath} from 'node:url'
 process.chdir(fileURLToPath(new URL('../',import.meta.url)))
-const studies={'Park G':'artwork/studies/006-park/G.png','Clover comparison':'artwork/studies/001-woodland-clover/2026-12-13/clover-ABC.png','The first letter':'artwork/studies/003-snail-post/first-letter.png','Woodland clover B':'artwork/studies/001-woodland-clover/2026-12-13/B.png','Brushing the bee':'artwork/studies/002-woodland-friends/care.png'}
+const studies={'Atlas J':'artwork/studies/016-overview/revision-j/render.png','Park G':'artwork/studies/006-park/G.png','Clover comparison':'artwork/studies/001-woodland-clover/2026-12-13/clover-ABC.png','The first letter':'artwork/studies/003-snail-post/first-letter.png','Woodland clover B':'artwork/studies/001-woodland-clover/2026-12-13/B.png','Brushing the bee':'artwork/studies/002-woodland-friends/care.png'}
 const path=name=>studies[name]??'artwork/originals/'+name+'.png',read=p=>fs.readFileSync(p,'utf8'),esc=s=>s.replaceAll('&','&amp;').replaceAll('<','&lt;').replaceAll('"','&quot;')
 const pages=fs.readdirSync('chapters').filter(s=>s.endsWith('.md')).sort((a,b)=>Number(b.startsWith('F'))-Number(a.startsWith('F')) || a.localeCompare(b)).map(file=>{
  const [head,intro,...rest]=read('chapters/'+file).trim().split(/\n\n+/), [title,meta]=head.split('\n'),[part,pic,note]=meta.split(' | '),test=rest.pop()

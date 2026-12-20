@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 520" font-family="Arial" fill="#285444"><rect width="900" height="520" fill="#fffaf0"/><g transform="translate(160 13)">
+
+<rect x="0" y="0" width="580" height="464" rx="0" fill="#f6e8d2" stroke="#23473e" stroke-width="2"/>
+<path d="M0 0H580V464H0Z" fill="none" stroke="#23473e" stroke-width="6"/>
+<path d="M85 464H175M418 464H510" fill="none" stroke="#479aaf" stroke-width="9"/>
+<path d="M580 313V383" fill="none" stroke="#479aaf" stroke-width="9"/>
+<rect x="76" y="3" width="246.5" height="61" rx="0" fill="#fff6dc" stroke="#23473e" stroke-width="2"/>
+<path d="M90.5 3v61" fill="none" stroke="#23473e" stroke-width="1"/>
+<path d="M105.0 3v61" fill="none" stroke="#23473e" stroke-width="1"/>
+<path d="M119.5 3v61" fill="none" stroke="#23473e" stroke-width="1"/>
+<path d="M134.0 3v61" fill="none" stroke="#23473e" stroke-width="1"/>
+<path d="M148.5 3v61" fill="none" stroke="#23473e" stroke-width="1"/>
+<path d="M163.0 3v61" fill="none" stroke="#23473e" stroke-width="1"/>
+<path d="M177.5 3v61" fill="none" stroke="#23473e" stroke-width="1"/>
+<path d="M192.0 3v61" fill="none" stroke="#23473e" stroke-width="1"/>
+<path d="M206.5 3v61" fill="none" stroke="#23473e" stroke-width="1"/>
+<path d="M221.0 3v61" fill="none" stroke="#23473e" stroke-width="1"/>
+<path d="M235.5 3v61" fill="none" stroke="#23473e" stroke-width="1"/>
+<path d="M250.0 3v61" fill="none" stroke="#23473e" stroke-width="1"/>
+<path d="M264.5 3v61" fill="none" stroke="#23473e" stroke-width="1"/>
+<path d="M279.0 3v61" fill="none" stroke="#23473e" stroke-width="1"/>
+<path d="M293.5 3v61" fill="none" stroke="#23473e" stroke-width="1"/>
+<path d="M308.0 3v61" fill="none" stroke="#23473e" stroke-width="1"/>
+<rect x="122" y="17" width="151" height="32" rx="6" fill="#fffaf0" stroke="none" stroke-width="2"/>
+<text x="197" y="39" font-family="Helvetica,Arial" font-size="16" font-weight="bold" text-anchor="middle" fill="#23473e">← Down west</text>
+<text x="359" y="38" font-family="Helvetica,Arial" font-size="14" font-weight="bold" text-anchor="middle" fill="#23473e">Top</text>
+<path d="M0 68H8M68 68H322M322 68V90M322 151V218H0M400 0V112M400 176V260H580" fill="none" stroke="#23473e" stroke-width="6"/>
+<path d="M222 218V248M222 310V328H306M306 464V260H318M371 260H400" fill="none" stroke="#23473e" stroke-width="6"/>
+<rect x="4" y="5" width="68" height="58" rx="6" fill="#e5be89" stroke="none" stroke-width="2"/>
+<text x="38" y="38" font-family="Helvetica,Arial" font-size="14" font-weight="bold" text-anchor="middle" fill="#23473e">Linen</text>
+<text x="151" y="144" font-family="Helvetica,Arial" font-size="17" font-weight="bold" text-anchor="middle" fill="#23473e">Bath</text>
+<rect x="5" y="282" width="116" height="99" rx="6" fill="#dae9d6" stroke="none" stroke-width="2"/>
+<rect x="11" y="289" width="26" height="40" rx="6" fill="#fffaf0" stroke="none" stroke-width="2"/>
+<rect x="11" y="335" width="26" height="40" rx="6" fill="#fffaf0" stroke="none" stroke-width="2"/>
+<rect x="6" y="239" width="31" height="30" rx="6" fill="#e5be89" stroke="none" stroke-width="2"/>
+<rect x="6" y="391" width="31" height="30" rx="6" fill="#e5be89" stroke="none" stroke-width="2"/>
+<rect x="265" y="336" width="37" height="122" rx="6" fill="#e5be89" stroke="none" stroke-width="2"/>
+<text x="151" y="417" font-family="Helvetica,Arial" font-size="17" font-weight="bold" text-anchor="middle" fill="#23473e">Mum and Dad</text>
+<rect x="532" y="12" width="41" height="76" rx="6" fill="#e5be89" stroke="none" stroke-width="2"/>
+<rect x="495" y="30" width="32" height="40" rx="6" fill="#dae9d6" stroke="#23473e" stroke-width="2"/>
+<rect x="556" y="24" width="6" height="52" rx="6" fill="#23473e" stroke="none" stroke-width="2"/>
+<rect x="532" y="171" width="41" height="76" rx="6" fill="#e5be89" stroke="none" stroke-width="2"/>
+<rect x="495" y="189" width="32" height="40" rx="6" fill="#dae9d6" stroke="#23473e" stroke-width="2"/>
+<rect x="556" y="183" width="6" height="52" rx="6" fill="#23473e" stroke="none" stroke-width="2"/>
+<text x="497" y="132" font-family="Helvetica,Arial" font-size="16" font-weight="bold" text-anchor="middle" fill="#23473e">Shared study</text>
+<path d="M446 0H537" fill="none" stroke="#479aaf" stroke-width="9"/>
+<g transform="rotate(10 377 265)"><rect x="377" y="265" width="110" height="56" rx="6" fill="#f8d371" stroke="none" stroke-width="2"/>
+<rect x="380" y="269" width="23" height="48" rx="6" fill="#fffaf0" stroke="none" stroke-width="2"/>
+<text x="444" y="301" font-family="Helvetica,Arial" font-size="14" font-weight="bold" text-anchor="middle" fill="#23473e">Bed</text>
+</g><rect x="311" y="349" width="27" height="76" rx="6" fill="#e5be89" stroke="none" stroke-width="2"/>
+<text x="361" y="400" font-family="Helvetica,Arial" font-size="14" font-weight="bold" text-anchor="middle" fill="#23473e">Box</text>
+<text x="425" y="363" font-family="Helvetica,Arial" font-size="18" font-weight="bold" text-anchor="middle" fill="#23473e">Chibi</text>
+<path d="M318 260L331 311" fill="none" stroke="#a5754c" stroke-width="3"/>
+<circle cx="534" cy="348" r="7" fill="#b4415a"/>
+<path d="M534 348L630 353M618 344L630 353L616 361" fill="none" stroke="#b4415a" stroke-width="4"/>
+<text x="464" y="494" font-family="Helvetica,Arial" font-size="17" font-weight="bold" text-anchor="middle" fill="#23473e">Front curtain</text>
+<g stroke="#23473e" fill="none"><path d="M222 248V310" stroke-width="4"/><path d="M76 68H322" stroke="#a5754c" stroke-width="4" stroke-dasharray="5 3"/></g></g><g font-family="Arial" font-size="14" fill="#23473e"><text x="16" y="48">Dashed edge</text><text x="16" y="67">Stair guard</text><text x="16" y="271">Solid door</text><text x="16" y="290">Parents’ room</text><path d="M107 282L382 282" stroke="#23473e" stroke-width="1" fill="none"/></g></svg>

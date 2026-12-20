@@ -56,3 +56,5 @@ Chibi brought her favourite swimming goggles into the woods because every proper
 **Continuity note.** The sheet shows a sage strap in C. Carry the everyday lavender strap through the transformation in the next render so the goggles stay recognisable.
 
 **Acting check.** With the mouthpiece in place, can we still see her go from uncertainty to delight through her eyes and brows alone?
+
+[Study 09 · Approved turnarounds and proportion guide](turnaround/README.md)

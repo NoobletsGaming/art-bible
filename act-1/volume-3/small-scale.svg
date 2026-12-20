@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 520" role="img" aria-label="Chibi 5 cm and Pip 4 cm at equal scale">
+<rect width="900" height="520" fill="#fffaf0"/>
+<g font-family="Arial,sans-serif" fill="#285444">
+<text x="28" y="40" font-size="25" font-weight="bold">04  |  Chibi and Pip at scale</text>
+<text x="28" y="70" font-size="17">Standing heights · common ground plane · 1 cm = 55 diagram units</text>
+<rect x="28" y="94" width="844" height="365" rx="8" fill="#e2eadb"/>
+<g stroke="#819b88" stroke-width="1" stroke-dasharray="5 5">
+<path d="M95 420H816 M95 365H816 M95 310H816 M95 255H816 M95 200H816 M95 145H816"/>
+</g>
+<g font-size="15"><text x="50" y="425">0</text><text x="50" y="370">1</text><text x="50" y="315">2</text><text x="50" y="260">3</text><text x="50" y="205">4</text><text x="50" y="150">5 cm</text></g>
+<g fill="#a44440" stroke="#a44440"><circle cx="310" cy="181" r="36"/><rect x="279" y="220" width="62" height="143" rx="12"/><path d="M292 359V419 M328 359V419" stroke-width="15" stroke-linecap="round"/></g>
+<g fill="#285444" stroke="#285444"><circle cx="594" cy="235" r="35"/><rect x="564" y="273" width="60" height="100" rx="10"/><path d="M579 370V419 M609 370V419" stroke-width="12" stroke-linecap="round"/></g>
+
+<g font-size="19" font-weight="bold"><text x="310" y="445" text-anchor="middle" fill="#a44440">Chibi · 5 cm</text><text x="594" y="445" text-anchor="middle">Pip · 4 cm</text></g>
+<text x="28" y="492" font-size="17">Pip is 0.8 × Chibi’s height. Compare seated poses at the same scale.</text>
+</g></svg>

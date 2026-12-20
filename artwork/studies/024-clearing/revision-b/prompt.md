@@ -1,0 +1,7 @@
+# Study 024B · Draft
+
+[Issue 31](https://github.com/NoobletsGaming/art-bible/issues/31) · References include 024 A.
+
+![Study](render.png)
+
+Edit this exact widescreen 16:9 cinematic frame of two tiny friends under clover. Preserve Chibi on left with one wet tear, Pip on right with green wings, shared smile, seated silhouettes, their spacing, tiny upright blue beetle by twig, spider with dew web and dipper. Replace the ENTIRE background gap with a densely enclosed lush forest floor from a camera 3 centimetres above moss. Chibi is only 5 cm tall. Remove every trace of houses, village, sky, water, bridges and horizon. Deep woodland from edge to edge. Three-dimensional layered ground: behind the friends, a low mossy root curls up to a higher bank on left, naturally staggered bark shelves and overlapping broad clover leaves stepping up toward right, one slender fallen twig spanning a small gap high behind, tiny mushrooms, fern fiddleheads, tall blades, damp fallen leaves and gigantic softly receding tree trunk bases in deep jade shade. Suggest future places to climb and balance, all naturally occurring, no manufactured platforms, no obvious stairs. Keep a quiet pool of warm dappled sunlight on the open soft moss between the friends, shaded green background with softer contrast so faces remain the emotional focus. Soft rounded tactile sculpted 3D storybook finish. No text, no new figures or UI.

@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 520" role="img" aria-label="Slope profile in world metres">
+<rect width="900" height="520" fill="#fffaf0"/>
+<text x="28" y="32" font-family="sans-serif" font-size="22" text-anchor="start" fill="#285444">Slipping bank · eastward profile</text>
+<text x="28" y="60" font-family="sans-serif" font-size="17" text-anchor="start" fill="#263e35">World height h (m) · horizontal distance s (m)</text>
+<line x1="94" y1="140" x2="784" y2="140" stroke="#d8e2d6" stroke-width="1"/>
+<text x="79" y="145" font-family="sans-serif" font-size="16" text-anchor="end" fill="#263e35">0</text>
+<line x1="94" y1="205.0" x2="784" y2="205.0" stroke="#d8e2d6" stroke-width="1"/>
+<text x="79" y="210.0" font-family="sans-serif" font-size="16" text-anchor="end" fill="#263e35">-0.5</text>
+<line x1="94" y1="270" x2="784" y2="270" stroke="#d8e2d6" stroke-width="1"/>
+<text x="79" y="275" font-family="sans-serif" font-size="16" text-anchor="end" fill="#263e35">-1</text>
+<line x1="94" y1="335.0" x2="784" y2="335.0" stroke="#d8e2d6" stroke-width="1"/>
+<text x="79" y="340.0" font-family="sans-serif" font-size="16" text-anchor="end" fill="#263e35">-1.5</text>
+<line x1="94" y1="400" x2="784" y2="400" stroke="#d8e2d6" stroke-width="1"/>
+<text x="79" y="405" font-family="sans-serif" font-size="16" text-anchor="end" fill="#263e35">-2</text>
+<polyline points="94.00,140.00 209.00,183.33 324.00,226.67 439.00,270.00 554.00,313.33 669.00,356.67 784.00,400.00" fill="none" stroke="#285444" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>
+<line x1="94" y1="408" x2="94" y2="418" stroke="#285444" stroke-width="2"/>
+<text x="94" y="439" font-family="sans-serif" font-size="16" text-anchor="middle" fill="#263e35">0</text>
+<line x1="209" y1="408" x2="209" y2="418" stroke="#285444" stroke-width="2"/>
+<text x="209" y="439" font-family="sans-serif" font-size="16" text-anchor="middle" fill="#263e35">1</text>
+<line x1="324" y1="408" x2="324" y2="418" stroke="#285444" stroke-width="2"/>
+<text x="324" y="439" font-family="sans-serif" font-size="16" text-anchor="middle" fill="#263e35">2</text>
+<line x1="439" y1="408" x2="439" y2="418" stroke="#285444" stroke-width="2"/>
+<text x="439" y="439" font-family="sans-serif" font-size="16" text-anchor="middle" fill="#263e35">3</text>
+<line x1="554" y1="408" x2="554" y2="418" stroke="#285444" stroke-width="2"/>
+<text x="554" y="439" font-family="sans-serif" font-size="16" text-anchor="middle" fill="#263e35">4</text>
+<line x1="669" y1="408" x2="669" y2="418" stroke="#285444" stroke-width="2"/>
+<text x="669" y="439" font-family="sans-serif" font-size="16" text-anchor="middle" fill="#263e35">5</text>
+<line x1="784" y1="408" x2="784" y2="418" stroke="#285444" stroke-width="2"/>
+<text x="784" y="439" font-family="sans-serif" font-size="16" text-anchor="middle" fill="#263e35">6</text>
+<line x1="94" y1="414" x2="784" y2="414" stroke="#285444" stroke-width="2"/>
+<circle cx="94" cy="140.0" r="6" fill="#a44440"/>
+<line x1="646.0" y1="348.0" x2="646.0" y2="324.6" stroke="#a44440" stroke-width="3"/>
+<circle cx="646.0" cy="324.6" r="6" fill="#a44440"/>
+<circle cx="715.0" cy="374.0" r="6" fill="#a44440"/>
+<circle cx="784" cy="400.0" r="6" fill="#a44440"/>
+<circle cx="94" cy="96" r="5" fill="#a44440"/>
+<text x="106" y="102" font-family="sans-serif" font-size="17" text-anchor="start" fill="#a44440">Slip · s 0</text>
+<circle cx="280" cy="96" r="5" fill="#a44440"/>
+<text x="292" y="102" font-family="sans-serif" font-size="17" text-anchor="start" fill="#a44440">Grip · s 4.8</text>
+<circle cx="480" cy="96" r="5" fill="#a44440"/>
+<text x="492" y="102" font-family="sans-serif" font-size="17" text-anchor="start" fill="#a44440">Sigil · s 5.4</text>
+<circle cx="690" cy="96" r="5" fill="#a44440"/>
+<text x="702" y="102" font-family="sans-serif" font-size="17" text-anchor="start" fill="#a44440">Land · s 6</text>
+<text x="450" y="480" font-family="sans-serif" font-size="19" text-anchor="middle" fill="#285444">Run 6 m · fall 2 m · grade 1 in 3</text>
+</svg>

@@ -16,13 +16,13 @@
 
 ![The compact seated study of Chibi among the moving boxes](../004-unpacked-bedroom/compact.png)
 
-Chibi has moved to a new city. Most of the boxes are still packed. There is nobody to spend the day with, so she puts on her shoes, her scarf and her favourite swimming goggles. Every proper explorer needs goggles.
+From her new bedroom Chibi spots a pink tree beyond the empty goal. Beside the box she packed herself, she draws her knees up. When she leans forward to pull on a trainer, her toe catches the light. She adds the goggles herself once both trainers and scarf are on.
 
 In the woods she finds herself small enough to stand under a clover leaf. She might want to go home. She might also want to stay beside the first person who has stopped to keep her company.
 
 **The first fairy makes time for her.** Give that moment room. Chibi can sit there as long as she needs to. Helping the forest comes later, if she wants to.
 
-> The cause of the change and the ending remain open. Chibi already matters before she helps.
+> The sigil lights underfoot. Why it responds remains open. Chibi already matters before she helps.
 
 ## 01 · Body | Small enough for wonder
 

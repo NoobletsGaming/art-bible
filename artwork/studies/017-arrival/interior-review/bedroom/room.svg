@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="900" viewBox="0 0 1200 900">
+<rect width="1200" height="900" fill="#fffbf1"/>
+<style>text{font:18px Helvetica,Arial;fill:#25473e}.b{font-weight:bold}.small{font-size:15px}.wall{fill:none;stroke:#304f46;stroke-width:9}.win{stroke:#539aaa;stroke-width:12}</style>
+<text x="55" y="48" class="b">STUDY 017   /   BEDROOM PROPOSAL   •   NORTH ↑</text>
+<text x="54" y="99" style="font:bold 36px Helvetica">From the box to the light</text>
+<text x="1145" y="96" text-anchor="end">4.72 × 3.52 m   ·   Field to the east →</text>
+<g transform="translate(102 163)">
+<rect width="708" height="528" fill="#f5dfc3"/>
+<path d="M708 138 L265 221 L265 417 L708 320Z" fill="#fff6be"/>
+<path class="wall" d="M0 0V528H708V0H168M31 0H0"/>
+<path class="win" d="M708 138V318 M290 528H527"/>
+<path d="M31 0L64 131" stroke="#a5754c" stroke-width="7"/>
+<path d="M168 0Q168 110 64 131" fill="none" stroke="#9f8466" stroke-dasharray="5 6"/>
+<text x="98" y="-10" text-anchor="middle" class="small">Hall</text>
+<rect x="184" y="12" width="285" height="145" rx="10" fill="#f8ce63" stroke="#aa7956" stroke-width="4"/>
+<rect x="194" y="22" width="60" height="125" rx="13" fill="#fff9ed"/>
+<text x="285" y="79" class="b">Butter quilt</text><text x="285" y="106" class="small">Head to the west</text>
+<g fill="#d9ad7d" stroke="#a67e59" stroke-width="2"><rect x="596" y="14" width="92" height="86"/><rect x="594" y="431" width="88" height="79"/></g>
+<path d="M641 14V100M638 431V510" stroke="#ecd1a6" stroke-width="14"/>
+<path d="M112 -5 V132 Q112 191 202 191 L588 228" stroke="#548272" fill="none" stroke-width="3" stroke-dasharray="8 7"/>
+<circle cx="588" cy="228" r="11" fill="#548272"/>
+<path d="M588 228L743 251M729 240L743 251L727 257" stroke="#487467" stroke-width="4" fill="none"/>
+<text x="481" y="193" class="small">Standing view</text>
+<rect x="14" y="229" width="76" height="195" rx="3" fill="#ddae81" stroke="#926444" stroke-width="3"/>
+<text x="52" y="320" style="font-size:14px" text-anchor="middle" class="b">Adventure</text><text x="52" y="344" text-anchor="middle">box</text>
+<circle cx="190" cy="305" r="37" fill="#a6cbb6"/><text x="190" y="312" text-anchor="middle" class="b">004</text>
+<path d="M222 326L240 335" stroke="#b35048" stroke-width="4"/>
+<circle cx="273" cy="349" r="36" fill="#e8a492"/><text x="273" y="356" text-anchor="middle" class="b">005</text>
+<text x="440" y="310" class="b">Open floor</text><text x="440" y="335">Leaf shadows</text>
+<path d="M158 494L108 408M158 494L558 366" stroke="#987552" stroke-width="2" stroke-dasharray="4 5" fill="none"/>
+<circle cx="158" cy="494" r="9" fill="#987552"/>
+<text x="180" y="501" class="small">Low camera</text>
+<text x="412" y="563" text-anchor="middle">South window above the porch</text>
+</g>
+<g transform="translate(863 184)">
+<text class="b">The doorway</text><text y="32">Only Chibi’s door is ajar.</text><text y="58">Keep the walk to the east</text><text y="84">window clear.</text>
+<text y="150" class="b">004   /   Looking out</text><text y="182">She sits beside the box,</text><text y="208">knees up. The empty floor</text><text y="234">fills the space to her right.</text>
+<text y="302" class="b">005   /   The second shoe</text><text y="334">She shifts into the light.</text><text y="360">The box stays put and the</text><text y="386">bed stays behind her.</text>
+<text y="452" class="b">The east window</text><text y="484">The net, pink tree and</text><text y="510">woodland stay in view.</text>
+</g>
+<path d="M55 777H1145" stroke="#b2c3ac"/>
+<text x="55" y="821" class="b">One room, two views</text>
+<text x="55" y="853">The low camera faces the bed and field. The street-facing curtain stays behind the camera.</text>
+</svg>

@@ -39,3 +39,33 @@ Run `node tools/build.mjs` to rebuild index.html. Edit the cover, contents and c
 On macOS with Chrome and Node 24 or newer, run `npm ci --ignore-scripts` then `npm run books`. Review all three PDFs and commit the source and offline HTML. The PDFs stay outside Git. The Story Bible opens its first narrative chapter with [Chibi’s compact seated reference](artwork/studies/004-unpacked-bedroom/compact.png).
 
 Push a new version tag such as `v0.2.1` on the reviewed commit. The **Publish the books** workflow rebuilds and checks the edition, then attaches all three PDFs to a [GitHub Release](https://github.com/NoobletsGaming/art-bible/releases). Use that release’s source archive for the matching offline handbooks. The download shortcuts in this README point to the latest edition.
+
+## Act 1 · Change can be scary...
+
+[Volume I, narrative direction](act-1.html) pairs the wordless opening with performance notes and the eventual homecoming reveal. [Editable chapters and decision record](act-1/volume-1/README.md) distinguish the chosen story from possible staging.
+
+For the separate review edition, use the Node and Chrome setup above and run `npm run volume-one`. Keep Act-1.pdf beside act-1.html for its download link. The PDF stays outside Git. This review edition is separate from the three published books.
+
+## Act 1 · Scene direction
+
+[Volume II, the fifteen wordless scenes](act-1-volume-ii.html) is the local direction manuscript. [Review the route and editable chapters](act-1/volume-2/README.md). Run `npm run volume-two` with the Node and Chrome setup above to check and print this volume independently. Keep Act-1-Volume-II.pdf beside the HTML to use its download link. The PDF stays outside Git and the published editions are unchanged.
+
+## Act 1 · From car to clearing
+
+[Volume III](act-1-volume-iii.html) maps the route, rooms, sightlines and change of scale. [Open the editable plans and review sequence](act-1/volume-3/README.md). Build this review edition independently with `npm run volume-three`. Place Act-1-Volume-III.pdf alongside the HTML for the download link. The generated PDF stays outside Git.
+
+## Act 1 · Asset catalogue
+
+[Volume IV](act-1-volume-iv.html) lists shared assets and scene requirements. Edit the TSV files and scene notes in [the catalogue](act-1/volume-4/), then run `npm run volume-four` with Node and Chrome. The build regenerates the offline reader, scene manifests and Act-1-Volume-IV.pdf. The PDF stays outside Git.
+
+Art paths are checked against this checkout. Source and game paths are checked against sibling `source-art` and `strawberry-hollow` checkouts when present. Set `SOURCE_ART_ROOT` and `GAME_ROOT` to override those locations, for example
+
+```sh
+SOURCE_ART_ROOT=/path/to/source-art GAME_ROOT=/path/to/strawberry-hollow npm run volume-four
+```
+
+The builder reports any skipped external file validation. A configured root must exist.
+
+[Volume V](act-1-volume-v.html) prepares production handoffs. Open the [local brief builder](act-1-volume-v.html#dispatch) or read the [Markdown handbook](act-1/volume-5/README.md). Run `npm run volume-five` after Volume IV. The generated A4 PDF stays local. Owner review and the skills audit precede production.
+
+[Act I skills audit](act-1/skills-audit/README.md) records cross-repository guidance, scale rehearsals, scratch verification and the separate readiness gate after Volume V.

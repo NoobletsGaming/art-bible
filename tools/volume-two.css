@@ -1,0 +1,75 @@
+*{box-sizing:border-box}
+:root{--green:#284a3b;--berry:#a44440;--paper:#fffaf0;--rule:#d7d1ba}
+body{margin:0;background:#e6e8df;color:#293c34;font:20px/1.55 Georgia,serif}
+main{max-width:880px;margin:auto}
+section{--accent:var(--berry);display:flex;flex-direction:column;min-height:90vh;margin:18px auto;padding:46px 8%;background:var(--paper);border-radius:8px}
+.phase2{--accent:#885419}.phase3{--accent:#316160}
+small,header,footer,nav,.listing b,.listing i{font:600 13px/1.4 system-ui,sans-serif;letter-spacing:.06em}
+header,footer{display:flex;align-items:center;justify-content:space-between;gap:5px;color:#4b6656}
+header{padding-bottom:16px;border-bottom:1px solid var(--rule)}
+small{display:block;color:var(--accent);margin-top:42px;text-transform:uppercase;letter-spacing:.12em}
+footer{border-top:1px solid var(--rule);padding-top:14px;margin-top:auto}
+nav{display:flex;flex-wrap:wrap;gap:12px 24px}
+a{color:inherit;text-decoration:none}
+a:hover,a:focus{text-decoration:underline;text-underline-offset:4px}
+.tabs{color:#586653;margin-bottom:12px}.tabs b,article strong{color:var(--accent)}
+.tabs b{border-bottom:2px solid;padding-bottom:3px}
+h1,h2{font:normal 54px/1.03 Baskerville,Georgia,serif;letter-spacing:-.038em;color:var(--green);margin:12px 0 26px}
+article{padding:8px 0 24px}
+article p{margin:0 0 .94em}article strong{font-weight:bold}
+blockquote{font-style:italic;margin:10px 0}
+.cover{padding:0;overflow:hidden;background:#213f34;color:var(--paper)}
+.cover img{width:100%;display:block}
+.covertext{padding:6% 9% 9%}
+.cover small{color:#f9ce99;margin:0}
+h1{color:var(--paper);font-size:clamp(56px,10vw,108px);margin:32px 0}
+.cover p{font-style:italic;font-size:25px}
+.cover a{border:1px solid #d7d1ba;padding:12px 16px;border-radius:30px}
+.listing{padding-bottom:20px}
+.listing a{display:grid;grid-template-columns:36px 1fr auto;align-items:baseline;border-bottom:1px solid var(--rule);padding:5px 0;gap:6px}
+.listing b{color:var(--berry)}.listing i{color:#506257}
+@media screen and (max-width:640px){
+ body{font-size:17px}
+ section{padding:22px 6%;margin:6px 0;min-height:auto}
+ header,footer,small,nav{font-size:11px;letter-spacing:.01em}
+ nav{gap:12px}h2{font-size:39px}small{margin-top:24px}
+ .covertext{padding:42px 6%}.cover p{font-size:20px}.cover a{padding:9px}
+ .listing a{grid-template-columns:24px 1fr auto}
+}
+@page{size:A4;margin:0}
+@media print{
+ body{font-size:14pt;line-height:1.48;background:white}
+ main{max-width:none}
+ section{margin:0;width:210mm;height:297mm;min-height:0;padding:14mm 19mm;break-after:page;border-radius:0}
+ section:last-child{break-after:auto}
+ nav{display:none}
+ .cover{padding:0}
+ .cover img{height:127mm;object-fit:cover}
+ .covertext{padding:20mm}
+ .cover h1{font-size:78pt}
+ h2{font-size:37pt;margin:14px 0 24px}
+ small{margin-top:36px}
+ article{padding:6px 0 14px}
+ .listing a{padding:4px 0}
+ footer{justify-content:flex-end}
+}
+aside{border-left:3px solid var(--accent);padding:16px 20px;background:#f4efdf;font:italic 18px/1.45 Georgia,serif;margin:0 0 24px}
+aside b{display:block;font:700 12px/1.3 system-ui,sans-serif;letter-spacing:.12em;color:var(--accent);text-transform:uppercase;margin-bottom:6px}
+@media print{aside{font-size:12pt;padding:12px 18px;margin:0 0 14px}article{padding-bottom:0}}
+
+.scene-art{margin:0 0 16px}
+.scene-art img{display:block;width:100%;max-height:340px;object-fit:contain;border-radius:6px;background:#f4efdf}
+.scene-art figcaption{font:500 12px/1.35 system-ui,sans-serif;color:#4b6656;margin-top:6px}
+.scene-art a:focus-visible{outline:3px solid var(--accent);outline-offset:3px}
+@media screen and (max-width:640px){.scene-art img{max-height:250px}}
+@media print{
+ .with-art{font-size:11.5pt;line-height:1.36}
+ .with-art small{margin-top:12px;font-size:9pt}
+ .with-art h2{font-size:30pt;margin:8px 0 10px}
+ .scene-art{margin:0 0 8px;break-inside:avoid}
+ .scene-art img{width:auto;max-width:100%;height:74mm;max-height:74mm;object-fit:contain;margin:auto;background:transparent}
+ .scene-art figcaption{font-size:8pt;margin-top:3px}
+ .with-art article{padding:3px 0 8px}
+ .with-art article p{margin:0 0 .55em}
+ .with-art aside{font-size:10pt;padding:8px 12px;margin:0 0 8px}
+}

@@ -1,0 +1,28 @@
+# world.cottage · Family house shell
+
+[Batch A · 01 · #33](https://github.com/NoobletsGaming/art-bible/issues/33) · Environment · Scenes 01–07 and 09
+
+[Isolated reference](render.png) · [Study 017 B](../../studies/017-arrival/revision-b/render.png) · [Elevations](../../../act-1/volume-3/house-elevations.svg) · [Ground floor](../../../act-1/volume-3/house-ground.svg) · [Upper floor](../../../act-1/volume-3/house-upper.svg)
+
+The approved direction comes from 017 B. This 1536 × 1024 south-east view was approved by the owner at the first Batch A review. The reference pair exists. The production shell is missing. The game’s intro home is a procedural placeholder and ValleyAcornCottage has a different silhouette. Preserve both existing sources.
+
+## Model to the plan
+
+Use the [Volume III survey](../../../act-1/volume-3/house.md) for measurements. The perspective illustration places the door and window stack slightly too far towards the centre and exaggerates the roof pitch. Preserve the illustration’s character while setting out the openings from the survey. Rear and west finishes remain unreviewed.
+
+- Place the origin at the south façade midpoint at threshold height. The footprint spans 10 m east–west and 8 m northwards. Use a 3 m upper floor, 6 m south eaves and a 7.5 m east–west ridge. The dormer and two chimney caps are architectural details.
+- Centre the south entrance and upstairs front window 3 m east of the origin. The entrance rises to 2.2 m. The upper window spans x 2.3–3.7 m. Centre the east casement 2 m north of the front wall, spanning y 1.4–2.6 m. Both upper sills are at 3.7 m, with heads at 5.2 m.
+- Use matte warm ivory plaster, pale sandstone courses, honey oak reveals and porch braces, blue-grey clay tiles with soft highlights and dark metal rainwater goods. Preserve broad colour shapes at child height. Keep the small round dormer and two porch lights legible at photograph distance.
+- Include the fixed porch, shallow steps, fixed surrounds and south window in the shell. Reserve separate fittings for `home.frontdoor`, `home.eastwindow`, `home.curtains` and `home.stairs`. The illustrated assembled fittings establish fit and colour. Keep movable leaves, cloth and latch out of the static mesh. Put hinges on jambs. Leave clearance for the east sill visitor.
+- Plan modular floors and removable roof for camera access. Use metres, Y up and north towards negative Z in Godot. Keep the source editable, with separate material slots, simple collision and clear openings. Check the exported GLB against the plan before placement. Do not bake light, reflections, plants, the studio floor or moving boxes into the shell.
+
+## Acceptance
+
+Compare the [family photograph](../../../act-1/volume-3/site-photo.svg) and solitary return with the same lens at (0, −7, 1.1) in survey coordinates. Keep feet, eaves and front curtain visible. From the bedroom eye at (4.2, 2, 4.25), confirm the west-facing goal remains left of the flowering tree. Recheck from the field looking home. These checks require a later blockout.
+
+## Generation record
+
+Built-in image generation with 017 B as the single image reference. The source illustration is unchanged. Exact prompt follows.
+
+Isolate the central two-storey BLUE ROOF cottage from Study 017 B as a single exquisite Strawberry Hollow 3D storybook game environment modelling reference. Preserve the specific house exactly in character, proportions, colour, craft and soft springtime sculpted material response. Remove its surroundings completely. A single hero building only, on an absolutely plain warm near-white studio sweep. Soft small grounding shadow under the house. No terrain slab or plinth. No typography, layout, diagrams, inset views, words or watermarks. Landscape format. Show the whole building including both chimney caps, roof edges and bottom stone step, filling about 85% of the image, generously padded. Near-orthographic three-quarter view from the front and slightly to viewer's RIGHT, showing the broad south front and narrower visible east side on the right. Elevate the camera just enough to see the roof tiles and step treads, keep verticals vertical.
+Use this specific geometry. Compact 10 m wide by 8 m deep footprint, two full floors, cream limewashed plaster with subtle stucco relief over short pale sandstone footings, 6 m eaves, low-pitched 7.5 m ridge running parallel to the front wall with gable end facing RIGHT. Preserve the wavy indigo blue-grey glazed tiles, two warm plaster chimneys with terracotta caps, tiny central arched dormer with round four-pane oak porthole, honey oak fascia, dark slim corner gutters and downpipes. Front wall openings exactly as reference: broad glazed oak lounge window at lower left, one window above it. To the right the sage green arched glazed panelled front door with brass hardware sits four fifths of the way across the front. Keep both little black lanterns, projecting small gabled blue-tile oak porch with brace details and two stout posts on low stone bases, two shallow cut-stone steps. Directly above this porch a warm wood double casement opened outwards with a single airy ivory curtain drifting gently out. On the east gable wall show the second upper bedroom casement near the FRONT corner, and a small ground floor window further back as in the source. Show glass, frames and softly shaded interiors without props. No additional wings, no garage. Keep the materials richly tactile and sunlit, with subtle edge bevels. Remove ALL garden plants, climbing vines, flowers, pots, furniture, trees, neighbours, road, fences, gate, path, mats, car, boxes, people and sky. Only the clean assembled cottage, unobstructed to its foundation.

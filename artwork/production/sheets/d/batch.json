@@ -1,0 +1,109 @@
+{
+  "issue": 36,
+  "catalogue": "home",
+  "sheets": [
+    {
+      "file": "D1.png",
+      "prompt": "An isolated modelling reference sheet in the tactile, gently rounded, high-end stylised miniature 3D storybook style of this Strawberry Hollow family. Nostalgic 1980s West Virginia influence, warm daylight, restrained material textures, uniform warm ivory seamless studio background, tight soft contact shadows, no borders, captions, branding, people, room or furniture. All objects complete with generous blank margins and clean gutters for cutting into separate reference images. Landscape 3:2 strict grid. TOP HALF full width: the matching takeaway lunch set from picture, empty closed folded kraft paper lunch box on left, in middle its open variant with four strawberries, on right a thick square sandwich on partly unfolded brown wax paper and cream folded paper napkin. BOTTOM LEFT quadrant only: one enlarged little pink gable top strawberry milk carton with a simple red strawberry illustration with green leaves on front and one bent pink drinking straw inserted. BOTTOM RIGHT only two matching takeaway coffee cups in white paper with ribbed tan sleeves and fitted ivory lids, standing separate. Leave horizontal centreline completely blank. No additional drinks or props.",
+      "refs": [
+        "artwork/studies/021-lunch/revision-c/render.png"
+      ],
+      "assets": {
+        "home.takeaway": [
+          [
+            0,
+            0,
+            1536,
+            433
+          ],
+          "Separate the parcel, flapped kraft tray, strawberries, sandwich, wrapper and napkin. Try a 140 mm tray. Pivot the paper corner under Chibi’s fingertip. Leave space for Mum’s pen."
+        ],
+        "home.milk": [
+          [
+            94,
+            486,
+            670,
+            1024
+          ],
+          "Pink gable carton, strawberry print and flexible straw. Start at 55 mm wide. Keep the front visible between the palms. Animate a slight squeeze and bend the straw to the lip contact."
+        ],
+        "home.coffeecups": [
+          [
+            743,
+            524,
+            1459,
+            1024
+          ],
+          "Instance one cup twice. Try a 90 mm lid. Keep lid, ribbed sleeve and paper body distinct. Anchor the grip midway down the sleeve."
+        ]
+      }
+    },
+    {
+      "file": "D2.png",
+      "prompt": "An isolated modelling reference sheet in the tactile, gently rounded, high-end stylised miniature 3D storybook style of this Strawberry Hollow family. Nostalgic 1980s West Virginia influence, warm daylight, restrained material textures, uniform warm ivory seamless studio background, tight soft contact shadows, no borders, captions, branding, people, room or furniture. All objects complete with generous blank margins and clean gutters for cutting into separate reference images. Landscape 3:2 overhead flat lay. TOP HALF ONLY: left an unfolded A4 landscape neighbourhood brochure with TWO faint vertical creases making three equal panels, across them a charming wordless pastel printed map of a lake and yellow houses on left, green football field with pink flowering tree and woodland in centre, golf and tennis on right. In lower centre white margin tiny black pen drawing of a house and an analog clock showing four o'clock, long hand straight up, short hand down right. Beside it the reverse side laid flat with three equal panels of subtle pastel local scenery illustrations. Far right folded tall narrow trifold with strawberry emblem and ONE separate slim dark pen. BOTTOM LEFT quadrant only two small brass and silver house keys and a black-headed car key attached to one simple split ring. BOTTOM RIGHT quadrant only Mum's slim caramel brown leather binder with stitched edge like outfit H and beside it a separate compact charcoal mobile phone with blank dark display and a discreet physical keypad. No words, no hands. Keep horizontal centre line entirely clear.",
+      "refs": [
+        "artwork/studies/021-lunch/revision-c/render.png",
+        "artwork/studies/010-mum/smart-casual/render.png"
+      ],
+      "assets": {
+        "home.brochure": [
+          [
+            0,
+            0,
+            1421,
+            475
+          ],
+          "Use the sheet for palette and paper. Follow act-1/volume-3/site-brochure.svg for geometry. Crease at 99 and 198 mm. Register the folded strawberry cover on an outer reverse panel, replacing one scenic vignette. Keep the central margin blank until Mum draws a simple house and clock, minute hand at 12, hour at 4. Simplify the illustrated house to a quick doodle. Preserve the marks through every fold and scale change."
+        ],
+        "home.pen": [
+          [
+            1421,
+            0,
+            1536,
+            475
+          ],
+          "Dark retractable pen with silver clip. Try 140 mm. Separate the nib contact from the hand grip. Rest beside the centre brochure until Mum reaches for it.",
+          "home.brochure"
+        ],
+        "home.handkeys": [
+          [
+            13,
+            597,
+            445,
+            1024
+          ],
+          "One split ring with separate brass, silver and dark-headed keys. Try a 30 mm ring. Pivot each key through its eye for the brief departing jingle."
+        ],
+        "home.handbinder": [
+          [
+            947,
+            530,
+            1536,
+            1024
+          ],
+          "Slim caramel stitched folio and separate charcoal keypad mobile. Try a 230 mm folio and 110 mm handset. Keypad silhouette proposed for the nostalgic setting. Keep the display dark. Match outfit H and keep both objects in the non-writing hand or set them aside at lunch."
+        ]
+      }
+    },
+    {
+      "file": "D3.png",
+      "prompt": "Portrait 3:4 canvas, cinematic diptych of two stacked equal landscape 3:2 game frames, edge to edge without gutters, no text or frame. Use the exact family from reference 1 in the same warm stylised storybook 3D style, and the exact yellow house from reference 2. BOTH FRAMES LOCKED IDENTICAL CAMERA AND GEOMETRY. Child height wide angle looking up slightly from garden drive at full two-storey butter yellow house with charcoal roof, white porch posts, swing on left, sage front door right beneath the open upper window with floating white curtain. Pink flowering branch frames upper left, curved garden path. Full feet visible. Spring. TOP FRAME: warm morning family photo, all three standing close together, smiling joyfully at camera on garden path in front of house, Mum left, small Chibi between parents at half adult height, Dad right. Use exact outfits and proportions of reference 1, Chibi with simple slip-ons and NO goggles or scarf yet. BOTTOM FRAME: repeat EXACT same background, branch, framing, curtain and house size, hours later. Both parents gone. Child remains same scale and position on garden path, seen from BACK, looking up at the bedroom window, now wearing reference 3 outfit with goggles pushed up over hair on purple strap, coral scarf, mint hoodie, purple shorts and adventure trainers. Quiet slight breeze, poignant empty space either side of her, no cars or people. No backpacks.",
+      "refs": [
+        "artwork/studies/012-family/lineup/render.png",
+        "artwork/production/world.cottage/revision-b/render.png",
+        "artwork/studies/007-chibi/turnaround/everyday.png"
+      ],
+      "assets": {
+        "home.photo": [
+          [
+            0,
+            0,
+            1086,
+            1448
+          ],
+          "Two 1086 × 724 compositions split at y 724. No physical frame. Follow the approved porch revision B brief. Trial subject (0, −3.5 m), camera (0, −8.5 m), height 1.1 m, horizontal FOV 80°, pitch 15° up. Save one camera. Compare the branch, path, curtain and door in overlay. Use the lineup for heights and the approved handset from D2 if accepted. Preserve the family smile, then Chibi alone looking up in her gear. Respect continued walking input. Verify actual registration and parent scale in blockout."
+        ]
+      }
+    }
+  ]
+}

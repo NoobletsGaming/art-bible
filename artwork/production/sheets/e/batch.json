@@ -1,0 +1,92 @@
+{
+  "issue": 37,
+  "catalogue": "world",
+  "sheets": [
+    {
+      "file": "E1.png",
+      "prompt": "High-end tactile stylised miniature 3D storybook game modelling reference. Same nostalgic, well-kept West Virginia suburb with 1980s influences as references. Warm spring daylight, soft material detail, gently rounded bevels, warm ivory seamless studio background with short contact shadows. No frame, labels, people or scenery. Exactly two stacked horizontal rows with a wide blank central gutter for extracting independent assets. Show objects in full with clear margins. Portrait sheet. TOP HALF: one compact rounded warm cream four-door family hatchback inspired by the small car from the first reference. Front three quarter view showing full passenger side, two clearly visible doors on near side, round headlights, modest chrome bumper, small steel hubcaps, simple tall clear windows with low sill for a child to see from the rear bench, tan cloth interior, slender pillars, no tint. BOTTOM HALF: one medium vintage cab-over removal box truck, light ivory with restrained navy and ochre trim. Rear three quarter view from its passenger side, cab at left, cargo box rear at right. Side panel has the deep navy rising sun over open carton emblem from second reference and exact words \"New Beginnings\" clearly spelled in navy. Rear roller shutter raised, empty clean wooden cargo floor visible, wide short hinged metal liftgate platform lowered horizontally, clearly visible tyres. No other lettering.",
+      "refs": [
+        "artwork/studies/017-arrival/revision-b/render.png",
+        "artwork/studies/013-new-beginnings/render.png",
+        "artwork/production/world.cottage/revision-b/render.png"
+      ],
+      "assets": {
+        "world.car": [
+          [
+            0,
+            0,
+            1024,
+            750
+          ],
+          "Cream four-door hatchback with round lamps, empty roof rack and warm tan upholstery. Try 3.65 × 1.60 m. Give Chibi the rear right seat and leave headroom for the tuft. Check her seated eye line over the sill to the pier and boat before the gate. Keep the right rear glass clear of pillars at the reveal. Model steering on the left, opening doors and independent wheels. Park at the west bay."
+        ],
+        "world.truck": [
+          [
+            0,
+            750,
+            1024,
+            1536
+          ],
+          "Try 6.2 × 2.25 m before mirrors. Match Study 013’s navy sunrise and open carton with New Beginnings legible on each side. Separate cab, wheels, roller shutter and lift. Allow for full shutter travel above the movers. Check the extended platform in the east lay-by, then stow it before departure. Verify turning clearance through the open gates."
+        ]
+      }
+    },
+    {
+      "file": "E2.png",
+      "prompt": "High-end tactile stylised miniature 3D storybook game modelling reference. Same nostalgic, well-kept West Virginia suburb with 1980s influences as references. Warm spring daylight, soft material detail, gently rounded bevels, warm ivory seamless studio background with short contact shadows. No frame, labels, people or scenery. Exactly two stacked horizontal rows with a wide blank central gutter for extracting independent assets. Show objects in full with clear margins. Square sheet. TOP HALF only: elevated three-quarter view of the OPEN private residential vehicle entrance by the lakeside in the atlas. Pair of pale warm stone square gateposts with simple caps, and two understated dark iron vertical bar gates. Both gate leaves hinged to inner posts and swung FULLY OPEN backwards away from camera parallel to direction of travel so the very wide gap down the centre is clear for a moving truck. Show the depth of the leaves from above. No spiky finials. BOTTOM HALF: isolated front three quarter view of the little CLOSED private garden pedestrian gate from the second image. Single honey oak vertical plank gate with gentle arched top between two short wooden posts, small dark iron strap hinges on left and simple visible thumb latch on right. A small patch of packed tan earth under it. No hedge, no buildings, no vehicles, no field fence, no text.",
+      "refs": [
+        "artwork/studies/016-overview/revision-j/render.png",
+        "artwork/studies/017-arrival/revision-b/render.png",
+        "artwork/production/world.cottage/revision-b/render.png"
+      ],
+      "assets": {
+        "world.entrance_gate": [
+          [
+            0,
+            0,
+            1254,
+            608
+          ],
+          "Pale stone piers with simple ball caps and hinged dark iron leaves. Try a 5.5 m clear opening. Each leaf should span half the gap when closed. Set both fully open along the road edges before arrival. Test mirrors and turning sweep of the truck in both directions. Keep the pier visible from the rear seat on approach."
+        ],
+        "world.side_gate": [
+          [
+            221,
+            652,
+            1033,
+            1254
+          ],
+          "Single honey oak arched gate, capped posts, paired dark strap hinges and latch. Try 1 m clear width and 1.2 m height. Align with the private garden boundary at x 6 m. Keep closed on arrival and departure. Preserve the walk around the field on the public side."
+        ]
+      }
+    },
+    {
+      "file": "E3.png",
+      "prompt": "High-end tactile stylised miniature 3D storybook game modelling reference. Same nostalgic, well-kept West Virginia suburb with 1980s influences as references. Warm spring daylight, soft material detail, gently rounded bevels, warm ivory seamless studio background with short contact shadows. No frame, labels, people or scenery. Exactly two stacked horizontal rows with a wide blank central gutter for extracting independent assets. Show objects in full with clear margins. Landscape 3:2. TOP HALF ONLY: isolated broad skyline kit, a horizontal strip of plain repetitive low contrast flat-roof apartment blocks 3–6 stories tall like the north-west corner of image 1. Simple crisp pastel masses in faded dusty peach, mint, lilac, pale butter, repeated small windows with little contrast. No blur, no landmarks, signs, trees or lively details. BOTTOM HALF ONLY: isolated road surface kit sample from an elevated oblique overhead angle. One continuous quiet unmarked warm grey stone paved residential road entering from upper left of this lower cell, curving gently then ending on right at a solid paved oval cul-de-sac turning head. Low bevelled pale grey kerbs. On the far side of the straight stretch show a short rectangular driveway apron on left and a separate longer recessed moving truck lay-by on right with a pavement gap between them. No central island, no loop, no lines, no yellow, no structures, no cars or landscaping. Blank white margin around all sides. Material reference only.",
+      "refs": [
+        "artwork/studies/016-overview/revision-j/render.png",
+        "artwork/studies/017-arrival/revision-b/render.png"
+      ],
+      "assets": {
+        "world.city": [
+          [
+            0,
+            0,
+            1536,
+            456
+          ],
+          "Split into repeatable flat-roof blocks with shallow cornices and muted windows. Layer peach, mint, butter and lilac in the north-west. Reduce window detail with distance while retaining crisp silhouettes. Check through the moving rear window and between passing trunks. Avoid signs or distinctive towers."
+        ],
+        "world.street": [
+          [
+            0,
+            470,
+            1536,
+            1024
+          ],
+          "E3 supplies paving, kerb and bay treatments only. Follow act-1/volume-3/site.json and site-drive.svg for the lake bend, gate and route. Build low-contrast warm grey pavers, dropped kerbs, verge transitions and a solid turning head. Park the family car west at (−8, −5) m. Separate the east loading lay-by from the photo path. Keep a 3 m recall area clear. Test a full exit without touching the field circuit."
+        ]
+      }
+    }
+  ]
+}
