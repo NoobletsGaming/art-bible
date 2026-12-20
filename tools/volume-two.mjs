@@ -1,3 +1,4 @@
+import {preparePortablePrint} from './portable-print.mjs'
 import fs from 'node:fs'
 import {fileURLToPath,pathToFileURL} from 'node:url'
 import {marked} from 'marked'
@@ -22,6 +23,31 @@ function load(name,count) {
 for(let i=1;i<=15;i++) scenes.push(load(pad(i),3))
 const [intro,...notes] = load('notes',5)
 const pages = [intro,...scenes.flat(),...notes]
+// Each staging page carries the closest available study. Captions distinguish
+// approved feature decisions from scenes still under development.
+const art = [
+  ['016-overview/revision-j/render.png','Atlas J · Geography along the journey. The car interior remains to be studied.'],
+  ['012-family/child-height/render.png','012 B · Family acting at child height. The façade remains provisional.'],
+  ['019-cutaway/revision-c/render.png','019 C · Working cutaway of the stairs and bedroom.'],
+  ['021-lunch/revision-c/render.png','021 C · Working lunch composition with the map and pen.'],
+  ['020-bedroom/revision-e/render.png','020 E · Working bedroom composition and seated pose.'],
+  ['005-shoes/second-shoe.png','005 · Determination while putting on the second shoe. Goggles go on last.'],
+  ['017-arrival/revision-b/render.png','017 B · Working house exterior and path.'],
+  ['018-park/revision-c/render.png','018 C · Working park sightline and the first encounter.'],
+  ['015-creatures/butterfly-b/render.png','015 B · Approved butterfly concept at two viewing scales.'],
+  ['022-crossing/render.png','022 · Working woodland crossing and landing space.'],
+  ['023-bank/render.png','023 · Working bank and ribbon study. The foot direction needs correction.'],
+  ['007-chibi/courage.png','007 · Chibi’s courage with worry still visible.'],
+  ['001-woodland-clover/2026-12-13/B.png','001 B · Approved clover form and light.'],
+  ['008-a-little-courage-from-both/storyboard.png','008 · Six beats of the meeting. The acting is established; the fairy and setting were provisional.'],
+  ['024-clearing/revision-b/render.png','024 B · Working clearing composition with the two friends.']
+]
+for (const [path] of art) if (!fs.existsSync('artwork/studies/'+path)) throw Error('Missing artwork: '+path)
+const illustration = scene => {
+  const [path,caption] = art[scene-1]
+  const src = 'artwork/studies/'+path
+  return `<figure class="scene-art"><a href="${src}" target="_blank" rel="noopener"><img src="${src}" alt="${caption}"></a><figcaption>${caption}</figcaption></figure>`
+}
 const url = key => '#'+key
 const link = (key,label) => '<a href="'+url(key)+'">'+label+'</a>'
 const cover = `<section id="cover" class="cover">
@@ -39,9 +65,10 @@ const html = entries.map(({id,num,title,role,copy,key},i) => {
   const tabs = scene ? roles.map((name,j)=>link('s'+id+'-'+j,name===role?'<b>'+name+'</b>':name)).join('') : ''
   const cue = scene ? `<aside><b>${['Hold the frame','Try another take','Edge case'][roles.indexOf(role)]}</b>${cues[scene-1][roles.indexOf(role)+1]}</aside>` : ''
   const zone = !scene?'Companion':scene<7?'The new house':scene<11?'Beyond the fence':'Under the leaves'
-  return `<section id="${key}" class="page phase${scene<7?1:scene<11?2:3}">
+  const image = scene && role === roles[0] ? illustration(scene) : ''
+  return `<section id="${key}" class="page ${image ? 'with-art' : ''} phase${scene<7?1:scene<11?2:3}">
   ${header(zone+'　 /　 '+(scene?'Scene ':'Note ')+id+'　 /　 '+role)}
-  <h2>${title}</h2><nav class="tabs">${tabs}</nav><article>${copy}</article>${cue}
+  <h2>${title}</h2><nav class="tabs">${tabs}</nav>${image}<article>${copy}</article>${cue}
   <footer><nav>${link(entries[i-1]?.key||'contents','← Back')}${link('contents','Contents')}${link(entries[i+1]?.key||'cover',entries[i+1]?'Next →':'Cover')}</nav><span>${num}</span></footer></section>`
 }).join('\n')
 const out='act-1-volume-ii.html'
@@ -61,7 +88,9 @@ try {
   const p=await browser.newPage()
   await p.goto(pathToFileURL(process.cwd()+'/'+out).href)
   const errors=await p.evaluate(()=>[...document.links].filter(a=>a.hash&&!document.getElementById(a.hash.slice(1))).map(a=>a.href))
-  if(errors.length||!await p.locator('img').evaluate(el=>el.naturalWidth))throw Error('Broken destinations or cover '+errors)
+  const missing = await p.evaluate(() => [...document.images].filter(img => !img.naturalWidth).map(img => img.src))
+  if(errors.length || missing.length) throw Error('Broken destinations or artwork '+JSON.stringify({errors,missing}))
+  if(await p.locator('.scene-art').count() !== 15) throw Error('Expected fifteen scene illustrations')
   for(const width of [320,390,768,1024,1320]){
     await p.setViewportSize({width,height:860})
     if(await p.evaluate(()=>document.documentElement.scrollWidth>innerWidth))throw Error('Overflow at '+width)
@@ -69,6 +98,7 @@ try {
   await p.emulateMedia({media:'print'})
   const excess=await p.evaluate(()=>Array.from(document.querySelectorAll('section')).filter(el=>el.scrollHeight>el.clientHeight+1||el.scrollWidth>el.clientWidth+1).map(el=>[el.id,el.scrollHeight-el.clientHeight]))
   if(excess.length)throw Error('Print overflow '+JSON.stringify(excess))
+  await preparePortablePrint(p)
   await p.pdf({path:'Act-1-Volume-II.pdf',printBackground:true,preferCSSPageSize:true,outline:true,tagged:true})
   console.log('Checked links, cover, five widths and print layout for '+(pages.length+2)+' pages')
 } finally {await browser.close()}

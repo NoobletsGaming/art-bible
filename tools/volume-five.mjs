@@ -1,3 +1,4 @@
+import {preparePortablePrint} from './portable-print.mjs'
 import fs from 'node:fs'
 import path from 'node:path'
 import assert from 'node:assert/strict'
@@ -55,10 +56,28 @@ const pages=Object.entries(groups).flatMap(([name,label])=>split(name).map((md,i
  })
  return {key:name+(i+1),name,label,title,html}
 }))
-for(const group of [scenes.slice(0,5),scenes.slice(5,10),scenes.slice(10,13),scenes.slice(13)]){
- const rows=group.map(s=>{const [known,control,plan]=notes[s.id]
- return '<h3>'+s.id+' · '+s.title+'</h3><p>'+known+' '+control+'</p><p class="test">'+s.check+' <a href="act-1/volume-3/'+plan+'.md">Plan</a></p>'})
- pages.push({key:'register'+group[0].id,name:'register',label:'Scene register',title:'Player knowledge · '+group[0].id+'–'+group.at(-1).id,html:rows.join('')})
+const illustrations={
+ '01':['world.car'], '02':['world.cottage','revision-b'], '03':['home.eastwindow'],
+ '04':['home.brochure'], '05':['home.television'], '06':['cast.chibi.goggles'],
+ '07':['home.frontdoor','revision-b'], '08':['world.tree'], '09':['cast.butterfly'],
+ '10':['world.log'], '11':['world.sigil'], '12':['world.ribbon'],
+ '13':['world.web','revision-b'], '14':['cast.pip'],
+ '15':['../studies/024-clearing/revision-b/render.png'],
+ card:['ui.development.card']
+}
+function beat(s){
+ const [known,control,plan]=notes[s.id], [id,revision]=illustrations[s.id]
+ const src=id.startsWith('../')?'artwork/'+id.slice(3):
+   'artwork/production/'+id+'/'+(revision?revision+'/':'')+'render.png'
+ const caption=s.id==='15'?'024 B · Shared smile':id+(revision?' · '+revision:'')
+ assert(fs.existsSync(src),src)
+ return '<div class="beat"><h3>'+s.id+' · '+s.title+'</h3>'+
+   '<figure><a href="'+src+'" target="_blank"><img src="'+src+'" alt="'+caption+'"></a><figcaption>'+caption+'</figcaption></figure>'+
+   '<p>'+known+' '+control+'</p><p class="test">'+s.check+' <a href="act-1/volume-3/'+plan+'.md">Plan</a></p></div>'
+}
+for(let i=0;i<scenes.length;i+=2){
+ const group=scenes.slice(i,i+2)
+ pages.push({key:'register'+group[0].id,name:'register',label:'Scene register',title:'Player knowledge · '+group[0].id+'–'+group.at(-1).id,html:'<div class="beatpair">'+group.map(beat).join('')+'</div>'})
 }
 groups.register='Scene register'
 const excerpts=Object.fromEntries(scenes.map(({id})=>{
@@ -143,6 +162,7 @@ try{
  await p.setViewportSize({width:794,height:1123})
  const over=await p.evaluate(()=>[...document.querySelectorAll('section')].filter(e=>e.scrollHeight>e.clientHeight+1||e.scrollWidth>e.clientWidth+1||e.querySelector('footer')?.getBoundingClientRect().bottom>e.getBoundingClientRect().bottom-20).map(e=>[e.id,e.scrollHeight-e.clientHeight]))
  assert.deepEqual(over,[])
+ await preparePortablePrint(p)
  await p.pdf({path:'Act-1-Volume-V.pdf',printBackground:true,preferCSSPageSize:true,outline:true,tagged:true})
  console.log(pages.length+2,'pages.',summary)
 }finally{await browser.close()}

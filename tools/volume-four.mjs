@@ -1,3 +1,4 @@
+import {preparePortablePrint} from './portable-print.mjs'
 import fs from 'node:fs'
 import path from 'node:path'
 import {fileURLToPath, pathToFileURL} from 'node:url'
@@ -86,9 +87,20 @@ const isolations=tally('isolation',['ready','needed','covered','defer','na'])
 const sceneAssets=id=>assets.filter(a=>a.sceneIds.includes(id))
 const catalogue=Object.fromEntries(groups.map(g=>[g,chunk(assets.filter(a=>a.group===g),2)]))
 const assetLink=a=>'#asset-'+a.id
+// These revisions replace the earlier isolated views in the approved gallery.
+const revisedRenders=new Set(['world.cottage','home.frontdoor','world.web'])
+const coveredRenders=new Set(['home.fridge','home.diningchairs','home.pen'])
+const illustrated=assets.filter(a=>a.isolation==='ready'||coveredRenders.has(a.id))
+for(const id of coveredRenders){
+ const a=assets.find(a=>a.id===id)
+ if(!a||a.isolation!=='covered'||a.concept!=='approved')fail('Invalid covered reference '+id)
+}
+const renderPath=a=>`artwork/production/${a.id}/${revisedRenders.has(a.id)?'revision-b/':''}render.png`
+const galleryBatches=groups.flatMap(g=>chunk(illustrated.filter(a=>a.group===g),2).map(batch=>({g,batch})))
+const galleryLink=new Map(galleryBatches.flatMap(({batch},i)=>batch.map(a=>[a.id,'#gallery-'+i])))
 add('contents','Catalogue','Contents',`<p>Act I covers fifteen scenes and a separate development card. The catalogue records ${assets.length} assets across ${groups.length} disciplines.</p>
 <div class="toc"><h3>Scenes</h3>${scenes.map(s=>`<a href="#scene-${s.id}"><b>${s.id}</b> ${esc(s.title)}</a>`).join('')}</div>
-<div class="toc"><h3>Catalogue</h3>${groups.map(g=>`<a href="#group-${esc(g)}">${esc(groupTitle(g))} · ${assets.filter(a=>a.group===g).length}</a>`).join('')}<a href="#coverage">Status guide</a><a href="#isolation-queue">Isolation backlog · ${isolationQueue.length}</a><a href="#isolation-review">Inspect first · ${inspectFirst.length}</a><a href="#template">Asset specification template</a></div>`)
+<div class="toc"><h3>Catalogue</h3><a href="#gallery-0">Illustrated gallery · ${illustrated.length}</a>${groups.map(g=>`<a href="#group-${esc(g)}">${esc(groupTitle(g))} · ${assets.filter(a=>a.group===g).length}</a>`).join('')}<a href="#coverage">Status guide</a><a href="#isolation-queue">Isolation backlog · ${isolationQueue.length}</a><a href="#isolation-review">Inspect first · ${inspectFirst.length}</a><a href="#template">Asset specification template</a></div>`)
 add('coverage','Coverage','Production assessment',`<p>Each record separates production suitability, concept direction and isolated reference needs. Review the evidence on each entry.</p>
 <div class="stats">${Object.entries(counts).map(([s,n])=>`<div><b>${n}</b><span>${s}</span></div>`).join('')}</div>
 <p><strong>Reusable</strong> means the existing material meets this requirement. <strong>Revise</strong> identifies a known change to a candidate. <strong>Missing</strong> means no suitable production match was identified. <strong>Review</strong> names a candidate that needs a specific test.</p>
@@ -97,7 +109,7 @@ add('coverage','Coverage','Production assessment',`<p>Each record separates prod
 add('concept-guide','Coverage','Concept and isolation',`<div class="stats three">${Object.entries(concepts).map(([s,n])=>`<div><b>${n}</b><span>${s}</span></div>`).join('')}</div>
 <p><strong>Approved</strong> records specific approved direction. <strong>Reference</strong> identifies a study or illustration. <strong>Brief</strong> records written direction.</p>
 <div class="stats">${Object.entries(isolations).map(([s,n])=>`<div><b>${n}</b><span>${s}</span></div>`).join('')}</div>
-<p><strong>Ready</strong> has an isolated render and prompt. <strong>Needed</strong> calls for a dedicated reference. <strong>Covered</strong> uses a shared reference or parent asset. <strong>Defer</strong> waits for a later visible need. <strong>NA</strong> has no visual isolation task.</p>
+<p><strong>Ready</strong> has an isolated render and prompt. <strong>Needed</strong> calls for a dedicated reference. <strong>Covered</strong> uses a shared reference or parent asset. The illustrated gallery includes ${coveredRenders.size} approved covered references. <strong>Defer</strong> waits for a later visible need. <strong>NA</strong> has no visual isolation task.</p>
 <p><a href="#isolation-queue">Isolation backlog · ${isolationQueue.length}</a> · <a href="#isolation-review">Inspect first · ${inspectFirst.length}</a> · <a href="${dir}/reconciliation.json">Machine-readable assessment</a> · <a href="${dir}/measurements.md">Mesh measurements</a> · <a href="${dir}/candidate-review.html">Phase 3 comparison</a></p>`)
 function addQueue(id,title,list,description){
  const batches=chunk(list,24)
@@ -117,10 +129,17 @@ for(const s of scenes){
  <p><a href="#${batches.length?'list-'+s.id+'-0':'coverage'}">${list.length} linked assets →</a></p>`)
  batches.forEach((batch,i)=>add('list-'+s.id+'-'+i,'Scene '+s.id+' · Assets',esc(s.title),`<div class="assetlist">${batch.map(a=>`<a href="${assetLink(a)}"><b>${esc(a.id)}</b><span>${esc(a.name)}</span></a>`).join('')}</div>`))
 }
+for(const [i,{g,batch}] of galleryBatches.entries()){
+ add('gallery-'+i,'Illustrated gallery · '+groupTitle(g),'Isolated references',`<div class="gallery">${batch.map(a=>{
+  const image=renderPath(a)
+  verifyPath('art:'+image)
+  return `<figure><a href="${esc(image)}"><img src="${esc(image)}" alt="Isolated reference: ${esc(a.name)}"></a><figcaption><a href="${assetLink(a)}"><b>${esc(a.name)}</b> · ${esc(a.id)} ${a.isolation==='covered'?'· Covered reference ':''}<span class="pageref" data-page="asset-${esc(a.id)}"></span></a></figcaption></figure>`
+ }).join('')}</div>`)
+}
 for(const g of groups){
  const batches=catalogue[g]
  batches.forEach((batch,i)=>add(i?'group-'+g+'-'+i:'group-'+g,'Catalogue · '+groupTitle(g),groupTitle(g),batch.map(a=>`
- <article class="asset" id="asset-${esc(a.id)}"><h3>${esc(a.name)}</h3><div class="meta">${esc(a.id)} · ${esc(a.owner)} · ${esc(a.status)}</div>
+ <article class="asset" id="asset-${esc(a.id)}"><h3>${esc(a.name)}</h3><div class="meta">${esc(a.id)} · ${esc(a.owner)} · ${esc(a.status)}</div>${galleryLink.has(a.id)?`<p><a href="${galleryLink.get(a.id)}">Illustrated reference <span class="pageref" data-page="${galleryLink.get(a.id).slice(1)}"></span></a></p>`:''}
  <p><strong>Scenes</strong> ${a.sceneIds.map(id=>`<a href="#scene-${id}">${id}</a>`).join(', ')}</p>
  <p><strong>Concept</strong> ${esc(a.concept)} · <strong>Isolation</strong> ${esc(a.isolation)}</p>
  <p><strong>Evidence</strong> ${esc(a.evidence)}</p>
@@ -137,7 +156,9 @@ add('template','Production reference','Asset specification template',`<p>Each ro
 <p><a href="${dir}/template.md">Read the editable template</a></p>`)
 const css=read('tools/volume-two.css')+read('tools/volume-four.css')
 const footer=(i)=>`<footer><nav><a href="#${pages[i-1]?.id||'cover'}">← Back</a><a href="#contents">Contents</a><a href="#${pages[i+1]?.id||'cover'}">Next →</a></nav><span>${z(i+2)}</span></footer>`
-const html=pages.map((p,i)=>`<section id="${p.id}"><header>Strawberry Hollow <span>Act 1　/　Volume IV</span></header><small>${esc(p.kicker)}</small><h2>${p.title}</h2><div class="body">${p.body}</div>${footer(i)}</section>`).join('\n')
+const pageNumbers=new Map(pages.map((p,i)=>[p.id,i+2]))
+for(const [i,p] of pages.entries())for(const id of p.body.matchAll(/id="(asset-[^"]+)"/g))pageNumbers.set(id[1],i+2)
+const html=pages.map((p,i)=>`<section id="${p.id}"><header>Strawberry Hollow <span>Act 1　/　Volume IV</span></header><small>${esc(p.kicker)}</small><h2>${p.title}</h2><div class="body">${p.body.replace(/<span class="pageref" data-page="([^"]+)"><\/span>/g,(_,id)=>{if(!pageNumbers.has(id))fail('Missing page '+id);return `p. ${pageNumbers.get(id)}`})}</div>${footer(i)}</section>`).join('\n')
 fs.writeFileSync(out,`<!doctype html><html lang="en-GB"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Act I · Asset catalogue</title><style>${css}</style>
  <main><section id="cover" class="cover"><img src="artwork/studies/016-overview/revision-j/render.png" alt="Strawberry Hollow neighbourhood"><div class="covertext"><small>Strawberry Hollow　/　Act 1</small><h1>Asset catalogue</h1><p>Volume IV · Shared assets and scene requirements</p><nav><a href="#contents">Read the catalogue</a><a href="Act-1-Volume-IV.pdf" download>Download PDF</a></nav></div></section>${html}</main>
  <script>const sheets=[...document.querySelectorAll('section')];addEventListener('keydown',e=>{if(e.metaKey||e.ctrlKey||e.altKey||!['ArrowLeft','ArrowRight'].includes(e.key))return;const i=sheets.findLastIndex(s=>s.getBoundingClientRect().top<innerHeight/3),n=sheets[i+(e.key==='ArrowRight'?1:-1)];if(n){e.preventDefault();location.hash=n.id}})</script></html>`)
@@ -157,6 +178,7 @@ try{
  await p.emulateMedia({media:'print'})
  const overflow=await p.evaluate(()=>[...document.querySelectorAll('section')].filter(e=>e.scrollHeight>e.clientHeight+2).map(e=>[e.id,e.scrollHeight-e.clientHeight]))
  if(overflow.length)fail('Print overflow '+JSON.stringify(overflow.slice(0,15)))
+ await preparePortablePrint(p)
  await p.pdf({path:'Act-1-Volume-IV.pdf',printBackground:true,preferCSSPageSize:true,outline:true,tagged:true})
  console.log(assets.length+' assets, '+scenes.length+' scene manifests, '+(pages.length+1)+' pages')
 }finally{await browser.close()}

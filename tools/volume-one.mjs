@@ -1,3 +1,4 @@
+import {preparePortablePrint} from './portable-print.mjs'
 import fs from 'node:fs'
 import {fileURLToPath, pathToFileURL} from 'node:url'
 import {marked} from 'marked'
@@ -24,11 +25,22 @@ const studies = {
   '06': ['artwork/studies/005-shoes/second-shoe.png', 'Study 005 · A pose study. In the story, the goggles go on last.'],
   '09': ['artwork/studies/006-park/G.png', 'Study 006 · Park G. Leave clear sky around the butterfly.'],
   '13': ['artwork/studies/001-woodland-clover/2026-12-13/B.png', 'Study 001 · Clover B. Shelter beneath the rounded lobes.'],
+  '12': ['artwork/studies/023-bank/render.png','Study 023 · The ribbon and the marked root. Compare their scale after the fall.'],
+  '22': ['artwork/studies/021-lunch/revision-c/render.png','Study 021 C · The brochure and pen. Mum’s drawing comes later.'],
+  '23': ['artwork/studies/024-clearing/revision-b/render.png','Study 024 B · The sheltered clearing and the two friends.'],
+  '24': ['artwork/studies/008-a-little-courage-from-both/storyboard.png','Study 008 · Follow the six beats of the first meeting.'],
   '20': ['artwork/studies/007-chibi/courage.png', 'Study 007 · Look for the worry that remains in her brows.'],
   '21': ['artwork/studies/007-chibi/comfort.png', 'Study 007 · The scarf against her cheek. The canopy is an earlier exploration.'],
   '14': ['artwork/studies/008-a-little-courage-from-both/storyboard.png', 'Study 008 · Six beats of a first meeting. The fairy’s appearance is provisional.'],
   '16': ['artwork/studies/007-chibi/turnaround/everyday.png', 'Study 007 · Chibi’s everyday appearance.'],
   '19': ['artwork/studies/009-pip/wings-ABC.png', 'Study 009 · Explorations of Pip’s wings.']
+}
+const details = {
+  '16': [['artwork/studies/007-chibi/courage.png', 'Study 007 · Courage with worried brows.']],
+  '17': [
+    ['artwork/studies/010-mum/smart-casual/render.png','Study 010 · Mum H is the centre figure.'],
+    ['artwork/studies/011-dad/render.png','Study 011 · Dad C is the right figure.']
+  ]
 }
 const chapters = files.map(file => {
   const raw = fs.readFileSync(dir + '/' + file, 'utf8').trim()
@@ -44,7 +56,11 @@ const band = label => `<header class="band"><span>Strawberry Hollow</span>${spri
 const foot = (n, prev, next) => `<footer><span class="page-no">Volume I · Page ${n}</span><nav aria-label="Page navigation"><a href="#${prev}">← Previous</a><a href="#contents">Contents</a>${next ? `<a href="#${next}">Next →</a>` : ''}</nav></footer>`
 const toc = chapters.map(c => `<a href="#p${c.n}"><b>${c.n}</b><span>${escape(c.title)}</span></a>`).join('\n')
 const pages = chapters.map((c, i) => {
-  const art = c.study ? `<figure class="${c.n === '14' ? 'portrait' : ''}"><a href="${c.study[0]}" target="_blank" rel="noopener"><img src="${c.study[0]}" alt="${escape(c.study[1])}"></a><figcaption>${escape(c.study[1])}</figcaption></figure>` : ''
+  const figure = ([src, caption]) => {
+    if (!fs.existsSync(src)) throw Error('Missing artwork: ' + src)
+    return `<figure><a href="${src}" target="_blank" rel="noopener"><img src="${src}" alt="${escape(caption)}"></a><figcaption>${escape(caption)}</figcaption></figure>`
+  }
+  const art = c.study ? `<div class="art-stack ${c.n === '14' ? 'portrait' : ''}">${figure(c.study)}${details[c.n] ? '<div class="art-details">' + details[c.n].map(figure).join('') + '</div>' : ''}</div>` : ''
   return `<section class="sheet chapter ${art ? 'illustrated' : 'written'}" id="p${c.n}">
     ${band('Narrative direction')}
     <div class="chapter-body"><article><div class="eyebrow">Act 1 · ${c.n}</div><h2>${escape(c.title)}</h2><div class="copy">${c.body}</div></article>${art}</div>
@@ -78,6 +94,9 @@ h2{font-size:clamp(40px,5vw,76px);margin:10px 0 22px}
 .copy a{color:var(--berry)}.copy ul,.copy ol{padding-left:1.3em}
 figure{margin:0;min-width:0}figure img{display:block;width:100%;max-height:58vh;object-fit:contain;border-radius:12px}
 figure a{display:block}figcaption{color:var(--sage);letter-spacing:.065em;text-transform:none;margin-top:10px;font-size:13px}
+.art-stack{min-width:0;display:grid;gap:12px}
+.art-details{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+.art-details img{max-height:180px}
 .portrait{width:min(100%,440px);margin:auto}.portrait img{max-height:590px}
 .cover{isolation:isolate;justify-content:center;overflow:hidden;min-height:min(65vw,900px);color:#fff8e8;background:#304334 url('artwork/studies/006-park/G.png') center/cover}
 .cover:before{content:'';position:absolute;inset:0;z-index:-1;background:linear-gradient(90deg,#26382cef 0%,#26382cce 34%,#26382c36 70%,transparent)}
@@ -118,7 +137,7 @@ figure a{display:block}figcaption{color:var(--sage);letter-spacing:.065em;text-t
  .cover h1{font-size:108px}.cover-link,footer nav{display:none}
  .cover p{font-size:32px}.cover .sprig{width:56px;height:42px}
  .contents-body{padding:20px 0}.toc a{font-size:17px;padding:8px 0}
- figure img{max-height:580px}.portrait img{max-height:590px}
+ figure img{max-height:510px}.art-details img{max-height:155px}.portrait img{max-height:590px}
 }
 `
 const html = `<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
@@ -154,6 +173,7 @@ try {
   await page.emulateMedia({media:'print'})
   const crowded = await page.evaluate(() => [...document.querySelectorAll('.sheet')].filter(s => s.scrollHeight > s.clientHeight + 2 || s.scrollWidth > s.clientWidth + 2).map(s => s.id))
   if (crowded.length) throw Error('Crowded print pages: ' + crowded.join(', '))
+  await preparePortablePrint(page)
   await page.pdf({path:'Act-1.pdf',printBackground:true,preferCSSPageSize:true,outline:true,tagged:true})
   console.log('Built act-1.html and Act-1.pdf with ' + chapters.length + ' source pages')
 } finally { await browser.close() }

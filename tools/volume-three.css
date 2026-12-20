@@ -21,3 +21,12 @@ td,th{text-align:left;border-bottom:1px solid var(--rule);padding:4px}
  .index{column-gap:22px}
  .plate img{margin:0 0 12px}
 }
+.artplate img{object-fit:contain;max-height:58vh;border:0;background:#ede9dc}
+@media print{
+ .artplate img{max-height:166mm;object-fit:contain;margin-bottom:16px}
+}
+@media print{
+ #contents .index a{font-size:13px;padding:2px 0}
+ #contents .index h3{font-size:15px}
+ #contents .index div{padding:2px 0}
+}
