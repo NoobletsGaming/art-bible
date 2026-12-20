@@ -1,5 +1,7 @@
 # Act I · Skills audit and production gate
 
+[Integration review and remaining decisions](integration.md)
+
 [Checkpoint 2 rerun and pending decisions](checkpoint-2.md)
 
 **Original findings · Hold production.** The owner approved Volumes I–V, the continuity audit and the proposed queue. This review found instructions that could expose a real save, obsolete terrain links and a unit conversion that cannot prove character height. The game and source-art owners still need to approve, correct and retest those workflows. No level or production asset was changed.
