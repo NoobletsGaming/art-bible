@@ -1,0 +1,15 @@
+# 004 · The unpacked bedroom
+
+13 December 2026 · Working idea · Awaiting review
+
+![Chibi sits beside her belongings on a bright morning](morning.png)
+
+Can a beautiful morning feel lonely? Notice the empty patch of floor. Later, try echoing this composition in the forest when a fairy chooses to sit beside Chibi. The season, room, view and staging remain open.
+
+References in order: [Selfie](../../originals/Selfie.png), [Brushing the bee](../002-woodland-friends/care.png). OpenAI image generation, opaque background.
+
+## Prompt
+
+A single cinematic 16:9 establishing illustration for Strawberry Hollow, an original soft sculpted storybook animated feature. The first image is a character model reference for Chibi, an eight-year-old girl. The second guides proportions, gentle material detail, and warm light. Reimagine her BEFORE the magic, at ordinary human scale in her half-unpacked new bedroom. No creatures, magic or fantasy architecture. A beautiful early spring morning, the kind of day you desperately want to share with someone. Make the feeling specific and understated, an intimate candid moment.
+Wide shot from a child's seated eye height, looking across honey-coloured floorboards. In the left third, little Chibi sits on the floor beside a half-open moving box, knees loosely drawn up, one socked foot out, arms resting on her knees, chin resting lightly against one sleeve. Her face seen clearly in three quarter profile turned to the right listening to the sounds of children coming through the open window, soft blue eyes gazing outward, pensive relaxed closed mouth. She is quiet, bored and lonely, no tears or theatrical frown. Preserve her iconic smooth sculpted chestnut bob, round cheeks, single sprout cowlick, large luminous blue eyes and childlike chibi proportions from the reference. Simple oversized mint hoodie, lavender shorts and cream socks. Her head and neck are bare: her familiar pale blue-lensed cream goggles with lavender band lie on a folded coral scarf spilling over the rim of the nearby open box, a pair of little cream trainers together by it. No duplicates.
+In the right third a large low open window with billowing thin cream curtain, fresh spring green branches, suggestions of pastel town rooftops and a wooded hill beyond. A broad slant of honey sunlight crosses an inviting conspicuously EMPTY patch of wooden floor beside Chibi. Soft-edged patterned leaf shadows, dust motes, warm ivory walls. A few plain cardboard moving boxes still taped up, a simple newly made bed in background with soft butter yellow quilt, bare walls. A quiet, uncluttered room waiting to become hers. One child only, no other figures. Keep Chibi large enough for a readable expression, around 45 percent frame height. Leave a visual path from her eyes to the window. Gorgeous rich yet restrained pastel storybook 3D art, soft velvety matte characters, deliberate tactile wood, cloth and cardboard grain, subtle colour bounce, luminous but not blown out. Absolutely no text, labels, watermark, captions, borders or typography.
