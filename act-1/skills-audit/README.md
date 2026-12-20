@@ -1,6 +1,8 @@
 # Act I · Skills audit and production gate
 
-**Hold production.** The owner approved Volumes I–V, the continuity audit and the proposed queue. This review found instructions that could expose a real save, obsolete terrain links and a unit conversion that cannot prove character height. The game and source-art owners still need to approve, correct and retest those workflows. No level or production asset was changed.
+[Checkpoint 2 rerun and pending decisions](checkpoint-2.md)
+
+**Original findings · Hold production.** The owner approved Volumes I–V, the continuity audit and the proposed queue. This review found instructions that could expose a real save, obsolete terrain links and a unit conversion that cannot prove character height. The game and source-art owners still need to approve, correct and retest those workflows. No level or production asset was changed.
 
 [Parent #24](https://github.com/NoobletsGaming/art-bible/issues/24) · [Game #254](https://github.com/NoobletsGaming/strawberry-hollow/issues/254) · [Source art #3](https://github.com/NoobletsGaming/source-art/issues/3) · [Measured handoffs](measurements.md) · [Evidence and reproduction](evidence.md) · [Inventory](inventory.tsv)
 

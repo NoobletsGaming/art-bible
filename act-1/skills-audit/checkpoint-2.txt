@@ -1,0 +1,52 @@
+game 35aca91 78 files
+source fd7e31c 13 files
+art 6ce78b2 167 files
+Changed inputs
+26
+('game', '.agents/skills/chibi-actor-state-machines/SKILL.md')
+('game', '.agents/skills/chibi-blender-creatures/SKILL.md')
+('game', '.agents/skills/chibi-blender-flowers/SKILL.md')
+('game', '.agents/skills/chibi-blender-terrain/SKILL.md')
+('game', '.agents/skills/chibi-desktop-mobile-verification/SKILL.md')
+('game', '.agents/skills/chibi-world-authoring/SKILL.md')
+('game', 'AGENTS.md')
+('game', 'docs/art-direction/README.md')
+('game', 'docs/art-direction/creatures.md')
+('game', 'docs/art-direction/flowers.md')
+('game', 'docs/art-direction/terrain.md')
+('game', 'docs/references/act-i-production.md')
+('game', 'docs/references/actor-state-machines.md')
+('game', 'docs/references/blender-to-godot.md')
+('game', 'docs/references/desktop-mobile-verification.md')
+('game', 'docs/references/sh-fsm-integration.md')
+('game', 'docs/references/world-authoring-and-editor.md')
+('game', 'docs/references/world-streaming-and-time.md')
+('game', 'tools/build_parkour_scenes.gd')
+('source', '.agents/skills/strawberry-hollow-creatures/SKILL.md')
+('source', '.agents/skills/strawberry-hollow-flowers/SKILL.md')
+('source', '.agents/skills/strawberry-hollow-terrain/SKILL.md')
+('source', 'AGENTS.md')
+('source', 'docs/act-i-handoff.md')
+('source', 'docs/art-direction.md')
+('source', 'docs/blend-glb-coverage.md')
+Missing local paths
+0
+Direct script examples to review
+0
+Survey metres 221.887
+Survey metres 86.0
+Survey metres 165.43
+Bank x, h 215.8 -1.42
+Bank x, h 215.8 -1.48
+Bank x, h 216.4 -1.8
+home.brochure missing ready 12 consumers
+world.root revise covered 5 consumers
+world.ribbon missing ready 5 consumers
+world.sigil missing ready 2 consumers
+cast.pip revise ready 2 consumers
+cast.spider review ready 2 consumers
+world.web revise ready 3 consumers
+Source unavailable cast.chibi source:resources/characters/chibi/character-practice/ChibiRunner-Revision21.blend
+Source unavailable cast.chibi.trainers source:resources/characters/chibi/character-practice/ChibiRunner-Revision21.blend
+{'unavailable': 2, 'pairs': 57}
+Evidence only. Read the register before any readiness decision.
